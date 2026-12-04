@@ -1,5 +1,112 @@
 [
  {
+  "title": "Space ISAC Signs New Asia Partnership Deal",
+  "url": "https://www.satellitetoday.com/cybersecurity/2026/12/04/space-isac-signs-new-asia-partnership-deal/",
+  "source": "Via Satellite",
+  "date": "2026-12-04T21:13+00:00",
+  "categories": []
+ },
+ {
+  "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+  "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+  "source": "NASASpaceflight",
+  "date": "2026-12-04T21:08+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Has LEO Satellite Internet Brought More Africans Online, or Just Competition to the Broadband Market?",
+  "url": "https://spaceinafrica.com/2026/12/04/has-leo-satellite-internet-brought-more-africans-online-or-just-competition-to-the-broadband-market/",
+  "source": "Space in Africa",
+  "date": "2026-12-04T20:29+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Africa"
+  ]
+ },
+ {
+  "title": "China tested a space-based interceptor: Report",
+  "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-04T20:06+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "CSA issues RFP for CubeSat Mission 1 satellite bus",
+  "url": "https://spaceq.ca/csa-rfp-cubesat-mission-1-satellite-bus/",
+  "source": "SpaceQ",
+  "date": "2026-12-04T19:43+00:00",
+  "categories": []
+ },
+ {
+  "title": "India’s InspeCity to Supply 17 Propulsion Systems to Taiwanese Firm Letscom",
+  "url": "https://www.satellitetoday.com/technology/2026/12/04/indias-inspecity-to-supply-17-propulsion-systems-to-taiwanese-firm-letscom/",
+  "source": "Via Satellite",
+  "date": "2026-12-04T18:30+00:00",
+  "categories": []
+ },
+ {
+  "title": "NASA’s Strategic Finance Initiative Releases Targeted Focus Areas",
+  "url": "https://www.satellitetoday.com/finance/2026/12/04/nasas-strategic-finance-initiative-releases-targeted-focus-areas/",
+  "source": "Via Satellite",
+  "date": "2026-12-04T18:28+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "SpaceX Launches MDA Space’s Chorus SAR Mission",
+  "url": "https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission/",
+  "source": "Via Satellite",
+  "date": "2026-12-04T18:17+00:00",
+  "categories": [
+   "Launch",
+   "Earth observation"
+  ]
+ },
+ {
+  "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
+  "url": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-04T16:42+00:00",
+  "categories": [
+   "Launch",
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "MDA CHORUS radar satellites launch on SpaceX Falcon 9",
+  "url": "https://spaceq.ca/mda-chorus-radar-satellites-launch-falcon-9/",
+  "source": "SpaceQ",
+  "date": "2026-12-04T16:13+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
+  "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
+  "source": "European Spaceflight",
+  "date": "2026-12-04T15:04+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Earth observation",
+   "Policy & regulation",
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
+  "url": "https://payloadspace.com/vardas-prescription-for-growth-from-ceo-will-bruey/",
+  "source": "Payload",
+  "date": "2026-12-04T14:00+00:00",
+  "categories": []
+ },
+ {
   "title": "Honeywell Carleton University partnership targets HAPS and 6G research",
   "url": "https://spaceq.ca/honeywell-carleton-university-partnership-haps/",
   "source": "SpaceQ",
@@ -3452,118 +3559,6 @@
   "categories": [
    "Satcom & connectivity",
    "Africa"
-  ]
- },
- {
-  "title": "Amazon loses 40 satellites",
-  "url": "https://www.advanced-television.com/2026/11/16/amazon-loses-40-satellites/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-16T07:03+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "ESA’s Izaña Station Gains New Capabilities for Automated Space Debris Tracking",
-  "url": "https://spacewatch.global/2026/11/esas-izana-station-gains-new-capabilities-for-automated-space-debris-tracking/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-16T07:00+00:00",
-  "categories": [
-   "Sustainability & debris"
-  ]
- },
- {
-  "title": "SpaceX Makes History with First Orbital Recovery of Starship Upper Stage",
-  "url": "https://spacewatch.global/2026/11/spacex-makes-history-with-first-orbital-recovery-of-starship-upper-stage/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-16T07:00+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "ULA’s Vulcan Rocket Fails During Debut Amazon Leo Satellite Launch",
-  "url": "https://spacewatch.global/2026/11/ulas-vulcan-rocket-fails-during-debut-amazon-leo-satellite-launch/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-16T07:00+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch",
-   "Defence & security"
-  ]
- },
- {
-  "title": "Connecting Constellations: The Shift to Real-Time Space Operations",
-  "url": "https://payloadspace.com/connecting-constellations-the-shift-to-real-time-space-operations/",
-  "source": "Payload",
-  "date": "2026-11-16T05:00+00:00",
-  "categories": []
- },
- {
-  "title": "Weekly ISS update: Kutryk calls Newfoundland students from orbit",
-  "url": "https://spaceq.ca/weekly-iss-update-kutryk-calls-newfoundland-students/",
-  "source": "SpaceQ",
-  "date": "2026-11-16T01:32+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "SpaceX Catches Starship In Landing After Orbital Flight for First Time",
-  "url": "https://www.satellitetoday.com/launch/2026/11/15/spacex-catches-starship-in-landing-after-orbital-flight-for-first-time/",
-  "source": "Via Satellite",
-  "date": "2026-11-16T01:32+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Rocket Lab’s flawless 100th launch",
-  "url": "https://www.advanced-television.com/2026/11/16/rocket-labs-flawless-100th-launch/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-16T00:50+00:00",
-  "categories": [
-   "Launch",
-   "Earth observation"
-  ]
- },
- {
-  "title": "Viasat/Space42 approved for Equatys D2D",
-  "url": "https://www.advanced-television.com/2026/11/16/viasat-space42-approved-for-equatys-d2d/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-16T00:43+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch",
-   "Policy & regulation",
-   "Business & funding"
-  ]
- },
- {
-  "title": "ULA Vulcan Rocket Suffers Anomaly During First Amazon Leo Launch",
-  "url": "https://www.satellitetoday.com/launch/2026/11/15/ula-set-to-return-vulcan-to-flight-in-first-amazon-leo-launch/",
-  "source": "Via Satellite",
-  "date": "2026-11-16T00:04+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "Magellan jumps on results as space index rises 4.1 per cent",
-  "url": "https://spaceq.ca/the-weekly-close-november-13-2026/",
-  "source": "SpaceQ",
-  "date": "2026-11-15T23:17+00:00",
-  "categories": []
- },
- {
-  "title": "What’s Happening in Space Policy November 15-21, 2026",
-  "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-15-21-2026/",
-  "source": "SpacePolicyOnline",
-  "date": "2026-11-15T23:13+00:00",
-  "categories": [
-   "Policy & regulation"
   ]
  }
 ]
