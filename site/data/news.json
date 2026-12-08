@@ -1,5 +1,153 @@
 [
  {
+  "title": "NASA Rejoices in First Images from Roman Space Telescope",
+  "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-07T23:27+00:00",
+  "categories": []
+ },
+ {
+  "title": "Inside Kepler’s Orbital Infrastructure: Linking Lasers, Compute, and Customers With CEO Mina Mitry",
+  "url": "https://www.satellitetoday.com/podcast/2026/12/07/inside-keplers-orbital-infrastructure-linking-lasers-compute-and-customers-with-ceo-mina-mitry/",
+  "source": "Via Satellite",
+  "date": "2026-12-07T22:48+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "Space42 Taps Amazon Leo for Major New Middle East LEO Partnership",
+  "url": "https://www.satellitetoday.com/connectivity/2026/12/07/space42-taps-amazon-leo-for-major-new-middle-east-leo-partnership/",
+  "source": "Via Satellite",
+  "date": "2026-12-07T21:17+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "Eutelsat’s OneWeb Renewal Program Lifts Off in First Launch",
+  "url": "https://www.satellitetoday.com/connectivity/2026/12/07/eutelsats-oneweb-renewal-program-lifts-off-in-first-launch/",
+  "source": "Via Satellite",
+  "date": "2026-12-07T20:53+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch"
+  ]
+ },
+ {
+  "title": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
+  "url": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-07T20:51+00:00",
+  "categories": []
+ },
+ {
+  "title": "SatVu Releases First Images From Third Satellite of Ras Laffan in Qatar",
+  "url": "https://www.satellitetoday.com/earth-observation/2026/12/07/satvu-releases-first-images-from-third-satellite-of-ras-laffan-in-qatar/",
+  "source": "Via Satellite",
+  "date": "2026-12-07T20:48+00:00",
+  "categories": []
+ },
+ {
+  "title": "Blue Origin Raises Outside Capital for First Time in $10B Raise",
+  "url": "https://www.satellitetoday.com/finance/2026/12/07/blue-origin-raises-outside-capital-for-first-time-in-10b-raise/",
+  "source": "Via Satellite",
+  "date": "2026-12-07T20:44+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Hadfield tells MPs to pass the Canadian Space Launch Act now",
+  "url": "https://spaceq.ca/canadian-space-launch-act-hadfield-tsb-committee/",
+  "source": "SpaceQ",
+  "date": "2026-12-07T20:21+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
+  "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
+  "source": "European Spaceflight",
+  "date": "2026-12-07T14:52+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "Space Sectors Without Space Programmes: Africa’s Application-First Countries",
+  "url": "https://spaceinafrica.com/2026/12/07/space-sectors-without-space-programmes-africas-application-first-countries/",
+  "source": "Space in Africa",
+  "date": "2026-12-07T13:55+00:00",
+  "categories": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Space42 and Amazon Leo unite to supply LEO broadband in the UAE",
+  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21242-space42-and-amazon-leo-unite-to-supply-leo-broadband-in-the-uae.html",
+  "source": "Developing Telecoms",
+  "date": "2026-12-07T13:14+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "Access to Space: The New Litmus Test for Sovereignty",
+  "url": "https://spaceq.ca/access-to-space-sovereignty-canada-europe/",
+  "source": "SpaceQ",
+  "date": "2026-12-07T13:07+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test",
+  "url": "https://payloadspace.com/us-admiral-cites-brazenness-of-chinese-space-weapon-test/",
+  "source": "Payload",
+  "date": "2026-12-07T13:00+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo",
+  "url": "https://payloadspace.com/zeno-power-secures-multi-year-nuclear-fuel-supply-from-oklo/",
+  "source": "Payload",
+  "date": "2026-12-07T12:30+00:00",
+  "categories": []
+ },
+ {
+  "title": "In Defence of Canada briefing: Kepler’s $615 million and China’s orbital weapon test",
+  "url": "https://spaceq.ca/in-defence-of-canada-kepler-615-million-china-orbital-weapon-test/",
+  "source": "SpaceQ",
+  "date": "2026-12-07T12:05+00:00",
+  "categories": [
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "#SpaceWatchGL Opinion – A Million Satellites, Licensed. The Hard Part, Deferred.",
+  "url": "https://spacewatch.global/2026/12/spacewatchgl-opinion-a-million-satellites-licensed-the-hard-part-deferred/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-07T10:00+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "China Tests Satellite-Based Missile Interceptor in Unprecedented Space Weapons Demonstration",
+  "url": "https://spacewatch.global/2026/12/china-tests-satellite-based-missile-interceptor-in-unprecedented-space-weapons-demonstration/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-07T07:00+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
   "title": "CSpO Initiative Principals Meeting Emphasizes Cooperation Amid Degrading Orbital Environments",
   "url": "https://spacewatch.global/2026/12/cspo-initiative-principals-meeting-emphasizes-cooperation-amid-degrading-orbital-environments/",
   "source": "SpaceWatch.Global",
@@ -16,13 +164,50 @@
   ]
  },
  {
-  "title": "Eutelsat OneWeb launch delayed to Dec 7",
+  "title": "UAE: Space42, Amazon Leo partner on LEO broadband",
+  "url": "https://www.advanced-television.com/2026/12/07/uae-space42-amazon-leo-partner-on-leo-broadband/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-07T01:44+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "SpaceX to build Starlink kit in Vietnam?",
+  "url": "https://www.advanced-television.com/2026/12/07/spacex-to-build-starlink-kit-in-vietnam/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-07T01:31+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "Bank backs Rocket Lab at $80",
+  "url": "https://www.advanced-television.com/2026/12/07/bank-backs-rocket-lab-at-80/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-07T00:33+00:00",
+  "categories": [
+   "Launch",
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "Eutelsat OneWeb launch delayed",
   "url": "https://www.advanced-television.com/2026/12/07/eutelsat-oneweb-launch-delayed-to-dec-7/",
   "source": "Advanced Television: Satellite",
-  "date": "2026-12-07T06:27+00:00",
+  "date": "2026-12-07T00:27+00:00",
   "categories": [
    "Satcom & connectivity",
    "Launch"
+  ]
+ },
+ {
+  "title": "Forecast: A wave of satellite broadband announcements in 2027",
+  "url": "https://www.advanced-television.com/2026/12/07/forecast-a-wave-of-satellite-broadband-announcements-in-2027/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-07T00:18+00:00",
+  "categories": [
+   "Satcom & connectivity"
   ]
  },
  {
@@ -93,7 +278,7 @@
   "categories": []
  },
  {
-  "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+  "title": "Ship 43 static fires as Booster 24 heads to Port",
   "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
   "source": "NASASpaceflight",
   "date": "2026-12-04T21:08+00:00",
@@ -3360,200 +3545,6 @@
   "date": "2026-11-17T13:09+00:00",
   "categories": [
    "Business & funding"
-  ]
- },
- {
-  "title": "Ramon.Space Raises $124M in Series B Funding",
-  "url": "https://payloadspace.com/ramon-space-raises-124m-in-series-b-funding/",
-  "source": "Payload",
-  "date": "2026-11-17T13:08+00:00",
-  "categories": [
-   "Business & funding"
-  ]
- },
- {
-  "title": "Telesat lenders agree to hold off, buying time on December debt",
-  "url": "https://spaceq.ca/telesat-standstill-geo-lenders-debt/",
-  "source": "SpaceQ",
-  "date": "2026-11-17T12:04+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "#SpaceWatchGL Opinion: From Space Policy to Space Economy: Ghana’s Next Challenge",
-  "url": "https://spacewatch.global/2026/11/spacewatchgl-opinion-from-space-policy-to-space-economy-ghanas-next-challenge/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-17T09:00+00:00",
-  "categories": [
-   "Policy & regulation",
-   "Africa"
-  ]
- },
- {
-  "title": "ICEYE Launches €2.05B Takeover Bid for Italian Rocket Builder Avio",
-  "url": "https://europeanspaceflight.com/iceye-launches-e2-05b-takeover-bid-for-italian-rocket-builder-avio/",
-  "source": "European Spaceflight",
-  "date": "2026-11-17T08:08+00:00",
-  "categories": [
-   "Launch",
-   "Defence & security",
-   "Business & funding"
-  ]
- },
- {
-  "title": "Zambia Publishes New Satellite Licensing Guidelines: Inside the New Regulatory Framework",
-  "url": "https://spaceinafrica.com/2026/11/17/zambia-publishes-new-satellite-licensing-guidelines-inside-the-new-regulatory-framework/",
-  "source": "Space in Africa",
-  "date": "2026-11-17T08:03+00:00",
-  "categories": [
-   "Policy & regulation",
-   "Africa"
-  ]
- },
- {
-  "title": "Cosmo Bee to flight-test Honeybee Hall thruster with D-Orbit in 2027",
-  "url": "https://spacenews.com/cosmo-bee-to-flight-test-honeybee-hall-thruster-with-d-orbit-in-2027/",
-  "source": "SpaceNews",
-  "date": "2026-11-17T08:00+00:00",
-  "categories": []
- },
- {
-  "title": "Blackswan Space Expands UK Presence with New Office and Manufacturing Plans",
-  "url": "https://spacewatch.global/2026/11/blackswan-space-expands-uk-presence-with-new-office-and-manufacturing-plans/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-17T07:00+00:00",
-  "categories": []
- },
- {
-  "title": "INNOSPACE Targets First European Orbital Launch From Portugal’s Azores in 2027",
-  "url": "https://spacewatch.global/2026/11/innospace-targets-first-european-orbital-launch-from-portugals-azores-in-2027/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-17T07:00+00:00",
-  "categories": [
-   "Launch",
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "KP Labs Unveils Serval Nano DPU for Onboard Data Processing in Small Satellites",
-  "url": "https://spacewatch.global/2026/11/kp-labs-unveils-serval-nano-dpu-for-onboard-data-processing-in-small-satellites/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-17T07:00+00:00",
-  "categories": [
-   "Earth observation"
-  ]
- },
- {
-  "title": "SEOPS Expands Waymaker Rideshare Program with Stoke Space, Third SpaceX Mission and Readiness Report",
-  "url": "https://spacewatch.global/2026/11/seops-expands-waymaker-rideshare-program-with-stoke-space-third-spacex-mission-and-readiness-report/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-17T07:00+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "SEOPS Signs Rideshare Deal With Stoke",
-  "url": "https://payloadspace.com/seops-signs-rideshare-deal-with-stoke/",
-  "source": "Payload",
-  "date": "2026-11-17T06:00+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "ICASA ‘bans’ Starlink kit in South Africa",
-  "url": "https://www.advanced-television.com/2026/11/17/icasa-bans-starlink-kit-in-south-africa/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-17T02:43+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Policy & regulation",
-   "Africa"
-  ]
- },
- {
-  "title": "Reliance Jio weighs up launch options",
-  "url": "https://www.advanced-television.com/2026/11/17/reliance-jio-weighs-up-launch-options/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-17T02:17+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Bank: AST SpaceMobile revenue at $4.5bn by 2030",
-  "url": "https://www.advanced-television.com/2026/11/17/bank-ast-spacemobile-revenue-at-4-5bn-by-2030/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-17T01:40+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Business & funding"
-  ]
- },
- {
-  "title": "Launch Preview: Ariane 6 to launch Amazon satellites, Falcon 9 to launch government missions",
-  "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-111626/",
-  "source": "NASASpaceflight",
-  "date": "2026-11-16T21:57+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Iceye’s Fifth Generation SAR Satellite Built for 11cm Resolution",
-  "url": "https://www.satellitetoday.com/imagery-and-sensing/2026/11/16/iceyes-fifth-generation-sar-satellite-built-for-11cm-resolution/",
-  "source": "Via Satellite",
-  "date": "2026-11-16T20:50+00:00",
-  "categories": [
-   "Earth observation"
-  ]
- },
- {
-  "title": "Umbra Secures Launch for Next 7 SAR Satellites WIth Increased Capabilities",
-  "url": "https://www.satellitetoday.com/imagery-and-sensing/2026/11/16/umbra-secures-launch-for-next-7-sar-satellites-with-increased-capabilities/",
-  "source": "Via Satellite",
-  "date": "2026-11-16T20:44+00:00",
-  "categories": [
-   "Launch",
-   "Earth observation"
-  ]
- },
- {
-  "title": "LeoLabs Buys Missile Defense and Space Awareness Engineering Firm FishEye",
-  "url": "https://www.satellitetoday.com/finance/2026/11/16/leolabs-buys-missile-defense-and-space-awareness-engineering-firm-fisheye/",
-  "source": "Via Satellite",
-  "date": "2026-11-16T20:42+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "Meridian Space Validates Reflectarray Antenna in Space",
-  "url": "https://www.satellitetoday.com/connectivity/2026/11/16/meridian-space-validates-reflectarray-antenna-in-space/",
-  "source": "Via Satellite",
-  "date": "2026-11-16T20:38+00:00",
-  "categories": []
- },
- {
-  "title": "SpaceX's Starship program advances as Amazon Leo suffers another setback",
-  "url": "https://www.lightreading.com/satellite/spacex-s-starship-program-advances-as-amazon-leo-suffers-another-setback",
-  "source": "Light Reading",
-  "date": "2026-11-16T20:30+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "Vulcan failure deepens concerns over US military launch capacity",
-  "url": "https://breakingdefense.com/2026/11/vulcan-failure-deepens-concerns-over-us-military-launch-capacity/",
-  "source": "Breaking Defense: Space",
-  "date": "2026-11-16T20:07+00:00",
-  "categories": [
-   "Launch",
-   "Defence & security"
   ]
  }
 ]

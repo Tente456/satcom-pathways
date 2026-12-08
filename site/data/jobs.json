@@ -1,22 +1,627 @@
 [
  {
+  "title": "Manager, Government Operations",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8196594003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Washington, DC",
+  "posted": "2026-12-08T01:30+00:00",
+  "function": "Operations & supply chain",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Software Engineer (Prism)",
+  "url": "https://jobs.ashbyhq.com/northwoodspace/3322d72a-45a2-4e93-81f6-edc07132130c",
+  "company": "Northwood Space",
+  "sector": "Ground segment",
+  "location": "Torrance, CA",
+  "posted": "2026-12-08T01:05+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Software and Infrastructure Integrated Product Team Lead",
+  "url": "https://careers.viasat.com/jobs/11963",
+  "company": "Viasat",
+  "sector": "Satcom & connectivity",
+  "location": "Carlsbad, California",
+  "posted": "2026-12-08T01:04+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Sr. Tooling Engineer, Plastic Injection Molding (Starlink)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8971858002?gh_jid=8971858002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Bastrop, TX",
+  "posted": "2026-12-08T00:32+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Quality Inspector I",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227842003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, CA",
+  "posted": "2026-12-08T00:30+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Quality Inspector III",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227831003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, CA",
+  "posted": "2026-12-08T00:26+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Network Operations Engineer (Starlink Mobile)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, WA",
+  "posted": "2026-12-08T00:21+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Lead Engineer, GSE and Production Tooling",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227823003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Middle River, MD",
+  "posted": "2026-12-08T00:16+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Program Control Analyst",
+  "url": "https://careers.viasat.com/jobs/11733",
+  "company": "Viasat",
+  "sector": "Satcom & connectivity",
+  "location": "Carlsbad, California",
+  "posted": "2026-12-08T00:05+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Junior Financial Controller, MeoSphere",
+  "url": "https://careers.ses.com/job/Betzdorf-Junior-Financial-Controller%2C-MeoSphere-L-6815/1455785433/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU, L-6815",
+  "posted": "2026-12-08T00:00+00:00",
+  "function": "Corporate",
+  "early": true,
+  "remote": false
+ },
+ {
+  "title": "Senior Engineer, Cyber Security Engineering (SWCoE)",
+  "url": "https://careers.ses.com/job/Bucharest-Senior-Engineer%2C-Cyber-Security-Engineering-%28SWCoE%29/1266926001/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Bucharest, RO",
+  "posted": "2026-12-08T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Program Controller, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-Senior-Program-Controller%2C-IRIS2-L-6815/1455786433/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU, L-6815",
+  "posted": "2026-12-08T00:00+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "IRIS2 Head of Ground Segment",
+  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-IRIS2-Head-of-Ground-Segment-92130/1377068957/",
+  "company": "Eutelsat OneWeb",
+  "sector": "Satcom & connectivity",
+  "location": "FR",
+  "posted": "2026-12-08T00:00+00:00",
+  "function": "Other",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "IRIS2 Head of Service and Operations",
+  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-IRIS2-Head-of-Service-and-Operations-92130/1377068857/",
+  "company": "Eutelsat OneWeb",
+  "sector": "Satcom & connectivity",
+  "location": "FR",
+  "posted": "2026-12-08T00:00+00:00",
+  "function": "Operations & supply chain",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Software Development Engineer, Leo Manufacturing Software Systems",
+  "url": "https://www.amazon.jobs/en/jobs/10622807/software-development-engineer-leo-manufacturing-software-systems",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Bellevue, Washington, USA",
+  "posted": "2026-12-08T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Manager, Manufacturing Test Process Engineering, Manufacturing Systems Engineering",
+  "url": "https://www.amazon.jobs/en/jobs/10621219/manager-manufacturing-test-process-engineering-manufacturing-systems-engineering",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Bellevue, Washington, USA",
+  "posted": "2026-12-08T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Lab Engineer- Lab Operations, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10617347/lab-engineer-lab-operations-amazon-leo",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-08T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Construction Manager",
+  "url": "https://ursamajor.com/careers/?gh_jid=4761501005",
+  "company": "Ursa Major",
+  "sector": "Launch & spacecraft",
+  "location": "Galeton, Colorado",
+  "posted": "2026-12-07T23:34+00:00",
+  "function": "Other",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Solutions Engineer (IoT)",
+  "url": "https://jobs.ashbyhq.com/skylo/f3d1ad18-1845-4811-b69f-65d3cc8a545e",
+  "company": "Skylo",
+  "sector": "Satcom & connectivity",
+  "location": "Mountain View, CA",
+  "posted": "2026-12-07T23:30+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Quality Inspector",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227800003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, CA",
+  "posted": "2026-12-07T23:23+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Cybersecurity Software Engineer Intern",
+  "url": "https://careers.viasat.com/jobs/11402",
+  "company": "Viasat",
+  "sector": "Satcom & connectivity",
+  "location": "Carlsbad, California",
+  "posted": "2026-12-07T23:11+00:00",
+  "function": "Engineering & technical",
+  "early": true,
+  "remote": false
+ },
+ {
+  "title": "GNC Engineer II - Electron",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8016268003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Auckland, NZ",
+  "posted": "2026-12-07T23:02+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Manager, Cryogenic Engines",
+  "url": "https://ursamajor.com/careers/?gh_jid=4761482005",
+  "company": "Ursa Major",
+  "sector": "Launch & spacecraft",
+  "location": "Berthoud, Colorado",
+  "posted": "2026-12-07T22:48+00:00",
+  "function": "Other",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Logistics Specialist I",
+  "url": "https://boards.greenhouse.io/relativity/jobs/8974697002?gh_jid=8974697002",
+  "company": "Relativity Space",
+  "sector": "Launch & spacecraft",
+  "location": "Stennis Space Center, Mississippi, United States",
+  "posted": "2026-12-07T22:45+00:00",
+  "function": "Operations & supply chain",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Starlink Specialist, Tool and Die Machining",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8971131002?gh_jid=8971131002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Bastrop, TX",
+  "posted": "2026-12-07T22:14+00:00",
+  "function": "Other",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Principal Vehicle Structures Engineer",
+  "url": "https://ursamajor.com/careers/?gh_jid=4761514005",
+  "company": "Ursa Major",
+  "sector": "Launch & spacecraft",
+  "location": "Berthoud, Colorado",
+  "posted": "2026-12-07T22:09+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "GNC Engineer, Device Navigation and Beam Pointing (Starlink)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8972714002?gh_jid=8972714002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, WA",
+  "posted": "2026-12-07T21:23+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Materials & Process Engineer II",
+  "url": "https://ursamajor.com/careers/?gh_jid=4761464005",
+  "company": "Ursa Major",
+  "sector": "Launch & spacecraft",
+  "location": "Berthoud, Colorado",
+  "posted": "2026-12-07T21:19+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Systems Engineer II",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227674003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Tucson, AZ",
+  "posted": "2026-12-07T20:43+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Principal Systems Engineer",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8221803003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Tucson, AZ",
+  "posted": "2026-12-07T20:42+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Orbital Tube Welder (All Levels)",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227213003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Middle River, MD",
+  "posted": "2026-12-07T19:50+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Turbomachinery Engineer II",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227212003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, CA",
+  "posted": "2026-12-07T19:43+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Turbomachinery Engineer I",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227207003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, CA",
+  "posted": "2026-12-07T19:39+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Security Escort",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8226375003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Auckland, NZ",
+  "posted": "2026-12-07T19:32+00:00",
+  "function": "Operations & supply chain",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Avionics Test Engineer I",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227130003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, CA",
+  "posted": "2026-12-07T19:22+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Avionics Test Engineer II",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227131003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, CA",
+  "posted": "2026-12-07T19:22+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Production Scheduling Supervisor (Starlink Aviation) - 2nd Shift",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8969938002?gh_jid=8969938002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Woodinville, WA",
+  "posted": "2026-12-07T19:12+00:00",
+  "function": "Operations & supply chain",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Paint Technician II, 2nd Shift",
+  "url": "https://boards.greenhouse.io/relativity/jobs/8974686002?gh_jid=8974686002",
+  "company": "Relativity Space",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, California, United States",
+  "posted": "2026-12-07T19:08+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Global Supply Manager II",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223918003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, CA",
+  "posted": "2026-12-07T18:56+00:00",
+  "function": "Operations & supply chain",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Mechanical Engineer Intern",
+  "url": "https://careers.viasat.com/jobs/11270",
+  "company": "Viasat",
+  "sector": "Satcom & connectivity",
+  "location": "Tempe, Arizona",
+  "posted": "2026-12-07T18:25+00:00",
+  "function": "Engineering & technical",
+  "early": true,
+  "remote": false
+ },
+ {
+  "title": "Capture Associate Fellow",
+  "url": "https://job-boards.greenhouse.io/albedo/jobs/4518786009",
+  "company": "Albedo",
+  "sector": "Data & Earth observation",
+  "location": "Broomfield, CO",
+  "posted": "2026-12-07T18:14+00:00",
+  "function": "Other",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Capture Fellow",
+  "url": "https://job-boards.greenhouse.io/albedo/jobs/4518768009",
+  "company": "Albedo",
+  "sector": "Data & Earth observation",
+  "location": "Broomfield, CO",
+  "posted": "2026-12-07T18:14+00:00",
+  "function": "Other",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Director - Business Development",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227081003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Munich, Germany",
+  "posted": "2026-12-07T17:38+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Launch Integration Technician I, Second Shift",
+  "url": "https://boards.greenhouse.io/relativity/jobs/8971806002?gh_jid=8971806002",
+  "company": "Relativity Space",
+  "sector": "Launch & spacecraft",
+  "location": "Cape Canaveral, Florida, United States",
+  "posted": "2026-12-07T17:02+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Bastrop, TX",
+  "posted": "2026-12-07T16:45+00:00",
+  "function": "Engineering & technical",
+  "early": true,
+  "remote": false
+ },
+ {
+  "title": "New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Bastrop, TX",
+  "posted": "2026-12-07T16:27+00:00",
+  "function": "Engineering & technical",
+  "early": true,
+  "remote": false
+ },
+ {
+  "title": "Engineering Technician",
+  "url": "https://careers.viasat.com/jobs/11237",
+  "company": "Viasat",
+  "sector": "Satcom & connectivity",
+  "location": "Tempe, Arizona",
+  "posted": "2026-12-07T16:24+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Space Vehicle Test Lead",
+  "url": "https://careers.viasat.com/jobs/11140",
+  "company": "Viasat",
+  "sector": "Satcom & connectivity",
+  "location": "Tempe, Arizona",
+  "posted": "2026-12-07T15:55+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Automation Engineer",
+  "url": "https://careers.viasat.com/jobs/11139",
+  "company": "Viasat",
+  "sector": "Satcom & connectivity",
+  "location": "Tempe, Arizona",
+  "posted": "2026-12-07T15:55+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Legal Counsel",
+  "url": "https://jobs.ashbyhq.com/iceye/e1f46ed3-7938-49da-9486-5bd1ec99d6e1",
+  "company": "ICEYE",
+  "sector": "Data & Earth observation",
+  "location": "Athens",
+  "posted": "2026-12-07T15:45+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Staff Wiring Harness & Cable Design Engineer",
+  "url": "https://careers.viasat.com/jobs/10710",
+  "company": "Viasat",
+  "sector": "Satcom & connectivity",
+  "location": "Tempe, Arizona",
+  "posted": "2026-12-07T15:09+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "RF Systems Technical Project Manager",
+  "url": "https://jobs.ashbyhq.com/Elveo/cff93cb6-1d5c-401d-987f-36c624151add",
+  "company": "Elveo (Lynk and Omnispace)",
+  "sector": "Satcom & connectivity",
+  "location": "Chantilly, VA",
+  "posted": "2026-12-07T14:21+00:00",
+  "function": "Program & project management",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Satellite Systems Operations Engineer",
+  "url": "https://jobs.ashbyhq.com/Elveo/1ed69594-4478-46bf-a4b6-6e7de56bbae9",
+  "company": "Elveo (Lynk and Omnispace)",
+  "sector": "Satcom & connectivity",
+  "location": "Chantilly, VA",
+  "posted": "2026-12-07T14:20+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Harness Designer - Electrical",
+  "url": "https://job-boards.greenhouse.io/muonspace/jobs/5318024007",
+  "company": "Muon Space",
+  "sector": "Data & Earth observation",
+  "location": "San Jose, CA",
+  "posted": "2026-12-07T14:12+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "RF Engineer II",
+  "url": "https://job-boards.greenhouse.io/muonspace/jobs/5318040007",
+  "company": "Muon Space",
+  "sector": "Data & Earth observation",
+  "location": "San Jose, CA",
+  "posted": "2026-12-07T14:12+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Solutions Architect I, Pre-Sales",
+  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8412633",
+  "company": "Planet",
+  "sector": "Data & Earth observation",
+  "location": "Italy, Remote",
+  "posted": "2026-12-07T12:07+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": true
+ },
+ {
   "title": "RF Test Engineer",
   "url": "https://jobs.ashbyhq.com/iceye/44f6dbe9-e401-4e56-b419-c40726855da0",
   "company": "ICEYE",
   "sector": "Data & Earth observation",
   "location": "Espoo",
   "posted": "2026-12-07T07:51+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Engineer, Satellite SDN Control Plane, IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-Engineer%2C-Satellite-SDN-Control-Plane%2C-IRIS2/1415288933/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
-  "posted": "2026-12-07T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -33,6 +638,17 @@
   "remote": false
  },
  {
+  "title": "Engineer, Satellite SDN Control Plane, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-Engineer%2C-Satellite-SDN-Control-Plane%2C-IRIS2/1415288933/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Director, User Terminal Architecture & Technology",
   "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Director%2C-User-Terminal-Architecture-&-Technology-92130/1366774357/",
   "company": "Eutelsat OneWeb",
@@ -44,8 +660,217 @@
   "remote": false
  },
  {
+  "title": "Satellite Test Engineering Operations Manager, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10622635/satellite-test-engineering-operations-manager-amazon-leo",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Kirkland, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Radiation Effects Engineer, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10622604/radiation-effects-engineer-amazon-leo",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Design Verification Manager, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10622464/design-verification-manager-amazon-leo",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Austin, Texas, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Executive Assistant, Amazon Leo, Amazon Leo Direct to Device",
+  "url": "https://www.amazon.jobs/en/jobs/10622284/executive-assistant-amazon-leo-amazon-leo-direct-to-device",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Security Compliance Specialist, Amazon Leo Security Assurance",
+  "url": "https://www.amazon.jobs/en/jobs/10622781/senior-security-compliance-specialist-amazon-leo-security-assurance",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Arlington, Virginia, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Electrical Systems Engineer",
+  "url": "https://www.amazon.jobs/en/jobs/10622782/electrical-systems-engineer",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Systems Development Engineer, Leo Ground Infrastructure Operations",
+  "url": "https://www.amazon.jobs/en/jobs/10622290/systems-development-engineer-leo-ground-infrastructure-operations",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Sydney, New South Wales, AUS",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Structural Engineer, ALG",
+  "url": "https://www.amazon.jobs/en/jobs/10622588/senior-structural-engineer-alg",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Northridge, California, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Network Development Engineer, Leo Ground Infrastructure Operations",
+  "url": "https://www.amazon.jobs/en/jobs/10622454/network-development-engineer-leo-ground-infrastructure-operations",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Sydney, New South Wales, AUS",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Software Development Manager, Software Defined Network Control Plane",
   "url": "https://www.amazon.jobs/en/jobs/10619654/software-development-manager-software-defined-network-control-plane",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Test Process Engineer, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10621314/test-process-engineer-amazon-leo",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Bellevue, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "OISL MFG Technician III, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10622611/oisl-mfg-technician-iii-amazon-leo",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Industrialization Engineer, Manufacturing Systems Engineering",
+  "url": "https://www.amazon.jobs/en/jobs/10620680/industrialization-engineer-manufacturing-systems-engineering",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Lead, Licensing & Regulatory Affairs, Amazon Leo Global Licensing - EMEA",
+  "url": "https://www.amazon.jobs/en/jobs/10621191/lead-licensing-regulatory-affairs-amazon-leo-global-licensing-emea",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "London, England, GBR",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Policy, regulatory & spectrum",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Country Launch TPM, Leo Expansions",
+  "url": "https://www.amazon.jobs/en/jobs/10619067/country-launch-tpm-leo-expansions",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "London, England, GBR",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Program & project management",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Financial Analyst, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10620990/financial-analyst-amazon-leo",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "London, England, GBR",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Power Electronics Engineer, Amazon Leo Customer Terminal",
+  "url": "https://www.amazon.jobs/en/jobs/10620458/power-electronics-engineer-amazon-leo-customer-terminal",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Software Dev Engineer, Amazon Leo AI Foundations",
+  "url": "https://www.amazon.jobs/en/jobs/10622580/software-dev-engineer-amazon-leo-ai-foundations",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Sr. Product Manager - Tech, RL Supply Chain, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10622594/sr-product-manager-tech-rl-supply-chain-amazon-leo",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Manufacturing Engineer (M-F Night Shift) - Space Hardware, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10622546/manufacturing-engineer-m-f-night-shift-space-hardware-amazon-leo",
   "company": "Amazon Leo",
   "sector": "Satcom & connectivity",
   "location": "Redmond, Washington, USA",
@@ -220,17 +1045,6 @@
   "remote": false
  },
  {
-  "title": "IRIS2 Tools and Methodology Engineer",
-  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-IRIS2-Tools-and-Methodology-Engineer-92130/1371870157/",
-  "company": "Eutelsat OneWeb",
-  "sector": "Satcom & connectivity",
-  "location": "FR",
-  "posted": "2026-12-06T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Head of Contracts IRIS2",
   "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Head-of-Contracts-IRIS2-92130/1371815857/",
   "company": "Eutelsat OneWeb",
@@ -315,17 +1129,6 @@
   "location": "Bellevue, Washington, USA",
   "posted": "2026-12-06T00:00+00:00",
   "function": "Program & project management",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Software Development Engineer, Leo Manufacturing Software Systems",
-  "url": "https://www.amazon.jobs/en/jobs/10620683/software-development-engineer-leo-manufacturing-software-systems",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Bellevue, Washington, USA",
-  "posted": "2026-12-06T00:00+00:00",
-  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -506,17 +1309,6 @@
   "remote": false
  },
  {
-  "title": "Software Engineer- CDN Platform, Early Career",
-  "url": "https://careers.viasat.com/jobs/8658",
-  "company": "Viasat",
-  "sector": "Satcom & connectivity",
-  "location": "Remote - Brazil, Brazil",
-  "posted": "2026-12-04T22:30+00:00",
-  "function": "Engineering & technical",
-  "early": true,
-  "remote": true
- },
- {
   "title": "Human Resources Business Partner (Starlink)",
   "url": "https://boards.greenhouse.io/spacex/jobs/8971860002?gh_jid=8971860002",
   "company": "SpaceX (Starlink roles)",
@@ -639,10 +1431,10 @@
  },
  {
   "title": "Process Specialist, Change Management (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8972665002?gh_jid=8972665002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8972617002?gh_jid=8972617002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
+  "location": "Bastrop, TX",
   "posted": "2026-12-04T19:50+00:00",
   "function": "Other",
   "early": false,
@@ -650,10 +1442,10 @@
  },
  {
   "title": "Process Specialist, Change Management (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8972617002?gh_jid=8972617002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8972665002?gh_jid=8972665002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Bastrop, TX",
+  "location": "Redmond, WA",
   "posted": "2026-12-04T19:50+00:00",
   "function": "Other",
   "early": false,
@@ -847,28 +1639,6 @@
   "remote": false
  },
  {
-  "title": "Senior Inventory Coordinator I",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217180003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, CA",
-  "posted": "2026-12-04T14:10+00:00",
-  "function": "Operations & supply chain",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Inventory Coordinator II",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217178003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, CA",
-  "posted": "2026-12-04T14:09+00:00",
-  "function": "Operations & supply chain",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Indirect Sourcing Specialist",
   "url": "https://jobs.ashbyhq.com/iceye/50d0ed68-2815-4099-b321-3b02174b9dad",
   "company": "ICEYE",
@@ -990,17 +1760,6 @@
   "remote": true
  },
  {
-  "title": "(Senior) Engineer, Payload",
-  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-Payload/1445406233/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
-  "posted": "2026-12-04T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Manager, Talent Management & Engagement",
   "url": "https://careers.ses.com/job/McLean-Manager%2C-Talent-Management-&-Engagement-VA-22101/1435046833/",
   "company": "SES",
@@ -1023,11 +1782,33 @@
   "remote": false
  },
  {
-  "title": "Senior Engineer, Terrestrial Network",
-  "url": "https://careers.ses.com/job/McLean-Senior-Engineer%2C-Terrestrial-Network-VA-22101/1445406533/",
+  "title": "Associate Legal Counsel",
+  "url": "https://careers.ses.com/job/Betzdorf-Associate-Legal-Counsel/1445248733/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "McLean, VA, US",
+  "location": "Betzdorf, LU",
+  "posted": "2026-12-04T00:00+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Technician, Network Operations (JNOC)",
+  "url": "https://careers.ses.com/job/Tokyo-Technician%2C-Network-Operations-%28JNOC%29/1445025933/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Tokyo, JP",
+  "posted": "2026-12-04T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "(Senior) Engineer, Payload",
+  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-Payload/1445406233/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU",
   "posted": "2026-12-04T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -1045,33 +1826,11 @@
   "remote": false
  },
  {
-  "title": "Technician, Network Operations (JNOC)",
-  "url": "https://careers.ses.com/job/Tokyo-Technician%2C-Network-Operations-%28JNOC%29/1445025933/",
+  "title": "Senior Engineer, Terrestrial Network",
+  "url": "https://careers.ses.com/job/McLean-Senior-Engineer%2C-Terrestrial-Network-VA-22101/1445406533/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Tokyo, JP",
-  "posted": "2026-12-04T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Associate Legal Counsel",
-  "url": "https://careers.ses.com/job/Betzdorf-Associate-Legal-Counsel/1445248733/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
-  "posted": "2026-12-04T00:00+00:00",
-  "function": "Corporate",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "(Senior) Engineer, Service Exploitation and KPIs, IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-Service-Exploitation-and-KPIs%2C-IRIS2/1205578901/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
+  "location": "McLean, VA, US",
   "posted": "2026-12-04T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -1089,13 +1848,13 @@
   "remote": false
  },
  {
-  "title": "Project Manager, Services & Operations Support, IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-Project-Manager%2C-Services-&-Operations-Support%2C-IRIS2-L-6815/1463402633/",
+  "title": "(Senior) Engineer, Service Exploitation and KPIs, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-Service-Exploitation-and-KPIs%2C-IRIS2/1205578901/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU, L-6815",
+  "location": "Betzdorf, LU",
   "posted": "2026-12-04T00:00+00:00",
-  "function": "Program & project management",
+  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -1105,6 +1864,17 @@
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Unterföhring, DE, D-85774",
+  "posted": "2026-12-04T00:00+00:00",
+  "function": "Program & project management",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Project Manager, Services & Operations Support, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-Project-Manager%2C-Services-&-Operations-Support%2C-IRIS2-L-6815/1463402633/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU, L-6815",
   "posted": "2026-12-04T00:00+00:00",
   "function": "Program & project management",
   "early": false,
@@ -1254,17 +2024,6 @@
   "remote": false
  },
  {
-  "title": "Internal Auditor, Temporary",
-  "url": "https://careers.viasat.com/jobs/10082",
-  "company": "Viasat",
-  "sector": "Satcom & connectivity",
-  "location": "Remote (excluding ND, VT, or RI), United States",
-  "posted": "2026-12-03T23:36+00:00",
-  "function": "Corporate",
-  "early": false,
-  "remote": true
- },
- {
   "title": "Software Engineer I",
   "url": "https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002",
   "company": "Relativity Space",
@@ -1272,17 +2031,6 @@
   "location": "Long Beach, California, United States",
   "posted": "2026-12-03T22:58+00:00",
   "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Talent Acquisition Partner II",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223961003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, CA",
-  "posted": "2026-12-03T22:56+00:00",
-  "function": "Corporate",
   "early": false,
   "remote": false
  },
@@ -1364,17 +2112,6 @@
   "remote": false
  },
  {
-  "title": "Senior Radar Phase Array Engineer I",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8221662003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, CA",
-  "posted": "2026-12-03T21:54+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Staff Cross Mission Systems Engineer",
   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5316458007",
   "company": "Muon Space",
@@ -1386,56 +2123,12 @@
   "remote": true
  },
  {
-  "title": "Senior Contracts Manager",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223921003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Albuquerque, NM",
-  "posted": "2026-12-03T21:35+00:00",
-  "function": "Other",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Principal Contracts Manager",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8221828003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Albuquerque, NM",
-  "posted": "2026-12-03T21:32+00:00",
-  "function": "Other",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Office Administrator",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223894003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Middle River, MD",
-  "posted": "2026-12-03T21:30+00:00",
-  "function": "Corporate",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Senior Cloud Network Engineer",
   "url": "https://jobs.ashbyhq.com/iceye/65672a82-d0bd-4f86-99d6-5d35432453fd",
   "company": "ICEYE",
   "sector": "Data & Earth observation",
   "location": "Espoo",
   "posted": "2026-12-03T20:16+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior Quality Engineer I",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223754003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Tucson, AZ",
-  "posted": "2026-12-03T20:01+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -1459,39 +2152,6 @@
   "location": "Bastrop, TX",
   "posted": "2026-12-03T20:00+00:00",
   "function": "Corporate",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior FPGA Engineer II",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223695003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, CA",
-  "posted": "2026-12-03T19:35+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Assembly Technician - Reaction Wheels-2",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223600003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Auckland, NZ",
-  "posted": "2026-12-03T19:20+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Composites Engineer II",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8221666003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Albuquerque, NM",
-  "posted": "2026-12-03T18:39+00:00",
-  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -1760,17 +2420,6 @@
   "remote": false
  },
  {
-  "title": "Thermofluids Engineer",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223047003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Auckland, NZ",
-  "posted": "2026-12-03T03:39+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "NOC Controller",
   "url": "https://careers.viasat.com/jobs/11864",
   "company": "Viasat",
@@ -1778,17 +2427,6 @@
   "location": "Batam, Indonesia",
   "posted": "2026-12-03T03:16+00:00",
   "function": "Corporate",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Avionics Hardware Engineer - Electron",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223058003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Auckland, NZ",
-  "posted": "2026-12-03T02:56+00:00",
-  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -1954,17 +2592,6 @@
   "location": "Redmond, Washington, USA",
   "posted": "2026-12-03T00:00+00:00",
   "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Security Manager, Amazon Leo Physical Security, Amazon Corporate Security",
-  "url": "https://www.amazon.jobs/en/jobs/10620380/security-manager-amazon-leo-physical-security-amazon-corporate-security",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Kennedy Space Center, Florida, USA",
-  "posted": "2026-12-03T00:00+00:00",
-  "function": "Business & sales",
   "early": false,
   "remote": false
  },
@@ -2167,17 +2794,6 @@
   "remote": false
  },
  {
-  "title": "Senior RF Test Engineer I",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8222582003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, CA",
-  "posted": "2026-12-02T23:28+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Launch Integration Technician I",
   "url": "https://boards.greenhouse.io/relativity/jobs/8967650002?gh_jid=8967650002",
   "company": "Relativity Space",
@@ -2250,17 +2866,6 @@
   "sector": "Satcom & connectivity",
   "location": "Midland, Texas, United States",
   "posted": "2026-12-02T22:34+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Engineering Technician",
-  "url": "https://careers.viasat.com/jobs/11238",
-  "company": "Viasat",
-  "sector": "Satcom & connectivity",
-  "location": "Tempe, Arizona",
-  "posted": "2026-12-02T22:17+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -2365,17 +2970,6 @@
   "remote": false
  },
  {
-  "title": "Principal Cybersecurity Engineer",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8221751003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, CA",
-  "posted": "2026-12-02T21:09+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Vice President, IT",
   "url": "https://ast-science.com/company/careers/?gh_jid=4760216005",
   "company": "AST SpaceMobile",
@@ -2383,17 +2977,6 @@
   "location": "Dallas, Texas, United States",
   "posted": "2026-12-02T21:03+00:00",
   "function": "IT & security",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Director - Corporate FP&A",
-  "url": "https://careers.viasat.com/jobs/11765",
-  "company": "Viasat",
-  "sector": "Satcom & connectivity",
-  "location": "Carlsbad, California",
-  "posted": "2026-12-02T20:54+00:00",
-  "function": "Corporate",
   "early": false,
   "remote": false
  },
@@ -2464,17 +3047,6 @@
   "remote": false
  },
  {
-  "title": "Factory Test Technician III - 1st shift",
-  "url": "https://boards.greenhouse.io/relativity/jobs/8961362002?gh_jid=8961362002",
-  "company": "Relativity Space",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, California, United States",
-  "posted": "2026-12-02T17:33+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Director of Business Development, EMEA Defense & Intelligence",
   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429012",
   "company": "Planet",
@@ -2515,28 +3087,6 @@
   "location": "Bastrop, TX",
   "posted": "2026-12-02T16:09+00:00",
   "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Software Engineer, Tasking",
-  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8435794",
-  "company": "Planet",
-  "sector": "Data & Earth observation",
-  "location": "Berlin, Germany",
-  "posted": "2026-12-02T15:46+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Material Planner I",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8220141003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, CA",
-  "posted": "2026-12-02T15:45+00:00",
-  "function": "Operations & supply chain",
   "early": false,
   "remote": false
  },
@@ -2739,17 +3289,6 @@
   "remote": false
  },
  {
-  "title": "Reliability Engineer, Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10619514/reliability-engineer-amazon-leo",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, Washington, USA",
-  "posted": "2026-12-02T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Equipment Operations Engineer, Leo Machine Shop",
   "url": "https://www.amazon.jobs/en/jobs/10618573/equipment-operations-engineer-leo-machine-shop",
   "company": "Amazon Leo",
@@ -2926,17 +3465,6 @@
   "remote": false
  },
  {
-  "title": "Avionics Integration Lead",
-  "url": "https://boards.greenhouse.io/relativity/jobs/8967887002?gh_jid=8967887002",
-  "company": "Relativity Space",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, California, United States",
-  "posted": "2026-12-01T23:20+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "EHS Specialist - Emergency Management",
   "url": "https://ursamajor.com/careers/?gh_jid=4759827005",
   "company": "Ursa Major",
@@ -3014,17 +3542,6 @@
   "remote": true
  },
  {
-  "title": "Supervisor, Failure Analysis Lab (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8967137002?gh_jid=8967137002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Bastrop, TX",
-  "posted": "2026-12-01T20:39+00:00",
-  "function": "Other",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Supervisor, Hardware Reliability (Starlink)",
   "url": "https://boards.greenhouse.io/spacex/jobs/8967074002?gh_jid=8967074002",
   "company": "SpaceX (Starlink roles)",
@@ -3097,50 +3614,6 @@
   "sector": "Satcom & connectivity",
   "location": "Hawthorne, CA",
   "posted": "2026-12-01T18:07+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Lead, Manufacturing Test Engineer",
-  "url": "https://boards.greenhouse.io/relativity/jobs/8956608002?gh_jid=8956608002",
-  "company": "Relativity Space",
-  "sector": "Launch & spacecraft",
-  "location": "Long Beach, California, United States",
-  "posted": "2026-12-01T18:07+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Data Scientist, Product",
-  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8431729",
-  "company": "Planet",
-  "sector": "Data & Earth observation",
-  "location": "Haarlem, Netherlands",
-  "posted": "2026-12-01T18:03+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Data Scientist, Product",
-  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8433106",
-  "company": "Planet",
-  "sector": "Data & Earth observation",
-  "location": "Graz, Austria",
-  "posted": "2026-12-01T18:03+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Data Scientist, Product",
-  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8433105",
-  "company": "Planet",
-  "sector": "Data & Earth observation",
-  "location": "Ljubljana, Slovenia",
-  "posted": "2026-12-01T18:03+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -3235,10 +3708,10 @@
  },
  {
   "title": "Sr. Wireless Software Engineer (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8966213002?gh_jid=8966213002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
+  "location": "Palo Alto, CA",
   "posted": "2026-12-01T16:22+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -3246,10 +3719,10 @@
  },
  {
   "title": "Sr. Wireless Software Engineer (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8966213002?gh_jid=8966213002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Palo Alto, CA",
+  "location": "Redmond, WA",
   "posted": "2026-12-01T16:22+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -3323,17 +3796,6 @@
  },
  {
   "title": "Senior Product Manager, Civil Government Solutions",
-  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429119",
-  "company": "Planet",
-  "sector": "Data & Earth observation",
-  "location": "Graz, Austria",
-  "posted": "2026-12-01T12:34+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior Product Manager, Civil Government Solutions",
   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8414721",
   "company": "Planet",
   "sector": "Data & Earth observation",
@@ -3349,6 +3811,17 @@
   "company": "Planet",
   "sector": "Data & Earth observation",
   "location": "Haarlem, Netherlands",
+  "posted": "2026-12-01T12:34+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Product Manager, Civil Government Solutions",
+  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429119",
+  "company": "Planet",
+  "sector": "Data & Earth observation",
+  "location": "Graz, Austria",
   "posted": "2026-12-01T12:34+00:00",
   "function": "Business & sales",
   "early": false,
@@ -3411,10 +3884,10 @@
  },
  {
   "title": "Wireless Software Engineer (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
+  "location": "Palo Alto, CA",
   "posted": "2026-12-01T00:12+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -3422,10 +3895,10 @@
  },
  {
   "title": "Wireless Software Engineer (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Palo Alto, CA",
+  "location": "Redmond, WA",
   "posted": "2026-12-01T00:12+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -3444,6 +3917,17 @@
  },
  {
   "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8965864002?gh_jid=8965864002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, WA",
+  "posted": "2026-12-01T00:03+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
   "url": "https://boards.greenhouse.io/spacex/jobs/8965853002?gh_jid=8965853002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
@@ -3454,12 +3938,12 @@
   "remote": false
  },
  {
-  "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8965864002?gh_jid=8965864002",
-  "company": "SpaceX (Starlink roles)",
+  "title": "(Senior) Analyst, Revenue and Billing",
+  "url": "https://careers.ses.com/job/Chennai%2C-Tamil-Nadu-%28Senior%29-Analyst%2C-Revenue-and-Billing-600-089/1462309133/",
+  "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
-  "posted": "2026-12-01T00:03+00:00",
+  "location": "Chennai, Tamil Nadu, IN, 600 089",
+  "posted": "2026-12-01T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -3472,17 +3956,6 @@
   "location": "Betzdorf, LU, L-6815",
   "posted": "2026-12-01T00:00+00:00",
   "function": "Other",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "(Senior) Analyst, Revenue and Billing",
-  "url": "https://careers.ses.com/job/Chennai%2C-Tamil-Nadu-%28Senior%29-Analyst%2C-Revenue-and-Billing-600-089/1462309133/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Chennai, Tamil Nadu, IN, 600 089",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -3569,105 +4042,6 @@
   "company": "Amazon Leo",
   "sector": "Satcom & connectivity",
   "location": "Redmond, Washington, USA",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Software Development Engineer, Amazon Leo for Government",
-  "url": "https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, Washington, USA",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Principal Operations TPM, Amazon Leo Electronic Supply Chain",
-  "url": "https://www.amazon.jobs/en/jobs/10617957/principal-operations-tpm-amazon-leo-electronic-supply-chain",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Bellevue, Washington, USA",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Program & project management",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Manager, Test Engineering, Avionics Test Engineering",
-  "url": "https://www.amazon.jobs/en/jobs/10617987/manager-test-engineering-avionics-test-engineering",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, Washington, USA",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Front-End Engineer, Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10618399/front-end-engineer-amazon-leo",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, Washington, USA",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Software Development Manager, Leo Autopilot",
-  "url": "https://www.amazon.jobs/en/jobs/10615982/software-development-manager-leo-autopilot",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, Washington, USA",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Sr. Marketing Manager, Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10617111/sr-marketing-manager-amazon-leo",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "London, England, GBR",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Corporate",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Technical Program Manager, Amazon Leo Ground Infrastructure Services",
-  "url": "https://www.amazon.jobs/en/jobs/10618474/technical-program-manager-amazon-leo-ground-infrastructure-services",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Bellevue, Washington, USA",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Program & project management",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Sr. Avionics Hardware Test Engineer, Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10617991/sr-avionics-hardware-test-engineer-amazon-leo",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, Washington, USA",
-  "posted": "2026-12-01T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior Thermal Design Engineer, Hardware Development Engineer III",
-  "url": "https://www.amazon.jobs/en/jobs/10617365/senior-thermal-design-engineer-hardware-development-engineer-iii",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Northridge, California, USA",
   "posted": "2026-12-01T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -3774,17 +4148,6 @@
  },
  {
   "title": "Infrastructure Engineer (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
-  "posted": "2026-11-30T22:29+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Infrastructure Engineer (Starlink)",
   "url": "https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
@@ -3796,10 +4159,32 @@
  },
  {
   "title": "Infrastructure Engineer (Starlink)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, WA",
+  "posted": "2026-11-30T22:29+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Infrastructure Engineer (Starlink)",
   "url": "https://boards.greenhouse.io/spacex/jobs/8966177002?gh_jid=8966177002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
   "location": "Hawthorne, CA",
+  "posted": "2026-11-30T22:28+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Sr. Infrastructure Engineer (Starlink)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8966188002?gh_jid=8966188002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Palo Alto, CA",
   "posted": "2026-11-30T22:28+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -3822,17 +4207,6 @@
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
   "location": "Hawthorne, CA",
-  "posted": "2026-11-30T22:28+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Sr. Infrastructure Engineer (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8966188002?gh_jid=8966188002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Palo Alto, CA",
   "posted": "2026-11-30T22:28+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -3895,10 +4269,10 @@
  },
  {
   "title": "Wireless Firmware Engineer (Starlink Mobile)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Palo Alto, CA",
+  "location": "Redmond, WA",
   "posted": "2026-11-30T20:28+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -3906,10 +4280,10 @@
  },
  {
   "title": "Wireless Firmware Engineer (Starlink Mobile)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
+  "location": "Palo Alto, CA",
   "posted": "2026-11-30T20:28+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -4104,10 +4478,10 @@
  },
  {
   "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8959057002?gh_jid=8959057002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8959051002?gh_jid=8959051002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Hawthorne, CA",
+  "location": "Redmond, WA",
   "posted": "2026-11-30T16:01+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -4115,10 +4489,10 @@
  },
  {
   "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8959061002?gh_jid=8959061002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8959057002?gh_jid=8959057002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Bastrop, TX",
+  "location": "Hawthorne, CA",
   "posted": "2026-11-30T16:01+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -4137,44 +4511,11 @@
  },
  {
   "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8959051002?gh_jid=8959051002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8959061002?gh_jid=8959061002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
+  "location": "Bastrop, TX",
   "posted": "2026-11-30T16:01+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Site Reliability Engineer, Observability (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
-  "posted": "2026-11-30T16:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Site Reliability Engineer, Observability (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Palo Alto, CA",
-  "posted": "2026-11-30T16:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Site Reliability Engineer, Observability (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Hawthorne, CA",
-  "posted": "2026-11-30T16:00+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -4246,12 +4587,12 @@
   "remote": false
  },
  {
-  "title": "GIS Analyst",
-  "url": "https://jobs.ashbyhq.com/iceye/dfa0bbaf-5c61-4127-a2e8-e55d06769a1d",
-  "company": "ICEYE",
-  "sector": "Data & Earth observation",
-  "location": "Espoo",
-  "posted": "2026-11-30T08:06+00:00",
+  "title": "Principal Software Developer",
+  "url": "https://jobs.lever.co/telesat/4fdecde3-f840-4657-8109-47f6cc90a4ce",
+  "company": "Telesat",
+  "sector": "Satcom & connectivity",
+  "location": "Ottawa, Ontario",
+  "posted": "2026-11-30T04:18+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -4279,118 +4620,8 @@
   "remote": false
  },
  {
-  "title": "Sr. Optical Network Engineer, Inter-satellite Link Avionics",
-  "url": "https://www.amazon.jobs/en/jobs/10617239/sr-optical-network-engineer-inter-satellite-link-avionics",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, Washington, USA",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Sr. TPM – Satellite RF Payload, Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10617226/sr-tpm-satellite-rf-payload-amazon-leo",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "San Diego, California, USA",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Program & project management",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Sr ATE Test Engineer, Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10616538/sr-ate-test-engineer-amazon-leo",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Sunnyvale, California, USA",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Software Development Manager",
-  "url": "https://www.amazon.jobs/en/jobs/10617124/software-development-manager",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, Washington, USA",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Tier 2 Technical Care Associate (French speaker), Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10616635/tier-2-technical-care-associate-french-speaker-amazon-leo",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Cairo, EGY",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Tier 2 Technical Care Associate (German speaker), Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10616634/tier-2-technical-care-associate-german-speaker-amazon-leo",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Cairo, EGY",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Sr Account Exec, US FedCiv, Amazon Leo for Government",
-  "url": "https://www.amazon.jobs/en/jobs/10616979/sr-account-exec-us-fedciv-amazon-leo-for-government",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Arlington, Virginia, USA",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Account Exec, US FedCiv, Amazon Leo for Government",
-  "url": "https://www.amazon.jobs/en/jobs/10616978/account-exec-us-fedciv-amazon-leo-for-government",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Arlington, Virginia, USA",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Salesforce Engineer , Amazon Leo Government",
-  "url": "https://www.amazon.jobs/en/jobs/10617101/salesforce-engineer-amazon-leo-government",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Bellevue, Washington, USA",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Sr. Forward Deployed Engineer, Leo Intelligence Technologies",
-  "url": "https://www.amazon.jobs/en/jobs/10617134/sr-forward-deployed-engineer-leo-intelligence-technologies",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Bellevue, Washington, USA",
-  "posted": "2026-11-30T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior Engineer, MEO Spacecraft, IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-MEO-Spacecraft%2C-IRIS2/1443925733/",
+  "title": "(Senior) Engineer, Constellation Simulation, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-Constellation-Simulation%2C-IRIS2/1443917733/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Betzdorf, LU",
@@ -4400,8 +4631,8 @@
   "remote": false
  },
  {
-  "title": "(Senior) Engineer, Constellation Simulation, IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-Constellation-Simulation%2C-IRIS2/1443917733/",
+  "title": "Senior Engineer, MEO Spacecraft, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-MEO-Spacecraft%2C-IRIS2/1443925733/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Betzdorf, LU",
@@ -4433,13 +4664,13 @@
   "remote": false
  },
  {
-  "title": "Product Owner",
-  "url": "https://careers.ses.com/job/Bucharest-Product-Owner/1452808833/",
+  "title": "Analyst, Group Financial Reporting",
+  "url": "https://careers.ses.com/job/Bucharest-Analyst%2C-Group-Financial-Reporting/1452800033/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Bucharest, RO",
   "posted": "2026-11-28T00:00+00:00",
-  "function": "Other",
+  "function": "Corporate",
   "early": false,
   "remote": false
  },
@@ -4455,13 +4686,13 @@
   "remote": false
  },
  {
-  "title": "Analyst, Group Financial Reporting",
-  "url": "https://careers.ses.com/job/Bucharest-Analyst%2C-Group-Financial-Reporting/1452800033/",
+  "title": "Product Owner",
+  "url": "https://careers.ses.com/job/Bucharest-Product-Owner/1452808833/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Bucharest, RO",
   "posted": "2026-11-28T00:00+00:00",
-  "function": "Corporate",
+  "function": "Other",
   "early": false,
   "remote": false
  },
@@ -4527,17 +4758,6 @@
   "sector": "Satcom & connectivity",
   "location": "Toronto, Ontario",
   "posted": "2026-11-27T22:06+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Electrical Test Specialist, PCB (Starlink/Starmind)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8943549002?gh_jid=8943549002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Bastrop, TX",
-  "posted": "2026-11-27T17:19+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -4675,24 +4895,24 @@
   "remote": false
  },
  {
-  "title": "Sr. Software Engineer, High Performance Computing (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8962788002?gh_jid=8962788002",
-  "company": "SpaceX (Starlink roles)",
+  "title": "Senior Controller",
+  "url": "https://careers.ses.com/job/McLean-Senior-Controller-VA-22101/1414525833/",
+  "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Palo Alto, CA",
-  "posted": "2026-11-26T00:34+00:00",
-  "function": "Engineering & technical",
+  "location": "McLean, VA, US",
+  "posted": "2026-11-26T00:00+00:00",
+  "function": "Corporate",
   "early": false,
   "remote": false
  },
  {
-  "title": "Sr. Software Engineer, High Performance Computing (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8962786002?gh_jid=8962786002",
-  "company": "SpaceX (Starlink roles)",
+  "title": "Technical Program Manager - Systems Engineering & IVV , meoSphere",
+  "url": "https://careers.ses.com/job/Betzdorf-Technical-Program-Manager-Systems-Engineering-&-IVV-%2C-meoSphere/1437876133/",
+  "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
-  "posted": "2026-11-26T00:34+00:00",
-  "function": "Engineering & technical",
+  "location": "Betzdorf, LU",
+  "posted": "2026-11-26T00:00+00:00",
+  "function": "Program & project management",
   "early": false,
   "remote": false
  },
@@ -4708,17 +4928,6 @@
   "remote": false
  },
  {
-  "title": "Senior Controller",
-  "url": "https://careers.ses.com/job/McLean-Senior-Controller-VA-22101/1414525833/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "McLean, VA, US",
-  "posted": "2026-11-26T00:00+00:00",
-  "function": "Corporate",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Technician, Teleport Operations, Castle Rock",
   "url": "https://careers.ses.com/job/Castle-Rock-Technician%2C-Teleport-Operations%2C-Castle-Rock-ND-80104/1391439033/",
   "company": "SES",
@@ -4726,17 +4935,6 @@
   "location": "Castle Rock, US, 80104",
   "posted": "2026-11-26T00:00+00:00",
   "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Technical Program Manager - Systems Engineering & IVV , meoSphere",
-  "url": "https://careers.ses.com/job/Betzdorf-Technical-Program-Manager-Systems-Engineering-&-IVV-%2C-meoSphere/1437876133/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
-  "posted": "2026-11-26T00:00+00:00",
-  "function": "Program & project management",
   "early": false,
   "remote": false
  },
@@ -4759,17 +4957,6 @@
   "location": "Betzdorf, LU, L-6815",
   "posted": "2026-11-26T00:00+00:00",
   "function": "Operations & supply chain",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Specialist, Fixed Assets",
-  "url": "https://careers.ses.com/job/Chennai%2C-Tamil-Nadu-Specialist%2C-Fixed-Assets-600-089/1461066433/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Chennai, Tamil Nadu, IN, 600 089",
-  "posted": "2026-11-26T00:00+00:00",
-  "function": "Other",
   "early": false,
   "remote": false
  },
@@ -4829,17 +5016,6 @@
   "remote": false
  },
  {
-  "title": "Senior Manager, Vendor Relationships & Performance",
-  "url": "https://careers.eutelsat.com/job/Dubai-Senior-Manager%2C-Vendor-Relationships-&-Performance-ND/1378614957/",
-  "company": "Eutelsat OneWeb",
-  "sector": "Satcom & connectivity",
-  "location": "FR",
-  "posted": "2026-11-26T00:00+00:00",
-  "function": "Other",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Senior Manager, Vendor Relationships & Strategy",
   "url": "https://careers.eutelsat.com/job/Dubai-Senior-Manager%2C-Vendor-Relationships-&-Strategy-ND/1378602857/",
   "company": "Eutelsat OneWeb",
@@ -4858,6 +5034,17 @@
   "location": "FR",
   "posted": "2026-11-26T00:00+00:00",
   "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Manager, Vendor Relationships & Performance",
+  "url": "https://careers.eutelsat.com/job/Dubai-Senior-Manager%2C-Vendor-Relationships-&-Performance-ND/1378614957/",
+  "company": "Eutelsat OneWeb",
+  "sector": "Satcom & connectivity",
+  "location": "FR",
+  "posted": "2026-11-26T00:00+00:00",
+  "function": "Other",
   "early": false,
   "remote": false
  },
@@ -5005,35 +5192,13 @@
   "remote": false
  },
  {
-  "title": "Manager, Enterprise Program",
-  "url": "https://careers.ses.com/job/McLean-Manager%2C-Enterprise-Program-OH-22102-5971/1451746233/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "McLean, US, 22102-5971",
-  "posted": "2026-11-25T00:00+00:00",
-  "function": "Other",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Controller, Spacecraft Operations",
-  "url": "https://careers.ses.com/job/Betzdorf-Controller%2C-Spacecraft-Operations-L-6815/1451841333/",
+  "title": "Director, AI Engineering and Solutions",
+  "url": "https://careers.ses.com/job/Betzdorf-Director%2C-AI-Engineering-and-Solutions-L-6815/1451809033/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Betzdorf, LU, L-6815",
   "posted": "2026-11-25T00:00+00:00",
-  "function": "Corporate",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior Controller",
-  "url": "https://careers.ses.com/job/Bucharest-Senior-Controller-RO-020339/1451663033/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Bucharest, RO, RO-020339",
-  "posted": "2026-11-25T00:00+00:00",
-  "function": "Corporate",
+  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -5049,13 +5214,24 @@
   "remote": false
  },
  {
-  "title": "Director, AI Engineering and Solutions",
-  "url": "https://careers.ses.com/job/Betzdorf-Director%2C-AI-Engineering-and-Solutions-L-6815/1451809033/",
+  "title": "Senior Controller",
+  "url": "https://careers.ses.com/job/Bucharest-Senior-Controller-RO-020339/1451663033/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Bucharest, RO, RO-020339",
+  "posted": "2026-11-25T00:00+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Controller, Spacecraft Operations",
+  "url": "https://careers.ses.com/job/Betzdorf-Controller%2C-Spacecraft-Operations-L-6815/1451841333/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Betzdorf, LU, L-6815",
   "posted": "2026-11-25T00:00+00:00",
-  "function": "Engineering & technical",
+  "function": "Corporate",
   "early": false,
   "remote": false
  },
@@ -5082,22 +5258,11 @@
   "remote": false
  },
  {
-  "title": "Infrastructure Engineer - Nutanix Virtualized Infrastructure",
-  "url": "https://careers.ses.com/job/Betzdorf-Infrastructure-Engineer-Nutanix-Virtualized-Infrastructure/1441724033/",
+  "title": "(Senior) Engineer, UHF Payload Systems, IRIS2",
+  "url": "https://careers.ses.com/job/Munich-%28Unterf%C3%B6hring%29-%28Senior%29-Engineer%2C-UHF-Payload-Systems%2C-IRIS2/1400701533/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
-  "posted": "2026-11-25T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Network Engineer - Secure Network, Perimeter, and Connectivity Services",
-  "url": "https://careers.ses.com/job/Betzdorf-Network-Engineer-Secure-Network%2C-Perimeter%2C-and-Connectivity-Services/1441720933/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
+  "location": "Munich (Unterföhring), DE",
   "posted": "2026-11-25T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -5115,6 +5280,17 @@
   "remote": false
  },
  {
+  "title": "Network Engineer - Secure Network, Perimeter, and Connectivity Services",
+  "url": "https://careers.ses.com/job/Betzdorf-Network-Engineer-Secure-Network%2C-Perimeter%2C-and-Connectivity-Services/1441720933/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU",
+  "posted": "2026-11-25T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Ground Operations Engineer, Network, User Terminals & Assurance, IRIS2",
   "url": "https://careers.ses.com/job/Betzdorf-Ground-Operations-Engineer%2C-Network%2C-User-Terminals-&-Assurance%2C-IRIS2/1441798433/",
   "company": "SES",
@@ -5126,11 +5302,11 @@
   "remote": false
  },
  {
-  "title": "(Senior) Engineer, UHF Payload Systems, IRIS2",
-  "url": "https://careers.ses.com/job/Munich-%28Unterf%C3%B6hring%29-%28Senior%29-Engineer%2C-UHF-Payload-Systems%2C-IRIS2/1400701533/",
+  "title": "Infrastructure Engineer - Nutanix Virtualized Infrastructure",
+  "url": "https://careers.ses.com/job/Betzdorf-Infrastructure-Engineer-Nutanix-Virtualized-Infrastructure/1441724033/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Munich (Unterföhring), DE",
+  "location": "Betzdorf, LU",
   "posted": "2026-11-25T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -5199,17 +5375,6 @@
   "location": "Tukwila, WA",
   "posted": "2026-11-24T23:09+00:00",
   "function": "Operations & supply chain",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Embedded Software Designer (Networking)",
-  "url": "https://jobs.lever.co/kepler/5c5a8196-f7ac-470a-9773-a13f044d7a0c",
-  "company": "Kepler Communications",
-  "sector": "Satcom & connectivity",
-  "location": "Toronto, Ontario",
-  "posted": "2026-11-24T23:06+00:00",
-  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -5526,7 +5691,7 @@
   "url": "https://careers.viasat.com/jobs/9554",
   "company": "Viasat",
   "sector": "Satcom & connectivity",
-  "location": "Carlsbad, California",
+  "location": "Carlsbad, California; Tempe, Arizona",
   "posted": "2026-11-23T22:28+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -5709,13 +5874,13 @@
   "remote": false
  },
  {
-  "title": "Demand Planner",
-  "url": "https://careers.ses.com/job/Bucharest-Demand-Planner/1389902433/",
+  "title": "Information Security Analyst, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-Information-Security-Analyst%2C-IRIS2/1420653433/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Bucharest, RO",
+  "location": "Betzdorf, LU",
   "posted": "2026-11-23T00:00+00:00",
-  "function": "Operations & supply chain",
+  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -5731,22 +5896,22 @@
   "remote": false
  },
  {
-  "title": "Information Security Analyst, IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-Information-Security-Analyst%2C-IRIS2/1420653433/",
+  "title": "Demand Planner",
+  "url": "https://careers.ses.com/job/Bucharest-Demand-Planner/1389902433/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
+  "location": "Bucharest, RO",
   "posted": "2026-11-23T00:00+00:00",
-  "function": "Engineering & technical",
+  "function": "Operations & supply chain",
   "early": false,
   "remote": false
  },
  {
-  "title": "Senior Manager, IRIS2 Orchestration and Network Management",
-  "url": "https://careers.ses.com/job/Betzdorf-Senior-Manager%2C-IRIS2-Orchestration-and-Network-Management-L-6815/1459800133/",
+  "title": "Senior Specialist, Change Management",
+  "url": "https://careers.ses.com/job/Chennai%2C-Tamil-Nadu-Senior-Specialist%2C-Change-Management-600-089/1459703533/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU, L-6815",
+  "location": "Chennai, Tamil Nadu, IN, 600 089",
   "posted": "2026-11-23T00:00+00:00",
   "function": "Other",
   "early": false,
@@ -5764,11 +5929,11 @@
   "remote": false
  },
  {
-  "title": "Senior Specialist, Change Management",
-  "url": "https://careers.ses.com/job/Chennai%2C-Tamil-Nadu-Senior-Specialist%2C-Change-Management-600-089/1459703533/",
+  "title": "Senior Manager, IRIS2 Orchestration and Network Management",
+  "url": "https://careers.ses.com/job/Betzdorf-Senior-Manager%2C-IRIS2-Orchestration-and-Network-Management-L-6815/1459800133/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Chennai, Tamil Nadu, IN, 600 089",
+  "location": "Betzdorf, LU, L-6815",
   "posted": "2026-11-23T00:00+00:00",
   "function": "Other",
   "early": false,
@@ -5841,6 +6006,17 @@
   "remote": false
  },
  {
+  "title": "Senior Engineer, Payload Systems, meoSphere",
+  "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-Payload-Systems%2C-meoSphere/1380509533/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU",
+  "posted": "2026-11-22T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Senior Engineer, Systems Engineering Requirements, IRIS2",
   "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-Systems-Engineering-Requirements%2C-IRIS2/1405560533/",
   "company": "SES",
@@ -5854,17 +6030,6 @@
  {
   "title": "Senior Engineer, IVV & SW O-RAN Integration, IRIS2",
   "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-IVV-&-SW-O-RAN-Integration%2C-IRIS2/1409810033/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
-  "posted": "2026-11-22T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior Engineer, Payload Systems, meoSphere",
-  "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-Payload-Systems%2C-meoSphere/1380509533/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Betzdorf, LU",
@@ -5929,6 +6094,17 @@
   "remote": false
  },
  {
+  "title": "Senior Architect, Systems Verification & Validation, meoSphere",
+  "url": "https://careers.ses.com/job/Betzdorf-Senior-Architect%2C-Systems-Verification-&-Validation%2C-meoSphere/1441159433/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU",
+  "posted": "2026-11-21T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Senior Engineer, RF/Performance RAN Simulation, IRIS2",
   "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-RFPerformance-RAN-Simulation%2C-IRIS2/1409396333/",
   "company": "SES",
@@ -5956,17 +6132,6 @@
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Kockelscheuer, LU, L-1896",
-  "posted": "2026-11-21T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior Architect, Systems Verification & Validation, meoSphere",
-  "url": "https://careers.ses.com/job/Betzdorf-Senior-Architect%2C-Systems-Verification-&-Validation%2C-meoSphere/1441159433/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
   "posted": "2026-11-21T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -6182,17 +6347,6 @@
   "remote": false
  },
  {
-  "title": "Manager, Enterprise Architecture & Digital Transformation, IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-Manager%2C-Enterprise-Architecture-&-Digital-Transformation%2C-IRIS2/1429530633/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
-  "posted": "2026-11-20T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "(Senior) 5G O-RAN Orchestration & SMO Engineer",
   "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-5G-O-RAN-Orchestration-&-SMO-Engineer/1380516133/",
   "company": "SES",
@@ -6204,8 +6358,8 @@
   "remote": false
  },
  {
-  "title": "(Senior) Engineer, 5G NTN Integration & Verification, meoSphere",
-  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-5G-NTN-Integration-&-Verification%2C-meoSphere/1380527333/",
+  "title": "Manager, Enterprise Architecture & Digital Transformation, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-Manager%2C-Enterprise-Architecture-&-Digital-Transformation%2C-IRIS2/1429530633/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Betzdorf, LU",
@@ -6228,6 +6382,17 @@
  {
   "title": "Senior Engineer, Quality, Satellite Manufacturing",
   "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-Quality%2C-Satellite-Manufacturing/1380502333/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU",
+  "posted": "2026-11-20T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "(Senior) Engineer, 5G NTN Integration & Verification, meoSphere",
+  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-5G-NTN-Integration-&-Verification%2C-meoSphere/1380527333/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Betzdorf, LU",
@@ -6391,17 +6556,6 @@
   "remote": false
  },
  {
-  "title": "Senior Staff Mechanical Engineer",
-  "url": "https://careers.viasat.com/jobs/6963",
-  "company": "Viasat",
-  "sector": "Satcom & connectivity",
-  "location": "Tempe, Arizona; Carlsbad, California",
-  "posted": "2026-11-19T18:44+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Senior Supplier Quality Engineer, Electrical",
   "url": "https://jobs.ashbyhq.com/northwoodspace/f39ed375-5712-47d7-9d1c-c43a8e924536",
   "company": "Northwood Space",
@@ -6545,17 +6699,6 @@
   "remote": false
  },
  {
-  "title": "Program Management Intern",
-  "url": "https://careers.viasat.com/jobs/8491",
-  "company": "Viasat",
-  "sector": "Satcom & connectivity",
-  "location": "Duluth, Georgia",
-  "posted": "2026-11-19T15:45+00:00",
-  "function": "Other",
-  "early": true,
-  "remote": false
- },
- {
   "title": "Indirect Commodity Manager",
   "url": "https://jobs.ashbyhq.com/northwoodspace/93157e07-b97f-49e4-ad24-432d2a3beea4",
   "company": "Northwood Space",
@@ -6578,22 +6721,22 @@
   "remote": false
  },
  {
-  "title": "Electronics Manufacturing Technician - PCBA & Harness (High-Reliability / Aerospace)",
-  "url": "https://careers.ses.com/job/Kockelscheuer-Electronics-Manufacturing-Technician-PCBA-&-Harness-%28High-Reliability-Aerospace%29-L-1896/1398823433/",
+  "title": "Senior Engineer, Spacecraft Subsystems, Payload",
+  "url": "https://careers.ses.com/job/McLean-Senior-Engineer%2C-Spacecraft-Subsystems%2C-Payload-VA-22101/1440201133/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "Kockelscheuer, LU, L-1896",
+  "location": "McLean, VA, US",
   "posted": "2026-11-19T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
  {
-  "title": "Senior Engineer, Spacecraft Subsystems, Payload",
-  "url": "https://careers.ses.com/job/McLean-Senior-Engineer%2C-Spacecraft-Subsystems%2C-Payload-VA-22101/1440201133/",
+  "title": "Electronics Manufacturing Technician - PCBA & Harness (High-Reliability / Aerospace)",
+  "url": "https://careers.ses.com/job/Kockelscheuer-Electronics-Manufacturing-Technician-PCBA-&-Harness-%28High-Reliability-Aerospace%29-L-1896/1398823433/",
   "company": "SES",
   "sector": "Satcom & connectivity",
-  "location": "McLean, VA, US",
+  "location": "Kockelscheuer, LU, L-1896",
   "posted": "2026-11-19T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -6642,28 +6785,6 @@
   "function": "Engineering & technical",
   "early": false,
   "remote": false
- },
- {
-  "title": "Sr. Project Manager, Enterprise Strategic Initiatives",
-  "url": "https://careers.viasat.com/jobs/10346",
-  "company": "Viasat",
-  "sector": "Satcom & connectivity",
-  "location": "Carlsbad, California",
-  "posted": "2026-11-18T22:59+00:00",
-  "function": "Program & project management",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "SATCOM Terminal Systems Engineer",
-  "url": "https://careers.viasat.com/jobs/10313",
-  "company": "Viasat",
-  "sector": "Satcom & connectivity",
-  "location": "Carlsbad, California; Remote (excluding ND, VT, or RI), United States; Duluth, Georgia; Tempe, Arizona; Germantown, Maryland; Marlborough, Massachusetts",
-  "posted": "2026-11-18T22:59+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": true
  },
  {
   "title": "Lead, Test Engineer, In-Space",
@@ -6730,6 +6851,17 @@
   "function": "Operations & supply chain",
   "early": false,
   "remote": false
+ },
+ {
+  "title": "Mission Operations Training Specialist",
+  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8394110",
+  "company": "Planet",
+  "sector": "Data & Earth observation",
+  "location": "United Arab Emirates, Remote",
+  "posted": "2026-11-18T11:02+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": true
  },
  {
   "title": "Europe Regional Controller",
@@ -6941,6 +7073,28 @@
   "remote": false
  },
  {
+  "title": "Inventory Operations Specialist",
+  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8354040",
+  "company": "Planet",
+  "sector": "Data & Earth observation",
+  "location": "San Francisco, CA",
+  "posted": "2026-11-17T19:00+00:00",
+  "function": "Operations & supply chain",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Materials Coordinator",
+  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8354045",
+  "company": "Planet",
+  "sector": "Data & Earth observation",
+  "location": "San Francisco, CA",
+  "posted": "2026-11-17T18:59+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Vice President, Engineering - USG Programs",
   "url": "https://job-boards.greenhouse.io/hawkeye360/jobs/4511000009",
   "company": "HawkEye 360",
@@ -7062,39 +7216,6 @@
   "remote": false
  },
  {
-  "title": "(Senior) Project Controller, IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Project-Controller%2C-IRIS2-L-6815/1449084133/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU, L-6815",
-  "posted": "2026-11-17T00:00+00:00",
-  "function": "Corporate",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior Product Assurance Engineer",
-  "url": "https://careers.ses.com/job/Sterling-Senior-Product-Assurance-Engineer-VA-20163/1449075033/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Sterling, VA, US",
-  "posted": "2026-11-17T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "(Senior) Engineer, System Integration & Test, meoSphere",
-  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-System-Integration-&-Test%2C-meoSphere-L-6815/1449094933/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU, L-6815",
-  "posted": "2026-11-17T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Manager, Engineering Aircraft Technical Services",
   "url": "https://careers.ses.com/job/Chicago-Manager%2C-Engineering-Aircraft-Technical-Services-ND-60606-7205/1449020433/",
   "company": "SES",
@@ -7106,8 +7227,30 @@
   "remote": false
  },
  {
+  "title": "(Senior) Project Controller, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Project-Controller%2C-IRIS2-L-6815/1449084133/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU, L-6815",
+  "posted": "2026-11-17T00:00+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Senior Satellite Systems Engineer",
   "url": "https://careers.ses.com/job/Sterling-Senior-Satellite-Systems-Engineer-VA-20163/1449064533/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Sterling, VA, US",
+  "posted": "2026-11-17T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Product Assurance Engineer",
+  "url": "https://careers.ses.com/job/Sterling-Senior-Product-Assurance-Engineer-VA-20163/1449075033/",
   "company": "SES",
   "sector": "Satcom & connectivity",
   "location": "Sterling, VA, US",
@@ -7189,17 +7332,6 @@
   "sector": "Satcom & connectivity",
   "location": "Germantown, Maryland",
   "posted": "2026-11-16T19:28+00:00",
-  "function": "Corporate",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Associate General Counsel",
-  "url": "https://ursamajor.com/careers/?gh_jid=4754745005",
-  "company": "Ursa Major",
-  "sector": "Launch & spacecraft",
-  "location": "Longmont, Colorado",
-  "posted": "2026-11-16T19:26+00:00",
   "function": "Corporate",
   "early": false,
   "remote": false
@@ -7480,17 +7612,6 @@
   "remote": false
  },
  {
-  "title": "2027 Summer Ballistics Analyst Intern",
-  "url": "https://ursamajor.com/careers/?gh_jid=4754182005",
-  "company": "Ursa Major",
-  "sector": "Launch & spacecraft",
-  "location": "Berthoud, Colorado",
-  "posted": "2026-11-13T19:45+00:00",
-  "function": "Engineering & technical",
-  "early": true,
-  "remote": false
- },
- {
   "title": "Regional Sales Manager, Southeast Asia",
   "url": "https://boards.greenhouse.io/blacksky/jobs/8936278002?gh_jid=8936278002",
   "company": "BlackSky",
@@ -7498,17 +7619,6 @@
   "location": "Singapore",
   "posted": "2026-11-13T16:34+00:00",
   "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Manager, Subcontracts",
-  "url": "https://ursamajor.com/careers/?gh_jid=4754011005",
-  "company": "Ursa Major",
-  "sector": "Launch & spacecraft",
-  "location": "Berthoud, Colorado",
-  "posted": "2026-11-13T16:24+00:00",
-  "function": "Other",
   "early": false,
   "remote": false
  },
@@ -7590,17 +7700,6 @@
   "remote": false
  },
  {
-  "title": "User Terminal RF Systems Architect UT Modem Antenna - OneWeb Next",
-  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-User-Terminal-RF-Systems-Architect-UT-Modem-Antenna-OneWeb-Next-92130/1372295357/",
-  "company": "Eutelsat OneWeb",
-  "sector": "Satcom & connectivity",
-  "location": "FR",
-  "posted": "2026-11-13T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Security Engineering Intern (Summer 2027)",
   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5294028007",
   "company": "Muon Space",
@@ -7620,17 +7719,6 @@
   "posted": "2026-11-12T23:06+00:00",
   "function": "Engineering & technical",
   "early": true,
-  "remote": false
- },
- {
-  "title": "Senior Conceptual Design Engineer, Solid Rocket Motors",
-  "url": "https://ursamajor.com/careers/?gh_jid=4753783005",
-  "company": "Ursa Major",
-  "sector": "Launch & spacecraft",
-  "location": "Berthoud, Colorado",
-  "posted": "2026-11-12T21:07+00:00",
-  "function": "Engineering & technical",
-  "early": false,
   "remote": false
  },
  {
@@ -8877,7 +8965,7 @@
   "remote": false
  },
  {
-  "title": "Staff Avionics Engineer (C&DH)",
+  "title": "Senior Avionics Engineer (C&DH)",
   "url": "https://boards.greenhouse.io/blacksky/jobs/8872091002?gh_jid=8872091002",
   "company": "BlackSky",
   "sector": "Data & Earth observation",
@@ -9185,56 +9273,12 @@
   "remote": false
  },
  {
-  "title": "Avionic Technician QV, 4th Shift, Site 2",
-  "url": "https://ast-science.com/company/careers/?gh_jid=4746057005",
-  "company": "AST SpaceMobile",
-  "sector": "Satcom & connectivity",
-  "location": "Midland, Texas, United States",
-  "posted": "2026-10-25T17:33+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Composite Technician, 2nd shift, Site 2",
   "url": "https://ast-science.com/company/careers/?gh_jid=4741194005",
   "company": "AST SpaceMobile",
   "sector": "Satcom & connectivity",
   "location": "Midland, Texas, United States",
   "posted": "2026-10-25T17:33+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Avionic Technician QV, 1st shift, Site 2",
-  "url": "https://ast-science.com/company/careers/?gh_jid=4746021005",
-  "company": "AST SpaceMobile",
-  "sector": "Satcom & connectivity",
-  "location": "Midland, Texas, United States",
-  "posted": "2026-10-25T17:32+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Avionic Technician QV, 2nd shift, Site 2",
-  "url": "https://ast-science.com/company/careers/?gh_jid=4746028005",
-  "company": "AST SpaceMobile",
-  "sector": "Satcom & connectivity",
-  "location": "Midland, Texas, United States",
-  "posted": "2026-10-25T17:32+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Avionic Technician QV, 3rd shift, Site 2",
-  "url": "https://ast-science.com/company/careers/?gh_jid=4746049005",
-  "company": "AST SpaceMobile",
-  "sector": "Satcom & connectivity",
-  "location": "Midland, Texas, United States",
-  "posted": "2026-10-25T17:32+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -9273,12 +9317,56 @@
   "remote": false
  },
  {
+  "title": "CNC Machinist - 3 Axis 1st shift, Site 2",
+  "url": "https://ast-science.com/company/careers/?gh_jid=4747437005",
+  "company": "AST SpaceMobile",
+  "sector": "Satcom & connectivity",
+  "location": "Midland, Texas, United States",
+  "posted": "2026-10-25T17:04+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Program Manager",
+  "url": "https://ast-science.com/company/careers/?gh_jid=4746137005",
+  "company": "AST SpaceMobile",
+  "sector": "Satcom & connectivity",
+  "location": "Dallas, Texas, United States",
+  "posted": "2026-10-23T20:49+00:00",
+  "function": "Program & project management",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Director, Delivery Excellence",
+  "url": "https://ast-science.com/company/careers/?gh_jid=4746250005",
+  "company": "AST SpaceMobile",
+  "sector": "Satcom & connectivity",
+  "location": "Dallas, Texas, United States",
+  "posted": "2026-10-23T20:39+00:00",
+  "function": "Program & project management",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Lead Mil-Ka Senior System Engineering Specialist",
   "url": "https://jobs.lever.co/telesat/7fa01adf-4c7d-47ed-9b3e-a6661e45267e",
   "company": "Telesat",
   "sector": "Satcom & connectivity",
   "location": "Ottawa, Ontario",
   "posted": "2026-10-23T19:23+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "GNOC Engineer",
+  "url": "https://ast-science.com/company/careers/?gh_jid=4746164005",
+  "company": "AST SpaceMobile",
+  "sector": "Satcom & connectivity",
+  "location": "Buenos Aires, Buenos Aires, Argentina",
+  "posted": "2026-10-23T17:29+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -9603,17 +9691,6 @@
   "remote": false
  },
  {
-  "title": "FPGA Digital Design Engineer",
-  "url": "https://jobs.lever.co/kepler/8e3655b5-003e-4ff6-8e0c-bd7b7dae0606",
-  "company": "Kepler Communications",
-  "sector": "Satcom & connectivity",
-  "location": "Toronto, Ontario",
-  "posted": "2026-10-16T21:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Mechanical Engineer II",
   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5267862007",
   "company": "Muon Space",
@@ -9680,17 +9757,6 @@
   "remote": false
  },
  {
-  "title": "Software Engineering Manager, Information Systems",
-  "url": "https://job-boards.greenhouse.io/muonspace/jobs/5266258007",
-  "company": "Muon Space",
-  "sector": "Data & Earth observation",
-  "location": "San Jose, CA",
-  "posted": "2026-10-15T20:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Director of Manufacturing (Design-to-Manufacturing)",
   "url": "https://jobs.lever.co/loftorbital/2f8fe8c0-9412-47bd-8035-03bbdc742983",
   "company": "Loft Orbital",
@@ -9709,17 +9775,6 @@
   "location": "San Francisco",
   "posted": "2026-10-14T23:25+00:00",
   "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior Technical Program Manager, Electric Propulsion",
-  "url": "https://job-boards.greenhouse.io/muonspace/jobs/5252113007",
-  "company": "Muon Space",
-  "sector": "Data & Earth observation",
-  "location": "San Jose, CA",
-  "posted": "2026-10-14T18:51+00:00",
-  "function": "Program & project management",
   "early": false,
   "remote": false
  },
@@ -10017,17 +10072,6 @@
   "location": "Torrance, CA",
   "posted": "2026-10-03T01:25+00:00",
   "function": "Operations & supply chain",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Financial Reporting Manager",
-  "url": "https://boards.greenhouse.io/blacksky/jobs/8857518002?gh_jid=8857518002",
-  "company": "BlackSky",
-  "sector": "Data & Earth observation",
-  "location": "Herndon, VA",
-  "posted": "2026-10-02T23:06+00:00",
-  "function": "Corporate",
   "early": false,
   "remote": false
  },
@@ -11363,6 +11407,17 @@
   "remote": false
  },
  {
+  "title": "Accounting Manager",
+  "url": "https://boards.greenhouse.io/blacksky/jobs/8756760002?gh_jid=8756760002",
+  "company": "BlackSky",
+  "sector": "Data & Earth observation",
+  "location": "Herndon, VA",
+  "posted": "2026-09-04T14:30+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Chief of Staff to the CTO",
   "url": "https://jobs.ashbyhq.com/northwoodspace/88f836f9-ad73-46da-8953-bb894139e8f9",
   "company": "Northwood Space",
@@ -11968,23 +12023,34 @@
   "remote": false
  },
  {
-  "title": "Composites Technician",
-  "url": "https://jobs.lever.co/espace/08866bb7-cc94-4c13-9338-8e5a0ea57312",
-  "company": "E-Space",
-  "sector": "Satcom & connectivity",
-  "location": "Arlington, TX",
-  "posted": "2026-07-14T15:54+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Cloud Infrastructure Engineer",
   "url": "https://jobs.lever.co/loftorbital/efdac766-7662-4760-8a46-265f076d9e01",
   "company": "Loft Orbital",
   "sector": "Spacecraft & infrastructure",
   "location": "Toulouse, Occitanie",
   "posted": "2026-07-13T15:39+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Electrical Systems Engineer",
+  "url": "https://jobs.lever.co/loftorbital/e5937d39-54ac-44ed-a9ee-a4852bc8f350",
+  "company": "Loft Orbital",
+  "sector": "Spacecraft & infrastructure",
+  "location": "Golden, CO",
+  "posted": "2026-07-13T13:26+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Electrical Engineer",
+  "url": "https://jobs.lever.co/loftorbital/e3b41c36-cb6d-4a9c-8647-8401db33ae52",
+  "company": "Loft Orbital",
+  "sector": "Spacecraft & infrastructure",
+  "location": "Golden, CO",
+  "posted": "2026-07-13T13:15+00:00",
   "function": "Engineering & technical",
   "early": false,
   "remote": false
@@ -12562,6 +12628,17 @@
   "remote": true
  },
  {
+  "title": "Staff Harness & Interconnect Engineer",
+  "url": "https://jobs.lever.co/espace/2c373be2-eaa3-48f4-ae4f-e215f4029935",
+  "company": "E-Space",
+  "sector": "Satcom & connectivity",
+  "location": "Santa Clara, CA",
+  "posted": "2026-03-18T20:38+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Facilities Lead",
   "url": "https://jobs.lever.co/loftorbital/63fc16b4-61d6-48d0-a22e-522abf7d8acf",
   "company": "Loft Orbital",
@@ -12749,17 +12826,6 @@
   "remote": false
  },
  {
-  "title": "Senior Cloud Infrastructure Engineer",
-  "url": "https://jobs.lever.co/loftorbital/3ae5c3e3-c1e0-4311-83b5-0b6cea03b390",
-  "company": "Loft Orbital",
-  "sector": "Spacecraft & infrastructure",
-  "location": "Golden, CO or San Francisco",
-  "posted": "2025-05-06T16:06+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Netcracker Senior Application Specialist",
   "url": "https://jobs.lever.co/telesat/0b4eef5a-4e1c-497f-be22-e273fd504de3",
   "company": "Telesat",
@@ -12815,17 +12881,6 @@
   "remote": false
  },
  {
-  "title": "Open Application",
-  "url": "https://jobs.lever.co/loftorbital/0e976afb-4243-4951-9000-b52daa5f6d10",
-  "company": "Loft Orbital",
-  "sector": "Spacecraft & infrastructure",
-  "location": "Toulouse, Occitanie",
-  "posted": "2023-05-04T16:25+00:00",
-  "function": "Other",
-  "early": false,
-  "remote": false
- },
- {
   "title": "RF/Electrical Engineer",
   "url": "https://jobs.ashbyhq.com/Elveo/b4f90b51-526e-48a7-aa14-c1edc11d6e6d",
   "company": "Elveo (Lynk and Omnispace)",
@@ -12844,6 +12899,17 @@
   "location": "Chandler, AZ, US; McLean, VA, US",
   "posted": "",
   "function": "Operations & supply chain",
+  "early": true,
+  "remote": false
+ },
+ {
+  "title": "Product Management (Sales & Marketing) Internship – Summer 2027",
+  "url": "https://careers-iridium.icims.com/jobs/5358/product-management-%28sales-%26-marketing%29-internship-%e2%80%93-summer-2027%e2%80%af/job",
+  "company": "Iridium",
+  "sector": "Satcom & connectivity",
+  "location": "McLean, VA, US",
+  "posted": "",
+  "function": "Corporate",
   "early": true,
   "remote": false
  },
@@ -13200,17 +13266,6 @@
   "remote": false
  },
  {
-  "title": "Senior Network Engineer",
-  "url": "https://careers-iridium.icims.com/jobs/5170/senior-network-engineer/job",
-  "company": "Iridium",
-  "sector": "Satcom & connectivity",
-  "location": "Huntsville, AL, US",
-  "posted": "",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Director, North America Sales",
   "url": "https://careers-iridium.icims.com/jobs/5157/director%2c-north-america-sales/job",
   "company": "Iridium",
@@ -13277,17 +13332,6 @@
   "remote": false
  },
  {
-  "title": "Iridium Software Engineering Internship – Summer 2027",
-  "url": "https://careers-iridium.icims.com/jobs/5136/iridium-software-engineering-internship-%e2%80%93-summer-2027/job",
-  "company": "Iridium",
-  "sector": "Satcom & connectivity",
-  "location": "Tempe, AZ, US; Chandler, AZ, US",
-  "posted": "",
-  "function": "Engineering & technical",
-  "early": true,
-  "remote": false
- },
- {
   "title": "Account Manager, EMEA",
   "url": "https://careers-iridium.icims.com/jobs/5135/account-manager%2c-emea/job",
   "company": "Iridium",
@@ -13328,17 +13372,6 @@
   "location": "McLean, VA, US",
   "posted": "",
   "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Senior PNT Systems Engineer, Partner Solutions (Europe)",
-  "url": "https://careers-iridium.icims.com/jobs/5128/senior-pnt-systems-engineer%2c-partner-solutions-%28europe%29/job",
-  "company": "Iridium",
-  "sector": "Satcom & connectivity",
-  "location": "Europe; UK",
-  "posted": "",
-  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -13530,6 +13563,17 @@
   "remote": false
  },
  {
+  "title": "Commercial Strategy Manager",
+  "url": "https://careers-idirect.icims.com/jobs/2913/commercial-strategy-manager/job",
+  "company": "ST Engineering iDirect",
+  "sector": "Ground segment",
+  "location": "Sint-Niklaas, VOV, BE",
+  "posted": "",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "NPI Engineer",
   "url": "https://careers-idirect.icims.com/jobs/2911/npi-engineer/job",
   "company": "ST Engineering iDirect",
@@ -13545,7 +13589,7 @@
   "url": "https://careers-idirect.icims.com/jobs/2910/manufacturing-test-engineer/job",
   "company": "ST Engineering iDirect",
   "sector": "Ground segment",
-  "location": "Herndon, VA, US",
+  "location": "Ottawa, ON, CA; Herndon, VA, US",
   "posted": "",
   "function": "Engineering & technical",
   "early": false,
@@ -13611,7 +13655,7 @@
   "url": "https://careers-idirect.icims.com/jobs/2871/senior-manufacturing-test-engineer/job",
   "company": "ST Engineering iDirect",
   "sector": "Ground segment",
-  "location": "Herndon, VA, US; Ottawa, ON, CA",
+  "location": "Ottawa, ON, CA; Herndon, VA, US",
   "posted": "",
   "function": "Engineering & technical",
   "early": false,
