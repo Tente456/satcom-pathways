@@ -1,5 +1,219 @@
 [
  {
+  "title": "Finding the gaps in space situational awareness",
+  "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+  "source": "SpaceNews",
+  "date": "2026-12-09T18:01+00:00",
+  "categories": [
+   "Sustainability & debris"
+  ]
+ },
+ {
+  "title": "CSA seeks a Connected Care Medical Module to test on the ISS",
+  "url": "https://spaceq.ca/csa-connected-care-medical-module-iss-rfp/",
+  "source": "SpaceQ",
+  "date": "2026-12-09T17:44+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan",
+  "url": "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-09T17:40+00:00",
+  "categories": []
+ },
+ {
+  "title": "Overreliance on LEO is pushing emerging markets towards satellite sovereignty",
+  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21256-overreliance-on-leo-is-pushing-emerging-markets-towards-satellite-sovereignty.html",
+  "source": "Developing Telecoms",
+  "date": "2026-12-09T16:57+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "Equatys targets mobile satellite services by end 2029",
+  "url": "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029",
+  "source": "Light Reading",
+  "date": "2026-12-09T16:56+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "True Anomaly Unveils Flight Autonomy Software",
+  "url": "https://payloadspace.com/true-anomaly-unveils-flight-autonomy-software/",
+  "source": "Payload",
+  "date": "2026-12-09T16:10+00:00",
+  "categories": []
+ },
+ {
+  "title": "CSA seeks teams for lunar surface logistics study",
+  "url": "https://spaceq.ca/csa-lunar-surface-logistics-study/",
+  "source": "SpaceQ",
+  "date": "2026-12-09T14:20+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+  "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+  "source": "SpaceNews",
+  "date": "2026-12-09T14:00+00:00",
+  "categories": [
+   "Launch",
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "Exclusive: Portal’s Starburst-1 Conducts First Maneuver",
+  "url": "https://payloadspace.com/exclusive-portals-starburst-1-conducts-first-maneuver/",
+  "source": "Payload",
+  "date": "2026-12-09T14:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "Exclusive: AnySignal Unveils AstroModem S1, SDN-Compatible Radio",
+  "url": "https://payloadspace.com/exclusive-anysignal-unveils-astromodem-s1-sdn-compatible-radio/",
+  "source": "Payload",
+  "date": "2026-12-09T13:59+00:00",
+  "categories": []
+ },
+ {
+  "title": "New threats don’t always need new hardware",
+  "url": "https://breakingdefense.com/2026/12/new-threats-dont-always-need-new-hardware/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-09T13:36+00:00",
+  "categories": []
+ },
+ {
+  "title": "Opposition grows to NTIA's new BEAD deal with SpaceX",
+  "url": "https://www.lightreading.com/broadband/opposition-grows-to-ntia-s-new-bead-deal-with-spacex",
+  "source": "Light Reading",
+  "date": "2026-12-09T13:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "Selling your expertise isn’t giving up",
+  "url": "https://spaceq.ca/selling-your-expertise-isnt-giving-up/",
+  "source": "SpaceQ",
+  "date": "2026-12-09T12:12+00:00",
+  "categories": []
+ },
+ {
+  "title": "#SpaceWatchGL GRAY SPACE – 2026 Wrap-Up: US vs China – The Heat Is On, In and Beyond Orbit",
+  "url": "https://spacewatch.global/2026/12/spacewatchgl-gray-space-2026-wrap-up-us-vs-china-the-heat-is-on-in-and-beyond-orbit/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-09T09:00+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+  "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
+  "source": "European Spaceflight",
+  "date": "2026-12-09T07:16+00:00",
+  "categories": [
+   "Launch",
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "Vantor’s Takes Images of Chinese Orbiter’s Payload Bay From Space",
+  "url": "https://spacewatch.global/2026/12/vantors-takes-images-of-chinese-orbiters-payload-bay-from-space/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-09T07:00+00:00",
+  "categories": [
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "EarthDaily Deploys Satellite-Based Agricultural Intelligence Across Ukraine",
+  "url": "https://spacewatch.global/2026/12/earthdaily-deploys-satellite-based-agricultural-intelligence-across-ukraine/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-09T07:00+00:00",
+  "categories": [
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "Italy to Build Lunar Habitat for NASA’s Moon Base in Exchange for Two Astronaut Flight Opportunities",
+  "url": "https://spacewatch.global/2026/12/italy-to-build-lunar-habitat-for-nasas-moon-base-in-exchange-for-two-astronaut-flight-opportunities/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-09T07:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows",
+  "url": "https://payloadspace.com/european-human-spaceflight-proposal-has-popular-support-espi-data-shows/",
+  "source": "Payload",
+  "date": "2026-12-09T06:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "Equatys formally incorporated",
+  "url": "https://www.advanced-television.com/2026/12/09/equatys-formally-incorporated/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-09T05:30+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "House and Senate Committees Release New NASA Authorization Bill",
+  "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-09T04:31+00:00",
+  "categories": [
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "HASC Releases Final FY2027 NDAA",
+  "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-09T02:42+00:00",
+  "categories": [
+   "Policy & regulation",
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "EU Council rejects EU’s Space Act, again",
+  "url": "https://www.advanced-television.com/2026/12/09/eu-council-rejects-eus-space-act-again/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-09T00:41+00:00",
+  "categories": []
+ },
+ {
+  "title": "The African Earth Observation Sector in 2026: Progress, Investment and Market Development",
+  "url": "https://spaceinafrica.com/2026/12/09/the-african-earth-observation-sector-in-2026-progress-investment-and-market-development/",
+  "source": "Space in Africa",
+  "date": "2026-12-09T00:36+00:00",
+  "categories": [
+   "Earth observation",
+   "Business & funding",
+   "Africa"
+  ]
+ },
+ {
+  "title": "US wants to approve 10,000 rocket launches yearly",
+  "url": "https://www.advanced-television.com/2026/12/09/us-wants-to-approve-10000-rocket-launches-yearly/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-09T00:15+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
   "title": "House Appropriators Introduce CR Through March 19, 2027",
   "url": "https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/",
   "source": "SpacePolicyOnline",
@@ -3303,230 +3517,6 @@
   "categories": [
    "Business & funding",
    "Sustainability & debris"
-  ]
- },
- {
-  "title": "Sophia Space Tests Orbital-Compute Software on Kepler Constellation",
-  "url": "https://payloadspace.com/sophia-space-tests-orbital-compute-software-on-kepler-constellation/",
-  "source": "Payload",
-  "date": "2026-11-19T05:00+00:00",
-  "categories": []
- },
- {
-  "title": "Telkom signs distribution deal with Amazon Leo for South Africa",
-  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21154-telkom-signs-distribution-deal-with-amazon-leo-for-south-africa.html",
-  "source": "Developing Telecoms",
-  "date": "2026-11-19T04:00+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Africa"
-  ]
- },
- {
-  "title": "Voyager 1 Reaches New Milestone: One Light-Day from Earth",
-  "url": "https://spacepolicyonline.com/news/voyager-1-reaches-new-milestone-one-light-day-from-earth/",
-  "source": "SpacePolicyOnline",
-  "date": "2026-11-19T03:05+00:00",
-  "categories": []
- },
- {
-  "title": "SES to develop D2D technologies under ESA Partnership Project",
-  "url": "https://www.advanced-television.com/2026/11/19/ses-to-develop-d2d-technologies-under-esa-partnership-project/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-19T01:52+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "Telesat pauses repayment obligations",
-  "url": "https://www.advanced-television.com/2026/11/19/telesat-pauses-repayment-obligations/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-19T01:26+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Iridium activates NTN Direct",
-  "url": "https://www.advanced-television.com/2026/11/19/iridium-activates-ntn-direct/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-19T00:38+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "ULA failure: “Fuel supply problem”",
-  "url": "https://www.advanced-television.com/2026/11/19/ula-failure-fuel-supply-problem/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-19T00:33+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "Viasat launches VIA platform",
-  "url": "https://www.advanced-television.com/2026/11/19/viasat-launches-via-platform/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-19T00:27+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "Arianespace prepares Amazon Leo launch",
-  "url": "https://www.advanced-television.com/2026/11/19/arianespace-prepares-amazon-leo-launch/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-19T00:23+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "NASA and FCC Nominations Advance Out of Committee Despite Democratic Boycott",
-  "url": "https://spacepolicyonline.com/news/nasa-and-fcc-nominations-advance-out-of-committee-despite-democratic-boycott/",
-  "source": "SpacePolicyOnline",
-  "date": "2026-11-18T23:40+00:00",
-  "categories": [
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "European Commission Recommends Increasing Competition Fund 5x to Mobilize Space Industry",
-  "url": "https://www.satellitetoday.com/government-military/2026/11/18/european-commission-recommends-increasing-competition-fund-5x-to-mobilize-space-industry/",
-  "source": "Via Satellite",
-  "date": "2026-11-18T22:11+00:00",
-  "categories": []
- },
- {
-  "title": "Flexell Space and ALATYR Sign MoU to Explore Solar Power Solutions for Orbital Data Centers",
-  "url": "https://spacenews.com/flexell-space-and-alatyr-sign-mou-to-explore-solar-power-solutions-for-orbital-data-centers/",
-  "source": "SpaceNews",
-  "date": "2026-11-18T22:02+00:00",
-  "categories": []
- },
- {
-  "title": "Voyager 1 reaches one light-day nearly 50 years after launch",
-  "url": "https://www.nasaspaceflight.com/2026/11/voyager-1-light-day/",
-  "source": "NASASpaceflight",
-  "date": "2026-11-18T21:48+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "ESA, OHB and ClearSpace Move Forward on Active Debris Removal Mission",
-  "url": "https://www.satellitetoday.com/technology/2026/11/18/esa-ohb-and-clearspace-move-forward-on-active-debris-removal-mission/",
-  "source": "Via Satellite",
-  "date": "2026-11-18T21:25+00:00",
-  "categories": [
-   "Business & funding",
-   "Sustainability & debris"
-  ]
- },
- {
-  "title": "ULA Reports Launch Failure Not Tied to Engine Issue",
-  "url": "https://www.satellitetoday.com/launch/2026/11/18/ula-reports-launch-failure-not-tied-to-engine-issue/",
-  "source": "Via Satellite",
-  "date": "2026-11-18T20:53+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "SES to Lead New European D2D Project SELYCE",
-  "url": "https://www.satellitetoday.com/connectivity/2026/11/18/ses-to-lead-new-european-d2d-project-selyce/",
-  "source": "Via Satellite",
-  "date": "2026-11-18T20:49+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Senate Committee Advances FCC Nominee Despite Democratic Boycott",
-  "url": "https://www.satellitetoday.com/government-military/2026/11/18/senate-committee-advances-fcc-nominee-despite-democratic-boycott/",
-  "source": "Via Satellite",
-  "date": "2026-11-18T20:45+00:00",
-  "categories": [
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "All Points Logistics Announces Partnership with Expeditors for Space Prep Logistics Center at Kennedy Space Center",
-  "url": "https://spacenews.com/all-points-logistics-announces-partnership-with-expeditors-for-space-prep-logistics-center-at-kennedy-space-center/",
-  "source": "SpaceNews",
-  "date": "2026-11-18T20:31+00:00",
-  "categories": []
- },
- {
-  "title": "Insufficient Fuel Flow May Have Doomed Vulcan",
-  "url": "https://spacepolicyonline.com/news/insufficient-fuel-flow-may-have-doomed-vulcan/",
-  "source": "SpacePolicyOnline",
-  "date": "2026-11-18T19:27+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "NATO STARLIFT starts with Canada, South Korea among funders",
-  "url": "https://spaceq.ca/nato-starlift-begins/",
-  "source": "SpaceQ",
-  "date": "2026-11-18T18:07+00:00",
-  "categories": [
-   "Launch",
-   "Defence & security"
-  ]
- },
- {
-  "title": "Origami and solar arrays",
-  "url": "https://spacenews.com/origami-and-solar-arrays/",
-  "source": "SpaceNews",
-  "date": "2026-11-18T16:56+00:00",
-  "categories": [
-   "Business & funding"
-  ]
- },
- {
-  "title": "T-Mobile grabs for Bluewater's 600MHz licenses, keeping them out of SpaceX's reach",
-  "url": "https://www.lightreading.com/5g/t-mobile-grabs-for-bluewater-s-600mhz-licenses-keeping-them-out-of-spacex-s-reach",
-  "source": "Light Reading",
-  "date": "2026-11-18T15:26+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "African NewSpace Has Attracted Capital. Has It Attracted Committed Investors?",
-  "url": "https://spaceinafrica.com/2026/11/18/african-newspace-has-attracted-capital-has-it-attracted-committed-investors/",
-  "source": "Space in Africa",
-  "date": "2026-11-18T15:12+00:00",
-  "categories": [
-   "Africa"
-  ]
- },
- {
-  "title": "Exclusive: Inflection Space Systems Books First Orbital Mission",
-  "url": "https://payloadspace.com/exclusive-inflection-space-systems-books-first-orbital-mission/",
-  "source": "Payload",
-  "date": "2026-11-18T14:00+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Exclusive: CUBECOM Expands to the Netherlands to Scale European Biz",
-  "url": "https://payloadspace.com/exclusive-cubecom-expands-to-the-netherlands-to-scale-european-biz/",
-  "source": "Payload",
-  "date": "2026-11-18T14:00+00:00",
-  "categories": [
-   "Africa"
   ]
  }
 ]

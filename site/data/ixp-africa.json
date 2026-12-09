@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09T01:56+00:00",
+ "fetched": "2026-12-09T18:02+00:00",
  "source": "https://www.peeringdb.com",
  "ixs": [
   {
@@ -79,7 +79,7 @@
    "name": "NAPAfrica IX Johannesburg",
    "city": "Johannesburg",
    "country": "ZA",
-   "networks": 551,
+   "networks": 552,
    "lat": -26.138,
    "lon": 28.198
   },
