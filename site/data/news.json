@@ -1,5 +1,139 @@
 [
  {
+  "title": "HEO, AAO and Infinity Avionics Develop Hyperspectral Imaging Capability for GEO",
+  "url": "https://spacewatch.global/2026/12/heo-aao-and-infinity-avionics-develop-hyperspectral-imaging-capability-for-geo/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-10T07:00+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Earth observation",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Italy Awards Thales Alenia Space Contract to Develop Two Very-High-Resolution Satellites",
+  "url": "https://spacewatch.global/2026/12/italy-awards-thales-alenia-space-contract-to-develop-two-very-high-resolution-satellites/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-10T07:00+00:00",
+  "categories": [
+   "Earth observation",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Viasat Secures Up to $2.6 Billion Contract to Build Equatys’ Shared Satellite Infrastructure",
+  "url": "https://spacewatch.global/2026/12/viasat-secures-up-to-2-6-billion-contract-to-build-equatys-shared-satellite-infrastructure/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-10T07:00+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Ooredoo Oman and SatMENA launch Ka-band satellite service",
+  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21260-ooredoo-oman-and-satmena-launch-ka-band-satellite-service-for-verticals.html",
+  "source": "Developing Telecoms",
+  "date": "2026-12-10T04:57+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch"
+  ]
+ },
+ {
+  "title": "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission",
+  "url": "https://payloadspace.com/nasa-picks-rocket-lab-impulse-space-for-space-weather-mission/",
+  "source": "Payload",
+  "date": "2026-12-10T03:02+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Space42 and Viasat incorporate Equatys",
+  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21258-space42-and-viasat-incorporate-equatys.html",
+  "source": "Developing Telecoms",
+  "date": "2026-12-09T23:25+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "SES Wins New Condor Airlines Business",
+  "url": "https://www.satellitetoday.com/mobility/2026/12/09/ses-wins-new-condor-airlines-business/",
+  "source": "Via Satellite",
+  "date": "2026-12-09T21:54+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "Viasat and Space42 Formally Establish Equatys; Name Viasat Prime Contractor",
+  "url": "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/",
+  "source": "Via Satellite",
+  "date": "2026-12-09T21:18+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Space Force developing new plan to expand US launch capacity",
+  "url": "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-09T21:16+00:00",
+  "categories": [
+   "Launch",
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "NASA Selects Rocket Lab and Impulse Space for ‘Sword and Shield’ Space Weather Mission",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/09/nasa-selects-rocket-lab-and-impulse-space-for-sword-and-shield-space-weather-mission/",
+  "source": "Via Satellite",
+  "date": "2026-12-09T21:14+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "L3Harris to Supply Additional Panther II VSAT Terminals to US Marine Corps",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/09/l3harris-to-supply-additional-panther-ii-vsat-terminals-to-us-marine-corps/",
+  "source": "Via Satellite",
+  "date": "2026-12-09T21:11+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Beyond the Cellular Edge: Globalstar Details How Satellite Connectivity Supports Connected Operations",
+  "url": "https://www.satellitetoday.com/partner-content/2026/12/09/beyond-the-cellular-edge-globalstar-details-how-satellite-connectivity-supports-connected-operations/",
+  "source": "Via Satellite",
+  "date": "2026-12-09T20:51+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "Senate Releases CR, NDAA, as Deadline Looms",
+  "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-09T19:24+00:00",
+  "categories": [
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "Northern Defence Infrastructure Roadmap sets 20-year plan",
+  "url": "https://spaceq.ca/northern-defence-infrastructure-roadmap-dnd/",
+  "source": "SpaceQ",
+  "date": "2026-12-09T18:37+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
   "title": "Finding the gaps in space situational awareness",
   "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
   "source": "SpaceNews",
@@ -3394,129 +3528,6 @@
   "categories": [
    "Earth observation",
    "Africa"
-  ]
- },
- {
-  "title": "Making the case for optical",
-  "url": "https://spacenews.com/making-the-case-for-optical/",
-  "source": "SpaceNews",
-  "date": "2026-11-19T15:38+00:00",
-  "categories": []
- },
- {
-  "title": "Warsaw shoots for the stars: MoD to buy new sats as part of major space expansion plans",
-  "url": "https://breakingdefense.com/2026/11/warsaw-shoots-for-the-stars-mod-to-buy-new-sats-as-part-of-major-space-expansion-plans/",
-  "source": "Breaking Defense: Space",
-  "date": "2026-11-19T15:21+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "Space Tech Expo Bremen – Oskar Zdunek of Scanway on Mapping the Moon and Scaling Fast",
-  "url": "https://spacewatch.global/2026/11/space-tech-expo-bremen-oskar-zdunek-of-scanway-on-mapping-the-moon-and-scaling-fast/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-19T15:00+00:00",
-  "categories": []
- },
- {
-  "title": "Space Tech Expo Bremen – Nicolas Gaume Unveils REV1, a Spacecraft Built Inside Out for Manufacturing",
-  "url": "https://spacewatch.global/2026/11/space-tech-expo-bremen-nicolas-gaume-unveils-rev1-a-spacecraft-built-inside-out-for-manufacturing/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-19T14:00+00:00",
-  "categories": []
- },
- {
-  "title": "Satellite broadband to capture most market share from FWA – report",
-  "url": "https://www.lightreading.com/satellite/satellite-broadband-to-capture-most-market-share-from-fwa-report",
-  "source": "Light Reading",
-  "date": "2026-11-19T13:00+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Space Tech Expo Bremen – Sandi Habinc of Frontgrade Gaisler on Putting a Whole Satellite on One Chip",
-  "url": "https://spacewatch.global/2026/11/space-tech-expo-bremen-sandi-habinc-of-frontgrade-gaisler-on-putting-a-whole-satellite-on-one-chip/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-19T13:00+00:00",
-  "categories": [
-   "Business & funding"
-  ]
- },
- {
-  "title": "HEO Unveils Insights Next SDA Tool",
-  "url": "https://payloadspace.com/heo-unveils-insights-next-sda-tool/",
-  "source": "Payload",
-  "date": "2026-11-19T11:53+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "Eurobites: Orange Spain to track cattle with Skylo's satellites",
-  "url": "https://www.lightreading.com/satellite/eurobites-orange-spain-to-track-cattle-with-skylo-s-satellites",
-  "source": "Light Reading",
-  "date": "2026-11-19T11:29+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "ECOWAS Validates ECOSAT-1 Study and Unveils Model of West Africa’s First Regional Earth Observation Satellite",
-  "url": "https://spaceinafrica.com/2026/11/19/ecowas-validates-ecosat-1-study-and-unveils-model-of-west-africas-first-regional-earth-observation-satellite/",
-  "source": "Space in Africa",
-  "date": "2026-11-19T10:10+00:00",
-  "categories": [
-   "Earth observation",
-   "Africa"
-  ]
- },
- {
-  "title": "#SpaceWatchGL Opinion: Space Needs Experts. Just Not Always Space Experts.",
-  "url": "https://spacewatch.global/2026/11/spacewatchgl-opinion-space-needs-experts-just-not-always-space-experts/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-19T09:00+00:00",
-  "categories": [
-   "Earth observation"
-  ]
- },
- {
-  "title": "Varda Space Industries Completes Two Independent Capsule Recoveries from Single Orbital Launch",
-  "url": "https://spacewatch.global/2026/11/varda-space-industries-completes-two-independent-capsule-recoveries-from-single-orbital-launch/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-19T07:00+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "PLD Space Signs Mitsubishi Electric Launch Contract for MIURA 5 Satellite Mission",
-  "url": "https://spacewatch.global/2026/11/pld-space-signs-mitsubishi-electric-launch-contract-for-miura-5-satellite-mission/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-19T07:00+00:00",
-  "categories": [
-   "Launch",
-   "Business & funding"
-  ]
- },
- {
-  "title": "ATMOS Space Cargo and MBDA Explore Orbital Deep Strike Capability",
-  "url": "https://spacewatch.global/2026/11/atmos-space-cargo-and-mbda-explore-orbital-deep-strike-capability/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-19T07:00+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "ESA Awards OHB €102M Contract for ClearSpace-1 Debris Removal Mission",
-  "url": "https://europeanspaceflight.com/esa-awards-ohb-e102m-contract-for-clearspace-1-debris-removal-mission/",
-  "source": "European Spaceflight",
-  "date": "2026-11-19T06:41+00:00",
-  "categories": [
-   "Business & funding",
-   "Sustainability & debris"
   ]
  }
 ]
