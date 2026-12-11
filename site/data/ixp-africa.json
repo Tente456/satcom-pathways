@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T08:54+00:00",
+ "fetched": "2026-12-11T05:59+00:00",
  "source": "https://www.peeringdb.com",
  "ixs": [
   {
@@ -682,7 +682,7 @@
    "name": "LINX Mombasa",
    "city": "Mombasa",
    "country": "KE",
-   "networks": 55,
+   "networks": 56,
    "lat": -4.008,
    "lon": 39.59
   },

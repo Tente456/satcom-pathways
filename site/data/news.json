@@ -1,5 +1,186 @@
 [
  {
+  "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+  "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+  "source": "NASASpaceflight",
+  "date": "2026-12-11T01:46+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "AIA Space Systems VP Steve Tomaszewski on US Space Policy Post-Midterms",
+  "url": "https://www.satellitetoday.com/video/2026/12/10/aia-space-systems-vp-steve-tomaszewski-on-us-space-policy-post-midterms/",
+  "source": "Via Satellite",
+  "date": "2026-12-10T22:53+00:00",
+  "categories": [
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "Elveo CEO Potarazu: Contiguous Spectrum and Lower Costs Set Us Apart in D2D",
+  "url": "https://www.satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d/",
+  "source": "Via Satellite",
+  "date": "2026-12-10T21:08+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Via Satellite Wrapped 2026",
+  "url": "https://www.satellitetoday.com/video/2026/12/10/via-satellite-wrapped-2026/",
+  "source": "Via Satellite",
+  "date": "2026-12-10T20:39+00:00",
+  "categories": []
+ },
+ {
+  "title": "Kepler and SES Demonstrate Optical Comms Between Orbits and Vendors",
+  "url": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/",
+  "source": "Via Satellite",
+  "date": "2026-12-10T20:27+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "Satellogic Sells In-Orbit Satellite to Government Customer",
+  "url": "https://www.satellitetoday.com/earth-observation/2026/12/10/satellogic-sells-in-orbit-satellite-to-government-customer/",
+  "source": "Via Satellite",
+  "date": "2026-12-10T20:16+00:00",
+  "categories": []
+ },
+ {
+  "title": "Amazon’s Launch Buying Continues With Relativity Deal",
+  "url": "https://www.satellitetoday.com/launch/2026/12/10/amazons-launch-buying-continues-with-relativity-deal/",
+  "source": "Via Satellite",
+  "date": "2026-12-10T20:08+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch"
+  ]
+ },
+ {
+  "title": "Anuvu Signs New Satellite Ground Deal With Capanet",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/10/anuvu-signs-new-satellite-ground-deal-with-capanet/",
+  "source": "Via Satellite",
+  "date": "2026-12-10T20:06+00:00",
+  "categories": []
+ },
+ {
+  "title": "Amazon Leo to ride Relativity's 'Terran R' rocket for 70-plus launches",
+  "url": "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches",
+  "source": "Light Reading",
+  "date": "2026-12-10T20:00+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch"
+  ]
+ },
+ {
+  "title": "MacKinnon says security is implicit in Canadian Space Launch Act",
+  "url": "https://spaceq.ca/canadian-space-launch-act-mackinnon-national-security/",
+  "source": "SpaceQ",
+  "date": "2026-12-10T19:34+00:00",
+  "categories": [
+   "Launch",
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "NATO DIANA 2027 cohort includes 16 Canadian companies",
+  "url": "https://spaceq.ca/nato-diana-2027-cohort-16-canadian-companies/",
+  "source": "SpaceQ",
+  "date": "2026-12-10T17:46+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "C-CORE gets $10 million for DREAM satellites and ground stations",
+  "url": "https://spaceq.ca/c-core-dream-satellites-10-million/",
+  "source": "SpaceQ",
+  "date": "2026-12-10T16:58+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "Space Force targets budget and procurement rules in next phase of reforms",
+  "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+  "source": "SpaceNews",
+  "date": "2026-12-10T15:36+00:00",
+  "categories": [
+   "Policy & regulation",
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
+  "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
+  "source": "European Spaceflight",
+  "date": "2026-12-10T15:25+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "A new test for Space Force acquisition",
+  "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+  "source": "SpaceNews",
+  "date": "2026-12-10T15:03+00:00",
+  "categories": [
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "AfSA and RASCOM Sign MoU on Satellite Communications in Africa",
+  "url": "https://spaceinafrica.com/2026/12/10/afsa-and-rascom-sign-mou-on-satellite-communications-in-africa/",
+  "source": "Space in Africa",
+  "date": "2026-12-10T14:33+00:00",
+  "categories": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Space Force will test space-based interceptors on orbit next year: Meink",
+  "url": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-10T14:30+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "Africa’s Space Economy Is Worth USD 25.91 Billion. How Much of It Belongs to Africa?",
+  "url": "https://spaceinafrica.com/2026/12/10/africas-space-economy-is-worth-usd-25-91-billion-how-much-of-it-belongs-to-africa/",
+  "source": "Space in Africa",
+  "date": "2026-12-10T13:55+00:00",
+  "categories": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "What Dueling NDAA Bills Mean for Space",
+  "url": "https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/",
+  "source": "Payload",
+  "date": "2026-12-10T13:00+00:00",
+  "categories": [
+   "Policy & regulation",
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "#SpaceWatchGL Opinion: What Is the Moon Worth If We Leave it Alone?",
+  "url": "https://spacewatch.global/2026/12/spacewatchgl-opinion-what-is-the-moon-worth-if-we-leave-it-alone/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-10T09:00+00:00",
+  "categories": []
+ },
+ {
   "title": "HEO, AAO and Infinity Avionics Develop Hyperspectral Imaging Capability for GEO",
   "url": "https://spacewatch.global/2026/12/heo-aao-and-infinity-avionics-develop-hyperspectral-imaging-capability-for-geo/",
   "source": "SpaceWatch.Global",
@@ -31,6 +212,13 @@
   ]
  },
  {
+  "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
+  "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/",
+  "source": "European Spaceflight",
+  "date": "2026-12-10T06:00+00:00",
+  "categories": []
+ },
+ {
   "title": "Ooredoo Oman and SatMENA launch Ka-band satellite service",
   "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21260-ooredoo-oman-and-satmena-launch-ka-band-satellite-service-for-verticals.html",
   "source": "Developing Telecoms",
@@ -47,6 +235,15 @@
   "date": "2026-12-10T03:02+00:00",
   "categories": [
    "Launch"
+  ]
+ },
+ {
+  "title": "FCC prepares to vote on satellite reciprocity",
+  "url": "https://www.advanced-television.com/2026/12/10/fcc-prepares-to-vote-on-satellite-reciprocity/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-10T01:00+00:00",
+  "categories": [
+   "Policy & regulation"
   ]
  },
  {
@@ -164,7 +361,8 @@
   "source": "Developing Telecoms",
   "date": "2026-12-09T16:57+00:00",
   "categories": [
-   "Satcom & connectivity"
+   "Satcom & connectivity",
+   "Business & funding"
   ]
  },
  {
@@ -471,7 +669,7 @@
   ]
  },
  {
-  "title": "Tunis to Host NewSpace Africa Conference 2028, Announced at Africa Space Leaders Summit",
+  "title": "Tunis to Host NewSpace Africa Conference 2028, Announced at African Space Leaders Summit",
   "url": "https://spaceinafrica.com/2026/12/08/tunis-to-host-newspace-africa-conference-2028-announced-at-africa-space-leaders-summit/",
   "source": "Space in Africa",
   "date": "2026-12-08T16:23+00:00",
@@ -3330,203 +3528,6 @@
   "source": "Space in Africa",
   "date": "2026-11-20T08:23+00:00",
   "categories": [
-   "Africa"
-  ]
- },
- {
-  "title": "Telecom veteran bets airships in stratosphere can beat Starlink in space",
-  "url": "https://www.lightreading.com/satellite/telecom-veteran-bets-airships-in-stratosphere-can-beat-starlink-in-space",
-  "source": "Light Reading",
-  "date": "2026-11-20T08:00+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "European Hardware Takes Center Stage at Space Tech Expo",
-  "url": "https://payloadspace.com/european-hardware-takes-center-stage-at-space-tech-expo/",
-  "source": "Payload",
-  "date": "2026-11-20T07:45+00:00",
-  "categories": []
- },
- {
-  "title": "Danish Soldiers Are Sneaking Starlink Terminals into Greenland",
-  "url": "https://europeanspaceflight.com/danish-soldiers-are-sneaking-starlink-terminals-into-greenland/",
-  "source": "European Spaceflight",
-  "date": "2026-11-20T07:09+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Business & funding"
-  ]
- },
- {
-  "title": "HEO Launches Insights Next to Expand Space Domain Awareness through 3D Orbital Intelligence",
-  "url": "https://spacewatch.global/2026/11/heo-launches-insights-next-to-expand-space-domain-awareness-through-3d-orbital-intelligence/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-20T07:00+00:00",
-  "categories": [
-   "Launch",
-   "Earth observation",
-   "Defence & security",
-   "Sustainability & debris"
-  ]
- },
- {
-  "title": "ECOWAS Moves Forward with Plans for ECOSAT-1 Regional Earth Observation Satellite",
-  "url": "https://spacewatch.global/2026/11/ecowas-moves-forward-with-plans-for-ecosat-1-regional-earth-observation-satellite/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-20T07:00+00:00",
-  "categories": [
-   "Earth observation",
-   "Africa"
-  ]
- },
- {
-  "title": "FCC satellite connectivity boost for ships, planes, drones",
-  "url": "https://www.advanced-television.com/2026/11/20/fcc-satellite-connectivity-boost-for-ships-planes-drones/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-20T02:00+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "Google selects Blue Origin’s New Glenn for Project Suncatcher",
-  "url": "https://www.advanced-television.com/2026/11/20/google-selects-blue-origins-new-glenn-for-project-suncatcher/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-20T01:00+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Canada PM: “Nations should be cautious over Starlink”",
-  "url": "https://www.advanced-television.com/2026/11/20/canada-pm-nations-should-be-cautious-over-starlink/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-20T00:45+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Defence & security"
-  ]
- },
- {
-  "title": "Bank: Rocket Lab share target raised to $138",
-  "url": "https://www.advanced-television.com/2026/11/20/bank-rocket-lab-share-target-raised-to-138/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-20T00:13+00:00",
-  "categories": [
-   "Launch",
-   "Business & funding"
-  ]
- },
- {
-  "title": "European Tech Leaders Flag Reliance on Foreign Chipsets Amid Push for Strategic Autonomy",
-  "url": "https://www.satellitetoday.com/technology/2026/11/19/european-tech-leaders-flag-reliance-on-foreign-chipsets-amid-push-for-strategic-autonomy/",
-  "source": "Via Satellite",
-  "date": "2026-11-19T22:20+00:00",
-  "categories": []
- },
- {
-  "title": "Relativity tests Terran R second stage, completes structural qualifications ahead of inaugural launch",
-  "url": "https://www.nasaspaceflight.com/2026/11/relativity-update-1116/",
-  "source": "NASASpaceflight",
-  "date": "2026-11-19T22:08+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Sophia Space CEO Details Computing Software Deployment on Kepler Satellites",
-  "url": "https://www.satellitetoday.com/technology/2026/11/19/sophia-space-ceo-details-computing-software-deployment-on-kepler-satellites/",
-  "source": "Via Satellite",
-  "date": "2026-11-19T21:32+00:00",
-  "categories": []
- },
- {
-  "title": "Redwire ELSA Wings to Power AscendArc GEO Sat",
-  "url": "https://www.satellitetoday.com/technology/2026/11/19/redwire-elsa-wings-to-power-ascendarc-geo-sat/",
-  "source": "Via Satellite",
-  "date": "2026-11-19T21:29+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Google Orders Heavy-Lift Launch for Project Suncatcher from Blue Origin",
-  "url": "https://www.satellitetoday.com/launch/2026/11/19/google-orders-heavy-lift-launch-for-project-suncatcher-from-blue-origin/",
-  "source": "Via Satellite",
-  "date": "2026-11-19T21:20+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Estonian Minister Talks Cyber Awareness from the Cyber Frontier",
-  "url": "https://www.satellitetoday.com/cybersecurity/2026/11/19/estonian-minister-talks-cyber-awareness-from-the-cyber-frontier/",
-  "source": "Via Satellite",
-  "date": "2026-11-19T21:19+00:00",
-  "categories": []
- },
- {
-  "title": "Telesat Partners With Canada’s Dominion Dynamics for Portable and Uncrewed LEO Antennas",
-  "url": "https://www.satellitetoday.com/government-military/2026/11/19/telesat-partners-with-canadas-dominion-dynamics-for-portable-and-uncrewed-leo-antennas/",
-  "source": "Via Satellite",
-  "date": "2026-11-19T21:16+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Defence & security"
-  ]
- },
- {
-  "title": "ICEYE unveils Gen5 satellite, makes €2-billion bid for Avio",
-  "url": "https://spaceq.ca/iceye-gen5-avio-bid/",
-  "source": "SpaceQ",
-  "date": "2026-11-19T20:10+00:00",
-  "categories": [
-   "Earth observation"
-  ]
- },
- {
-  "title": "GHGSat DATA.AIR Gen2 wins EPA approval for leak screening",
-  "url": "https://spaceq.ca/ghgsat-data-air-gen2-epa-methane-compliance/",
-  "source": "SpaceQ",
-  "date": "2026-11-19T20:03+00:00",
-  "categories": []
- },
- {
-  "title": "The sweet spot for constellation size",
-  "url": "https://spacenews.com/the-sweet-spot-for-constellation-size/",
-  "source": "SpaceNews",
-  "date": "2026-11-19T17:25+00:00",
-  "categories": []
- },
- {
-  "title": "Reliance in talks with suppliers for Indian satellite constellation",
-  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21160-reliance-in-talks-with-suppliers-for-indian-satellite-constellation.html",
-  "source": "Developing Telecoms",
-  "date": "2026-11-19T17:23+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Dominion Dynamics, Telesat to build Arctic antennas for Lightspeed",
-  "url": "https://spaceq.ca/dominion-dynamics-telesat-lightspeed-antennas/",
-  "source": "SpaceQ",
-  "date": "2026-11-19T17:23+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Defence & security"
-  ]
- },
- {
-  "title": "Technical meeting assesses ECOWAS Earth observation satellite plans",
-  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21159-technical-meeting-assesses-ecowas-earth-observation-satellite-plans.html",
-  "source": "Developing Telecoms",
-  "date": "2026-11-19T16:25+00:00",
-  "categories": [
-   "Earth observation",
    "Africa"
   ]
  }
