@@ -1,5 +1,115 @@
 [
  {
+  "title": "Wet Etch Process Engineer, Solar Cells (Starlink)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8981618002?gh_jid=8981618002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Bastrop, TX",
+  "posted": "2026-12-14T02:52+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "IRIS² 5G/NTN Cybersecurity Expert",
+  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-IRIS%C2%B2-5GNTN-Cybersecurity-Expert-92130/1372513057/",
+  "company": "Eutelsat OneWeb",
+  "sector": "Satcom & connectivity",
+  "location": "FR",
+  "posted": "2026-12-14T00:00+00:00",
+  "function": "IT & security",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "IRIS² Space Cybersecurity Architect",
+  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-IRIS%C2%B2-Space-Cybersecurity-Architect-92130/1372512757/",
+  "company": "Eutelsat OneWeb",
+  "sector": "Satcom & connectivity",
+  "location": "FR",
+  "posted": "2026-12-14T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Integration Developer",
+  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Integration-Developer-92130/1351450957/",
+  "company": "Eutelsat OneWeb",
+  "sector": "Satcom & connectivity",
+  "location": "FR",
+  "posted": "2026-12-14T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Stagiaire R&D en traitement du signal et systèmes satellitaires",
+  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Stagiaire-R&D-en-traitement-du-signal-et-syst%C3%A8mes-satellitaires-92130/1377542857/",
+  "company": "Eutelsat OneWeb",
+  "sector": "Satcom & connectivity",
+  "location": "FR",
+  "posted": "2026-12-14T00:00+00:00",
+  "function": "Other",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Cyber Security Engineer",
+  "url": "https://careers.viasat.com/jobs/6810",
+  "company": "Viasat",
+  "sector": "Satcom & connectivity",
+  "location": "Carlsbad, California",
+  "posted": "2026-12-13T23:57+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Mission Lead Systems Engineer",
+  "url": "https://job-boards.greenhouse.io/muonspace/jobs/5325160007",
+  "company": "Muon Space",
+  "sector": "Data & Earth observation",
+  "location": "San Jose, CA",
+  "posted": "2026-12-13T20:24+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Global Source to Pay Process Owner",
+  "url": "https://jobs.ashbyhq.com/iceye/2b8752ff-5849-4de9-a01d-b736ea4b163c",
+  "company": "ICEYE",
+  "sector": "Data & Earth observation",
+  "location": "Espoo",
+  "posted": "2026-12-13T10:29+00:00",
+  "function": "Corporate",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Component Risk & Obsolescence Manager",
+  "url": "https://jobs.ashbyhq.com/iceye/452839e9-ae2d-4839-b6a0-65b9156d02c3",
+  "company": "ICEYE",
+  "sector": "Data & Earth observation",
+  "location": "Espoo",
+  "posted": "2026-12-13T10:19+00:00",
+  "function": "Operations & supply chain",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Transformation & Growth Partner",
+  "url": "https://jobs.ashbyhq.com/iceye/a8458eff-8776-4e46-9e51-417011cb5858",
+  "company": "ICEYE",
+  "sector": "Data & Earth observation",
+  "location": "Valencia",
+  "posted": "2026-12-13T10:01+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
   "title": "Team Leader, Accounts Payable",
   "url": "https://careers.ses.com/job/Bucharest-Team-Leader%2C-Accounts-Payable/1438109033/",
   "company": "SES",
@@ -122,10 +232,10 @@
  },
  {
   "title": "Manager, State and Local Government Operations",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233223003",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233224003",
   "company": "Rocket Lab",
   "sector": "Launch & spacecraft",
-  "location": "Littleton, CO",
+  "location": "Albuquerque, NM",
   "posted": "2026-12-12T00:27+00:00",
   "function": "Operations & supply chain",
   "early": false,
@@ -133,10 +243,10 @@
  },
  {
   "title": "Manager, State and Local Government Operations",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233224003",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233223003",
   "company": "Rocket Lab",
   "sector": "Launch & spacecraft",
-  "location": "Albuquerque, NM",
+  "location": "Littleton, CO",
   "posted": "2026-12-12T00:27+00:00",
   "function": "Operations & supply chain",
   "early": false,
@@ -172,28 +282,6 @@
   "location": "Long Beach, California, United States",
   "posted": "2026-12-12T00:03+00:00",
   "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Production Operator I-III, Night Shift (C)",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233139003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Albuquerque, NM",
-  "posted": "2026-12-12T00:02+00:00",
-  "function": "Operations & supply chain",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Production Operator I-III, Night Shift (D)",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233147003",
-  "company": "Rocket Lab",
-  "sector": "Launch & spacecraft",
-  "location": "Albuquerque, NM",
-  "posted": "2026-12-12T00:02+00:00",
-  "function": "Operations & supply chain",
   "early": false,
   "remote": false
  },
@@ -768,6 +856,28 @@
   "function": "Operations & supply chain",
   "early": false,
   "remote": true
+ },
+ {
+  "title": "Lead Assembly Integration & Test Technician - Mechanisms",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8231812003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Pasadena, CA",
+  "posted": "2026-12-11T16:53+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Senior Assembly Integration & Test Technician - Mechanisms",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232220003",
+  "company": "Rocket Lab",
+  "sector": "Launch & spacecraft",
+  "location": "Pasadena, CA",
+  "posted": "2026-12-11T16:53+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false
  },
  {
   "title": "Workplace Operations Coordinator",
@@ -1673,10 +1783,10 @@
  },
  {
   "title": "Regional Manager, Field Sales (Starlink) - East",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980205002?gh_jid=8980205002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980206002?gh_jid=8980206002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Boston, MA",
+  "location": "Washington, DC",
   "posted": "2026-12-10T01:53+00:00",
   "function": "Business & sales",
   "early": false,
@@ -1684,10 +1794,10 @@
  },
  {
   "title": "Regional Manager, Field Sales (Starlink) - East",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980200002?gh_jid=8980200002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980205002?gh_jid=8980205002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "New York City, NY",
+  "location": "Boston, MA",
   "posted": "2026-12-10T01:53+00:00",
   "function": "Business & sales",
   "early": false,
@@ -1706,10 +1816,10 @@
  },
  {
   "title": "Regional Manager, Field Sales (Starlink) - East",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980206002?gh_jid=8980206002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980200002?gh_jid=8980200002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Washington, DC",
+  "location": "New York City, NY",
   "posted": "2026-12-10T01:53+00:00",
   "function": "Business & sales",
   "early": false,
@@ -1728,32 +1838,10 @@
  },
  {
   "title": "Regional Manager, Field Sales (Starlink) - Midwest",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980193002?gh_jid=8980193002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980197002?gh_jid=8980197002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Detroit, MI",
-  "posted": "2026-12-10T01:44+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Regional Manager, Field Sales (Starlink) - Midwest",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980194002?gh_jid=8980194002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Pittsburgh, PA",
-  "posted": "2026-12-10T01:44+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Regional Manager, Field Sales (Starlink) - Midwest",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980195002?gh_jid=8980195002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Cincinnati, OH",
+  "location": "Cleveland, OH",
   "posted": "2026-12-10T01:44+00:00",
   "function": "Business & sales",
   "early": false,
@@ -1772,10 +1860,32 @@
  },
  {
   "title": "Regional Manager, Field Sales (Starlink) - Midwest",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980197002?gh_jid=8980197002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980195002?gh_jid=8980195002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Cleveland, OH",
+  "location": "Cincinnati, OH",
+  "posted": "2026-12-10T01:44+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Regional Manager, Field Sales (Starlink) - Midwest",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980194002?gh_jid=8980194002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Pittsburgh, PA",
+  "posted": "2026-12-10T01:44+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Regional Manager, Field Sales (Starlink) - Midwest",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980193002?gh_jid=8980193002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Detroit, MI",
   "posted": "2026-12-10T01:44+00:00",
   "function": "Business & sales",
   "early": false,
@@ -1805,6 +1915,17 @@
  },
  {
   "title": "Regional Manager, Field Sales (Starlink) - Central",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8977579002?gh_jid=8977579002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Chicago, IL",
+  "posted": "2026-12-10T01:12+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Regional Manager, Field Sales (Starlink) - Central",
   "url": "https://boards.greenhouse.io/spacex/jobs/8980181002?gh_jid=8980181002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
@@ -1827,10 +1948,10 @@
  },
  {
   "title": "Regional Manager, Field Sales (Starlink) - Central",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8977579002?gh_jid=8977579002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980184002?gh_jid=8980184002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Chicago, IL",
+  "location": "Milwaukee, WI",
   "posted": "2026-12-10T01:12+00:00",
   "function": "Business & sales",
   "early": false,
@@ -1848,28 +1969,6 @@
   "remote": false
  },
  {
-  "title": "Regional Manager, Field Sales (Starlink) - Central",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980184002?gh_jid=8980184002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Milwaukee, WI",
-  "posted": "2026-12-10T01:12+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Regional Manager, Field Sales (Starlink) - West",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980178002?gh_jid=8980178002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Denver, CO",
-  "posted": "2026-12-10T01:04+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Regional Manager, Field Sales (Starlink) - West",
   "url": "https://boards.greenhouse.io/spacex/jobs/8977575002?gh_jid=8977575002",
   "company": "SpaceX (Starlink roles)",
@@ -1882,10 +1981,10 @@
  },
  {
   "title": "Regional Manager, Field Sales (Starlink) - West",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8980179002?gh_jid=8980179002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8977576002?gh_jid=8977576002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Salt Lake City, UT",
+  "location": "Redmond, WA",
   "posted": "2026-12-10T01:04+00:00",
   "function": "Business & sales",
   "early": false,
@@ -1904,10 +2003,21 @@
  },
  {
   "title": "Regional Manager, Field Sales (Starlink) - West",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8977576002?gh_jid=8977576002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980178002?gh_jid=8980178002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
+  "location": "Denver, CO",
+  "posted": "2026-12-10T01:04+00:00",
+  "function": "Business & sales",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Regional Manager, Field Sales (Starlink) - West",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8980179002?gh_jid=8980179002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Salt Lake City, UT",
   "posted": "2026-12-10T01:04+00:00",
   "function": "Business & sales",
   "early": false,
@@ -4114,17 +4224,6 @@
   "remote": false
  },
  {
-  "title": "Radiation Effects Engineer, Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10622604/radiation-effects-engineer-amazon-leo",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, Washington, USA",
-  "posted": "2026-12-07T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Design Verification Manager, Amazon Leo",
   "url": "https://www.amazon.jobs/en/jobs/10622464/design-verification-manager-amazon-leo",
   "company": "Amazon Leo",
@@ -4132,6 +4231,17 @@
   "location": "Austin, Texas, USA",
   "posted": "2026-12-07T00:00+00:00",
   "function": "Engineering & technical",
+  "early": false,
+  "remote": false
+ },
+ {
+  "title": "Executive Assistant, Amazon Leo, Amazon Leo Direct to Device",
+  "url": "https://www.amazon.jobs/en/jobs/10622284/executive-assistant-amazon-leo-amazon-leo-direct-to-device",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-07T00:00+00:00",
+  "function": "Corporate",
   "early": false,
   "remote": false
  },
@@ -4516,17 +4626,6 @@
   "sector": "Satcom & connectivity",
   "location": "Carlsbad, California; Linthicum Heights, Maryland; Marlborough, Massachusetts",
   "posted": "2026-12-04T21:24+00:00",
-  "function": "Other",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Process Specialist, Change Management (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8972617002?gh_jid=8972617002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Bastrop, TX",
-  "posted": "2026-12-04T19:50+00:00",
   "function": "Other",
   "early": false,
   "remote": false
@@ -5034,39 +5133,6 @@
   "location": "Warsaw",
   "posted": "2026-12-03T12:30+00:00",
   "function": "Operations & supply chain",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Electrical & Avionics AIT Engineer",
-  "url": "https://jobs.ashbyhq.com/iceye/a060739a-5557-43a8-8e39-747763865e7d",
-  "company": "ICEYE",
-  "sector": "Data & Earth observation",
-  "location": "Warsaw",
-  "posted": "2026-12-03T12:28+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Mechanical & Thermal AIT Engineer",
-  "url": "https://jobs.ashbyhq.com/iceye/b42d7e40-8956-4c73-b6eb-594f3de7ef74",
-  "company": "ICEYE",
-  "sector": "Data & Earth observation",
-  "location": "Warsaw",
-  "posted": "2026-12-03T12:23+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Security Engineer - HW",
-  "url": "https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2",
-  "company": "ICEYE",
-  "sector": "Data & Earth observation",
-  "location": "Espoo",
-  "posted": "2026-12-03T11:47+00:00",
-  "function": "Engineering & technical",
   "early": false,
   "remote": false
  },
@@ -6369,17 +6435,6 @@
   "remote": false
  },
  {
-  "title": "Cyber Security Engineer",
-  "url": "https://careers.viasat.com/jobs/6812",
-  "company": "Viasat",
-  "sector": "Satcom & connectivity",
-  "location": "Carlsbad, California",
-  "posted": "2026-11-25T18:21+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Senior Project Engineer, Secured Cryptography Systems",
   "url": "https://careers.viasat.com/jobs/9785",
   "company": "Viasat",
@@ -6589,17 +6644,6 @@
   "remote": false
  },
  {
-  "title": "Network Integration Architect",
-  "url": "https://careers.eutelsat.com/job/Turin-Network-Integration-Architect-10151/1378472757/",
-  "company": "Eutelsat OneWeb",
-  "sector": "Satcom & connectivity",
-  "location": "IT",
-  "posted": "2026-11-25T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
   "title": "Senior Director - Engineering Platform & Services",
   "url": "https://careers.viasat.com/jobs/8624",
   "company": "Viasat",
@@ -6761,39 +6805,6 @@
   "location": "Betzdorf, LU",
   "posted": "2026-11-24T00:00+00:00",
   "function": "Engineering & technical",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Lead Salesforce Architect",
-  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Lead-Salesforce-Architect-92130/821256102/",
-  "company": "Eutelsat OneWeb",
-  "sector": "Satcom & connectivity",
-  "location": "FR",
-  "posted": "2026-11-24T00:00+00:00",
-  "function": "Business & sales",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Satellite Program Manager",
-  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Satellite-Program-Manager-92130/1375852157/",
-  "company": "Eutelsat OneWeb",
-  "sector": "Satcom & connectivity",
-  "location": "FR",
-  "posted": "2026-11-24T00:00+00:00",
-  "function": "Program & project management",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Trade Compliance Manager",
-  "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Trade-Compliance-Manager-92130/1378367857/",
-  "company": "Eutelsat OneWeb",
-  "sector": "Satcom & connectivity",
-  "location": "FR",
-  "posted": "2026-11-24T00:00+00:00",
-  "function": "Corporate",
   "early": false,
   "remote": false
  },
@@ -9379,17 +9390,6 @@
   "location": "Midland, Texas, United States",
   "posted": "2026-10-26T19:22+00:00",
   "function": "Operations & supply chain",
-  "early": false,
-  "remote": false
- },
- {
-  "title": "Staff Program Manager - RF Sensing",
-  "url": "https://job-boards.greenhouse.io/muonspace/jobs/5274548007",
-  "company": "Muon Space",
-  "sector": "Data & Earth observation",
-  "location": "San Jose, CA",
-  "posted": "2026-10-26T18:16+00:00",
-  "function": "Program & project management",
   "early": false,
   "remote": false
  },

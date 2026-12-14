@@ -1,5 +1,76 @@
 [
  {
+  "title": "NASA Eyes Northrop Kick Stage for Artemis Moon Landings",
+  "url": "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/",
+  "source": "Payload",
+  "date": "2026-12-14T02:33+00:00",
+  "categories": []
+ },
+ {
+  "title": "AfSA and RASCOM partner to address Africa’s satcom needs",
+  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21273-afsa-and-rascom-partner-to-address-africas-satcom-needs.html",
+  "source": "Developing Telecoms",
+  "date": "2026-12-14T00:09+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Africa"
+  ]
+ },
+ {
+  "title": "Globalstar may support Amazon's satcom ambitions in South Africa",
+  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21275-globalstar-may-support-amazons-satcom-ambitions-in-south-africa.html",
+  "source": "Developing Telecoms",
+  "date": "2026-12-14T00:03+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Policy & regulation",
+   "Africa"
+  ]
+ },
+ {
+  "title": "Weekly ISS update: Kutryk tests moon dust foam for lunar bases",
+  "url": "https://spaceq.ca/weekly-iss-update-kutryk-tests-moon-dust-foam/",
+  "source": "SpaceQ",
+  "date": "2026-12-13T21:07+00:00",
+  "categories": []
+ },
+ {
+  "title": "Canadarm3 heads for the Moon as the Canadian Space Index falls 5.8 per cent",
+  "url": "https://spaceq.ca/the-weekly-close-december-11-2026/",
+  "source": "SpaceQ",
+  "date": "2026-12-13T20:35+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "What’s Happening in Space Policy December 13-19, 2026",
+  "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-13T17:08+00:00",
+  "categories": [
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "AfSA Council President Highlights Angola as a Model for Space Sector Development in Africa",
+  "url": "https://spaceinafrica.com/2026/12/13/afsa-council-president-highlights-angola-as-a-model-for-space-sector-development-in-africa/",
+  "source": "Space in Africa",
+  "date": "2026-12-13T13:50+00:00",
+  "categories": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+  "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+  "source": "NASASpaceflight",
+  "date": "2026-12-13T13:23+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
   "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
   "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
   "source": "European Spaceflight",
@@ -3483,74 +3554,6 @@
   "url": "https://spacewatch.global/2026/11/space-tech-expo-bremen-farewell-to-bremen-laura-todd-torsten-kriening-on-what-europe-is-missing/",
   "source": "SpaceWatch.Global",
   "date": "2026-11-23T14:00+00:00",
-  "categories": []
- },
- {
-  "title": "Industry Shares Plan for Moon Base Power Tower",
-  "url": "https://payloadspace.com/industry-shares-plan-for-moon-base-power-tower/",
-  "source": "Payload",
-  "date": "2026-11-23T13:59+00:00",
-  "categories": []
- },
- {
-  "title": "Day of Satellite Journalism – Dr. Walther Pelzer on Reporting Trends Before They Become Events",
-  "url": "https://spacewatch.global/2026/11/day-of-satellite-journalism-dr-walther-pelzer-on-reporting-trends-before-they-become-events/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-23T13:00+00:00",
-  "categories": []
- },
- {
-  "title": "Eurobites: Vodafone, AST SpaceMobile plan joint D2D research in Spain",
-  "url": "https://www.lightreading.com/satellite/eurobites-vodafone-ast-spacemobile-plan-joint-d2d-research-in-spain",
-  "source": "Light Reading",
-  "date": "2026-11-23T12:16+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Africa"
-  ]
- },
- {
-  "title": "Canada joins NATO Innovation Fund with more than $100 million",
-  "url": "https://spaceq.ca/canada-nato-innovation-fund-isar-launch-site/",
-  "source": "SpaceQ",
-  "date": "2026-11-23T12:15+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch",
-   "Defence & security"
-  ]
- },
- {
-  "title": "Kyivstar open to more D2D partners beyond Starlink",
-  "url": "https://www.lightreading.com/satellite/kyivstar-open-to-more-d2d-partners-but-currently-sees-no-starlink-alternative",
-  "source": "Light Reading",
-  "date": "2026-11-23T10:30+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "#SpaceWatchGL GRAY SPACE – The Other Moon Race: From Bremen to Rome, Will Europe Run at All?",
-  "url": "https://spacewatch.global/2026/11/spacewatchgl-gray-space-the-other-moon-race-from-bremen-to-rome-will-europe-run-at-all/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-23T09:00+00:00",
-  "categories": [
-   "Defence & security",
-   "Business & funding"
-  ]
- },
- {
-  "title": "BepiColombo Returns Humanity to Mercury’s Orbit with Two-Spacecraft Mission",
-  "url": "https://spacewatch.global/2026/11/bepicolombo-returns-humanity-to-mercurys-orbit-with-two-spacecraft-mission/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-23T07:00+00:00",
-  "categories": []
- },
- {
-  "title": "ASEAN Leaders Adopt Landmark Declaration to Advance Regional Space Cooperation",
-  "url": "https://spacewatch.global/2026/11/asean-leaders-adopt-landmark-declaration-to-advance-regional-space-cooperation/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-23T07:00+00:00",
   "categories": []
  }
 ]
