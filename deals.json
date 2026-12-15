@@ -1,5 +1,135 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "African Space Agency and RASCOM sign MoU on satellite communications",
+    "type": "Partnership",
+    "segment": "Space policy",
+    "countries": [
+      "Pan-African"
+    ],
+    "parties": [
+      "African Space Agency",
+      "RASCOM"
+    ],
+    "value_usd": null,
+    "value_text": "Not disclosed",
+    "summary": "Signed in Accra at the close of the African Space Leaders Summit. The MoU is a cooperation framework covering coordination of GEO, MEO and LEO satellite systems. It sets no budget or rollout timeline.",
+    "source_name": "Space in Africa",
+    "source_url": "https://spaceinafrica.com/2026/12/10/afsa-and-rascom-sign-mou-on-satellite-communications-in-africa/"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Globalstar asks ICASA to approve transfer of control of its South African licences to Amazon",
+    "type": "Licence & regulation",
+    "segment": "Mobile satellite services",
+    "countries": [
+      "South Africa"
+    ],
+    "parties": [
+      "Globalstar Satellite Services",
+      "Amazon",
+      "ICASA"
+    ],
+    "value_usd": null,
+    "value_text": "Not disclosed",
+    "summary": "The application, published in the Government Gazette, covers Globalstar's local licences and 1.6GHz and 2.4GHz spectrum. It follows Amazon's US$11.6 billion global deal to buy Globalstar, which is due to close in 2027.",
+    "source_name": "TechCentral",
+    "source_url": "https://techcentral.co.za/amazon-globalstar-local-licence-starlink/289438/"
+  },
+  {
+    "date": "2026-11-24",
+    "title": "South Africa sets out ZAR 6.5 billion cost and financing options for a national communications satellite",
+    "type": "Government programme",
+    "segment": "GEO satellite",
+    "countries": [
+      "South Africa"
+    ],
+    "parties": [
+      "Department of Communications and Digital Technologies",
+      "Sentech",
+      "SANSA"
+    ],
+    "value_usd": null,
+    "value_text": "Estimated ZAR 6.5 billion (about USD 372 million). Funding not decided",
+    "summary": "In a briefing to Parliament, the Department of Communications and Digital Technologies put the cost of a proposed national communications satellite programme at ZAR 6.5 billion. It set out four financing options, from National Treasury funding to a public-private partnership through a new satellite company, and no option has been chosen.",
+    "source_name": "Space in Africa",
+    "source_url": "https://spaceinafrica.com/2026/11/24/south-africa-weighs-four-financing-options-for-its-proposed-usd-372m-communications-satellite-programme/"
+  },
+  {
+    "date": "2026-11-20",
+    "title": "STAR.VISION signs space education MoU with University of Rwanda and Rwanda Space Agency",
+    "type": "Partnership",
+    "segment": "Earth observation",
+    "countries": [
+      "Rwanda"
+    ],
+    "parties": [
+      "STAR.VISION Aerospace",
+      "University of Rwanda",
+      "Rwanda Space Agency"
+    ],
+    "value_usd": null,
+    "value_text": "Not disclosed",
+    "summary": "STAR.VISION Aerospace signed a three-way memorandum of understanding with the University of Rwanda and the Rwanda Space Agency on space education, research and AI-based space technology. It gives students and researchers access to Earth observation data, simulation tools and training.",
+    "source_name": "Space in Africa",
+    "source_url": "https://spaceinafrica.com/2026/11/20/star-vision-university-of-rwanda-and-rwanda-space-agency-sign-tripartite-mou-on-space-education-and-ai/"
+  },
+  {
+    "date": "2026-11-18",
+    "title": "ECOWAS validates ECOSAT-1 Earth observation satellite study",
+    "type": "Government programme",
+    "segment": "Earth observation",
+    "countries": [
+      "Nigeria"
+    ],
+    "parties": [
+      "ECOWAS Commission",
+      "NASRDA"
+    ],
+    "value_usd": null,
+    "value_text": "Not disclosed",
+    "summary": "ECOWAS and Nigeria's space agency NASRDA validated the study report defining ECOSAT-1, a planned regional Earth observation satellite, and unveiled a model at the ECOWAS Commission in Abuja. The satellite has not yet been built.",
+    "source_name": "Space in Africa",
+    "source_url": "https://spaceinafrica.com/2026/11/19/ecowas-validates-ecosat-1-study-and-unveils-model-of-west-africas-first-regional-earth-observation-satellite/"
+  },
+  {
+    "date": "2026-11-18",
+    "title": "BTC and Starlink partner on direct-to-mobile service in Botswana",
+    "type": "Partnership",
+    "segment": "Direct-to-device",
+    "countries": [
+      "Botswana"
+    ],
+    "parties": [
+      "BTC",
+      "Starlink"
+    ],
+    "value_usd": null,
+    "value_text": "Not disclosed",
+    "summary": "Botswana Telecommunications Corporation is partnering with Starlink on a satellite-to-phone service branded BTC Satellite for areas without terrestrial coverage. BTC says the service will go commercial at the beginning of 2027.",
+    "source_name": "ITWeb Africa",
+    "source_url": "https://itweb.africa/article/starlink-brings-satellite-to-mobile-to-botswana/Gb3BwMWaGzDv2k6V"
+  },
+  {
+    "date": "2026-11-17",
+    "title": "Telkom signs Amazon Leo distribution deal in South Africa",
+    "type": "Partnership",
+    "segment": "LEO broadband",
+    "countries": [
+      "South Africa"
+    ],
+    "parties": [
+      "Telkom",
+      "Openserve",
+      "Amazon Leo"
+    ],
+    "value_usd": null,
+    "value_text": "Not disclosed",
+    "summary": "Telkom, through Openserve, has become the second authorised Amazon Leo distributor in South Africa after Herotel, with BCX and Telkom Business also selling the service. The deal covers business and public-sector customers outside its fibre and mobile footprint, plus backhaul for fixed cellular sites.",
+    "source_name": "TechCentral",
+    "source_url": "https://techcentral.co.za/telkom-amazon-leo-satellite-broadband-distributor/288490/"
+  },
+  {
     "date": "2026-11-12",
     "title": "Paratus launches in Malawi with Starlink enterprise service",
     "type": "Service launch",
@@ -226,6 +356,25 @@
     "summary": "MTN Uganda, an authorised Starlink reseller, launched Starlink for Business for organisations in remote parts of the country, following its August partnership announcement.",
     "source_name": "Connecting Africa",
     "source_url": "https://www.connectingafrica.com/connectivity/mtn-uganda-expands-remote-connectivity-with-starlink"
+  },
+  {
+    "date": "2026-10-14",
+    "title": "ICASA issues SpaceX a formal notice to stop unauthorised Starlink services in South Africa",
+    "type": "Licence & regulation",
+    "segment": "LEO broadband",
+    "countries": [
+      "South Africa"
+    ],
+    "parties": [
+      "ICASA",
+      "SpaceX",
+      "Starlink"
+    ],
+    "value_usd": null,
+    "value_text": "Not disclosed",
+    "summary": "In a reply to a parliamentary question, ICASA said it issued SpaceX a formal notice of non-compliance demanding that it cease the unauthorised provision and operation of Starlink services in South Africa.",
+    "source_name": "Parliamentary Monitoring Group",
+    "source_url": "https://pmg.org.za/committee-question/41694/"
   },
   {
     "date": "2026-10-13",
