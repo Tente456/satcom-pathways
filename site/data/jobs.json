@@ -732,18 +732,6 @@
   "africa": false
  },
  {
-  "title": "Senior Inventory Specialist",
-  "url": "https://boards.greenhouse.io/relativity/jobs/8986903002?gh_jid=8986903002",
-  "company": "Relativity Space",
-  "sector": "Launch & spacecraft",
-  "location": "Cape Canaveral, Florida, United States",
-  "posted": "2026-12-15T17:38+00:00",
-  "function": "Operations & supply chain",
-  "early": false,
-  "remote": false,
-  "africa": false
- },
- {
   "title": "Senior Software Engineer, Network Intelligence",
   "url": "https://jobs.ashbyhq.com/skylo/fbd512b6-17c0-452c-86dd-afdc38d1d341",
   "company": "Skylo",
@@ -5676,6 +5664,18 @@
   "africa": false
  },
  {
+  "title": "Sr Receiving Specialist",
+  "url": "https://boards.greenhouse.io/relativity/jobs/8971582002?gh_jid=8971582002",
+  "company": "Relativity Space",
+  "sector": "Launch & spacecraft",
+  "location": "Long Beach, California, United States",
+  "posted": "2026-12-05T00:54+00:00",
+  "function": "Operations & supply chain",
+  "early": false,
+  "remote": false,
+  "africa": false
+ },
+ {
   "title": "Senior Workday Analyst, Total Rewards",
   "url": "https://careers.viasat.com/jobs/11897",
   "company": "Viasat",
@@ -7188,7 +7188,7 @@
   "africa": false
  },
  {
-  "title": "Assembly technician",
+  "title": "Assembly Technician",
   "url": "https://jobs.lever.co/kepler/d35928e2-8a6d-4f2b-83c1-6e1a7d384701",
   "company": "Kepler Communications",
   "sector": "Satcom & connectivity",
