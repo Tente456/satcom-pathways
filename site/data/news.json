@@ -1,10 +1,55 @@
 [
  {
+  "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+  "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+  "source": "SpaceNews",
+  "date": "2026-12-16T15:00+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+  "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+  "source": "SpaceNews",
+  "date": "2026-12-16T15:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "SpaceX targets historic rocket recovery on next Starship flight",
+  "url": "https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight",
+  "source": "Light Reading",
+  "date": "2026-12-16T14:00+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch"
+  ]
+ },
+ {
+  "title": "Skynopy and Airbus Partner to Expand Ground Network",
+  "url": "https://payloadspace.com/skynopy-and-airbus-partner-to-expand-ground-network/",
+  "source": "Payload",
+  "date": "2026-12-16T13:00+00:00",
+  "categories": []
+ },
+ {
   "title": "#SpaceWatchGL Space, Unromanced – The Man in the Moon is Still a Man",
   "url": "https://spacewatch.global/2026/12/spacewatchgl-space-unromanced-the-man-in-the-moon-is-still-a-man/",
   "source": "SpaceWatch.Global",
   "date": "2026-12-16T09:00+00:00",
   "categories": []
+ },
+ {
+  "title": "FCC Approves Rocket Lab’s Acquisition of Iridium Communications",
+  "url": "https://spacewatch.global/2026/12/fcc-approves-rocket-labs-acquisition-of-iridium-communications/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-16T07:00+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch",
+   "Policy & regulation",
+   "Business & funding"
+  ]
  },
  {
   "title": "MDA Space Completes Acquisition of CLS, Expanding Geospatial Intelligence Capabilities",
@@ -52,11 +97,33 @@
   ]
  },
  {
+  "title": "FCC clears Rocket Lab to acquire Iridium",
+  "url": "https://www.advanced-television.com/2026/12/16/fcc-clears-rocket-lab-to-acquire-iridium/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-16T03:13+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch",
+   "Policy & regulation",
+   "Business & funding"
+  ]
+ },
+ {
   "title": "ESA Makes “Historic Decision” For Future Spaceflight",
   "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
   "source": "SpacePolicyOnline",
   "date": "2026-12-16T00:57+00:00",
   "categories": []
+ },
+ {
+  "title": "SpaceX carries 70% of European launch business",
+  "url": "https://www.advanced-television.com/2026/12/16/spacex-carries-70-of-european-launch-business/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-16T00:51+00:00",
+  "categories": [
+   "Launch",
+   "Defence & security"
+  ]
  },
  {
   "title": "Building at the Extremes: Manufacturing for a New Era of Spaceflight",
@@ -3501,67 +3568,6 @@
   "date": "2026-11-26T09:00+00:00",
   "categories": [
    "Sustainability & debris"
-  ]
- },
- {
-  "title": "FCC Authorizes SpaceX’s Starmind Network of One Million Orbital Data Center Satellites",
-  "url": "https://spacewatch.global/2026/11/fcc-authorizes-spacexs-starmind-network-of-one-million-orbital-data-center-satellites/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-26T07:00+00:00",
-  "categories": [
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "Hera Reveals Stadium-Sized Crater as it Moves Closer to DART-Impacted Asteroid",
-  "url": "https://spacewatch.global/2026/11/hera-reveals-stadium-sized-crater-as-it-moves-closer-to-dart-impacted-asteroid/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-26T07:00+00:00",
-  "categories": []
- },
- {
-  "title": "ArkEdge Space Joins Consortium to Develop Remote Sensing Technology for Vessel Emissions Monitoring",
-  "url": "https://spacewatch.global/2026/11/arkedge-space-joins-consortium-to-develop-remote-sensing-technology-for-vessel-emissions-monitoring/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-26T07:00+00:00",
-  "categories": [
-   "Earth observation"
-  ]
- },
- {
-  "title": "FCC OKs 1m Starmind constellation",
-  "url": "https://www.advanced-television.com/2026/11/26/fcc-oks-1m-starmind-constellation/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-26T07:00+00:00",
-  "categories": [
-   "Launch",
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "JAXA Begins Transition of H3 Rocket Launch Operations to Private Sector",
-  "url": "https://spacewatch.global/2026/11/jaxa-begins-transition-of-h3-rocket-launch-operations-to-private-sector/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-26T07:00+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Belgium opens “Europe’s largest” satellite factory",
-  "url": "https://www.advanced-television.com/2026/11/26/belgium-opens-europes-largest-satellite-factory/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-26T01:15+00:00",
-  "categories": []
- },
- {
-  "title": "FCC Approves Elon Musk’s One Million Orbital Data Centers",
-  "url": "https://spacepolicyonline.com/news/fcc-approves-elon-musks-one-million-orbital-data-centers/",
-  "source": "SpacePolicyOnline",
-  "date": "2026-11-26T00:42+00:00",
-  "categories": [
-   "Launch",
-   "Policy & regulation"
   ]
  }
 ]
