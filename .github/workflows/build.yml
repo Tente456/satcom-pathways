@@ -20,9 +20,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -38,6 +38,11 @@ jobs:
           git config user.email "site-bot@users.noreply.github.com"
           git add site/data
           git diff --cached --quiet || git commit -m "Refresh data [skip ci]"
+          # If someone pushed while this run was building, replay the fresh data on top and push again.
+          for i in 1 2 3; do
+            git push && break
+            git pull --rebase -X theirs origin main
+          done
           git push
 
       - uses: actions/upload-pages-artifact@v3
