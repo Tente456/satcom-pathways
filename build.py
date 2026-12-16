@@ -172,7 +172,53 @@ OTHER_CODES = {"FR": "France", "GB": "United Kingdom", "UK": "United Kingdom", "
                "BR": "Brazil", "MX": "Mexico", "PT": "Portugal", "PL": "Poland", "IE": "Ireland"}
 
 
-def norm_job(board, title, url, location, posted, team=""):
+CLEARANCE_RE = re.compile(
+    r"\b(security clearance|secret clearance|top secret|ts/sci|ts-sci|sci eligib|dod clearance|government clearance|"
+    r"(active|current|interim|obtain|maintain|hold|eligib\w*)( and maintain)?( an?)?( (dod|u\.?s\.? government|us government))? "
+    r"(secret|clearance)|clearance (is )?required|sc clearance|dv clearance|developed vetting|nato secret)\b", re.I)
+MONEY = r"(?:US\s?\$|CA\$|C\$|A\$|\$|£|€)\s?\d{1,3}(?:[,.]\d{3})*(?:\.\d{1,2})?\s?[kK]?"
+SALARY_RE = re.compile(rf"({MONEY})\s*(?:-|–|—|to)\s*({MONEY})(\s*(?:USD|CAD|GBP|EUR))?"
+                       r"(\s*(?:per|/|an?)\s*(?:hour|hr|week|wk|month|year|yr|annum|annually))?", re.I)
+
+
+def find_salary(text):
+    """First published pay range in a job description, e.g. '$120,000 – $150,000 a year'."""
+    m = SALARY_RE.search(text or "")
+    if not m:
+        return ""
+    lo, hi = m.group(1).strip(), m.group(2).strip()
+    if not re.search(r"\d{2}", lo + hi):
+        return ""
+    unit = (m.group(4) or "").strip().lower()
+    if not unit:  # the pay period is often stated just before the range
+        near = (text[max(0, m.start() - 120): m.start()] + " " + text[m.end(): m.end() + 40]).lower()
+        hit = re.search(r"per (hour|week|month|year|annum)|hourly|weekly|monthly|annual", near)
+        unit = hit.group(0) if hit else ""
+    top = float(re.sub(r"[^\d.]", "", hi.replace(",", "")) or 0)
+    if re.search(r"week|wk", unit):
+        unit = " a week"
+    elif "month" in unit:
+        unit = " a month"
+    elif re.search(r"hour|hr", unit) or (0 < top < 500 and not hi.lower().endswith("k")):
+        unit = " an hour"
+    else:
+        unit = " a year" if re.search(r"year|yr|annum|annual", unit) else ""
+    return (lo if lo == hi else f"{lo} – {hi}") + unit
+
+
+def needs_clearance(text):
+    """Mentions a government security clearance. Canada's Controlled Goods Program screening is not counted."""
+    for m in CLEARANCE_RE.finditer(text or ""):
+        near = text[max(0, m.start() - 40): m.end() + 60]
+        if not re.search(r"controlled goods|\bCGP\b", near, re.I):
+            return True
+    return False
+
+
+def norm_job(board, title, url, location, posted, team="", desc="", salary=""):
+    """desc is the job description text where the career site gives it. It is used for the clearance
+    and salary tags and is not stored."""
+    desc = clean_text(desc)
     title = clean_text(title)
     location = clean_text(location) or "Not stated"
     if re.fullmatch(r"[A-Z]{2}", location):  # some career sites give only an ISO country code
@@ -187,6 +233,8 @@ def norm_job(board, title, url, location, posted, team=""):
         "early": bool(EARLY_CAREER.search(title)),
         "remote": bool(re.search(r"\bremote\b", f"{location} {title}", re.I)),
         "africa": is_africa(location) or is_africa(title),  # based in Africa or covering it
+        "clearance": needs_clearance(f"{title} {desc}"),
+        "salary": clean_text(salary) or find_salary(desc),
     }
 
 
@@ -368,7 +416,9 @@ def fetch_amazon(board):
                 seen.add(key)
                 out.append(norm_job(board, j.get("title", ""), "https://www.amazon.jobs" + j.get("job_path", ""),
                                     j.get("normalized_location") or j.get("location", ""),
-                                    iso_from_text_date(j.get("posted_date")), j.get("job_category", "")))
+                                    iso_from_text_date(j.get("posted_date")), j.get("job_category", ""),
+                                    desc=" ".join(j.get(k) or "" for k in ("description", "basic_qualifications",
+                                                                            "preferred_qualifications"))))
             if len(rows) < 100:
                 break
     return out
@@ -397,6 +447,14 @@ def fetch_personio(board):
     return out
 
 
+def lever_salary(r):
+    if not r or not r.get("min"):
+        return ""
+    sym = {"USD": "$", "GBP": "£", "EUR": "€", "CAD": "CA$"}.get(r.get("currency", ""), r.get("currency", "") + " ")
+    unit = {"per-year-salary": " a year", "per-hour-wage": " an hour"}.get(r.get("interval", ""), "")
+    return f"{sym}{r['min']:,} – {sym}{r['max']:,}{unit}"
+
+
 FETCHERS = {"jobvite": fetch_jobvite, "personio": fetch_personio, "workday": fetch_workday, "jibe": fetch_jibe, "sfcsb": fetch_sfcsb,
             "icims": fetch_icims, "comeet": fetch_comeet, "amazon": fetch_amazon}
 
@@ -406,19 +464,24 @@ def fetch_board(board):
     ats, bid = board["ats"], board["id"]
     try:
         if ats == "greenhouse":
-            data = get_json(f"https://boards-api.greenhouse.io/v1/boards/{bid}/jobs")["jobs"]
+            data = get_json(f"https://boards-api.greenhouse.io/v1/boards/{bid}/jobs?content=true")["jobs"]
             jobs = [norm_job(board, j["title"], j["absolute_url"], (j.get("location") or {}).get("name", ""),
-                             iso_norm(j.get("first_published") or j.get("updated_at"))) for j in data]
+                             iso_norm(j.get("first_published") or j.get("updated_at")),
+                             desc=html.unescape(j.get("content") or "")) for j in data]
         elif ats == "lever":
             data = get_json(f"https://api.lever.co/v0/postings/{bid}?mode=json")
             jobs = [norm_job(board, j["text"], j["hostedUrl"], (j.get("categories") or {}).get("location", ""),
                              iso_from_ms(j.get("createdAt")),
-                             " ".join(filter(None, [(j.get("categories") or {}).get(k, "") for k in ("team", "department")])))
+                             " ".join(filter(None, [(j.get("categories") or {}).get(k, "") for k in ("team", "department")])),
+                             desc=" ".join([j.get("descriptionPlain") or "", j.get("additionalPlain") or ""] +
+                                           [f"{x.get('text', '')} {x.get('content', '')}" for x in j.get("lists") or []]),
+                             salary=lever_salary(j.get("salaryRange")))
                     for j in data]
         elif ats == "ashby":
-            data = get_json(f"https://api.ashbyhq.com/posting-api/job-board/{bid}")["jobs"]
+            data = get_json(f"https://api.ashbyhq.com/posting-api/job-board/{bid}?includeCompensation=true")["jobs"]
             jobs = [norm_job(board, j["title"], j["jobUrl"], j.get("location", ""), iso_norm(j.get("publishedAt")),
-                             f"{j.get('department', '')} {j.get('team', '')}")
+                             f"{j.get('department', '')} {j.get('team', '')}", desc=j.get("descriptionPlain") or "",
+                             salary=(j.get("compensation") or {}).get("scrapeableCompensationSalarySummary") or "")
                     for j in data if j.get("isListed", True)]
         elif ats in FETCHERS:
             jobs = FETCHERS[ats](board)

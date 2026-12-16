@@ -122,6 +122,7 @@ main.container { padding-top: 26px; padding-bottom: 50px; }
 .tag { font-size: 12px; padding: 1px 8px; border-radius: 999px; background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
 .tag.early { color: var(--good); border-color: currentColor; background: transparent; font-weight: 600; }
 .tag.checked { color: var(--good); border-color: transparent; background: transparent; padding-left: 0; }
+.job-pay { color: var(--ink); font-weight: 600; }
 .jobs-fresh { color: var(--muted); font-size: 14px; margin: 4px 0 0; }
 .more { display: flex; justify-content: center; padding: 14px; }
 .more button { font: inherit; font-weight: 600; padding: 8px 18px; border-radius: 6px; border: 1px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; }
@@ -566,6 +567,8 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
       <label class="check"><input type="checkbox" id="jobs-early"> Early career</label>
       <label class="check"><input type="checkbox" id="jobs-remote"> Remote</label>
       <label class="check"><input type="checkbox" id="jobs-africa"> Africa roles <span id="africa-n"></span></label>
+      <label class="check"><input type="checkbox" id="jobs-salary"> Salary shown <span id="salary-n"></span></label>
+      <select id="jobs-clearance" aria-label="Filter by security clearance"><option value="">Any clearance</option><option value="yes">Needs a security clearance</option><option value="no">No clearance mentioned</option></select>
       <label class="check"><input type="checkbox" id="jobs-saved"> Saved <span id="saved-n"></span></label>
     </div>
     <div class="count" id="jobs-count"></div>
@@ -868,7 +871,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
   $('early-count').textContent = early.length;
 
   /* jobs */
-  var jobsState = {q: '', sector: '', fn: '', company: '', early: false, remote: false, africa: false, saved: false, shown: PAGE};
+  var jobsState = {q: '', sector: '', fn: '', company: '', early: false, remote: false, africa: false, salary: false, clearance: '', saved: false, shown: PAGE};
   /* saved jobs live in this browser only (no account) */
   var SAVE_KEY = 'sp-saved-jobs', saved = {};
   try { saved = JSON.parse(localStorage.getItem(SAVE_KEY) || '{}') || {}; } catch (e) { saved = {}; }
@@ -887,6 +890,9 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
   if (fresh) $('jobs-fresh').textContent = 'Every role was checked ' + ago(D.site.updated) + ' on the company\'s own careers page. Closed roles drop off automatically.';
   var africaN = D.jobs.filter(function (j) { return j.africa; }).length;
   $('africa-n').textContent = '(' + africaN + ')';
+  $('salary-n').textContent = '(' + D.jobs.filter(function (j) { return j.salary; }).length + ')';
+  var clearN = D.jobs.filter(function (j) { return j.clearance; }).length;
+  $('jobs-clearance').options[1].textContent = 'Needs a security clearance (' + clearN + ')';
   fillSelect($('jobs-company'), 'All companies', companies);
   function renderJobs() {
     var q = jobsState.q.toLowerCase();
@@ -897,6 +903,9 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
       if (jobsState.early && !j.early) return false;
       if (jobsState.remote && !j.remote) return false;
       if (jobsState.africa && !j.africa) return false;
+      if (jobsState.salary && !j.salary) return false;
+      if (jobsState.clearance === 'yes' && !j.clearance) return false;
+      if (jobsState.clearance === 'no' && j.clearance) return false;
       if (jobsState.saved && !saved[j.url]) return false;
       return !q || (j.title + ' ' + j.location + ' ' + j.company).toLowerCase().indexOf(q) !== -1;
     });
@@ -907,8 +916,8 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
       var on = !!saved[j.url];
       return '<div class="row job"><button type="button" class="star" data-u="' + esc(j.url) + '" aria-pressed="' + on + '" aria-label="' + (on ? 'Remove from saved' : 'Save this role') + '" title="' + (on ? 'Saved' : 'Save') + '">' + STAR + '</button>' +
         '<a class="t" href="' + esc(j.url) + '" target="_blank" rel="noopener">' + esc(j.title) + '</a>' +
-        '<span class="meta"><span class="job-co">' + esc(j.company) + '</span> · ' + esc(j.location) + (j.posted ? ' · posted ' + esc(ago(j.posted)) : '') + '</span>' +
-        '<div class="tags">' + (fresh ? '<span class="tag checked">&#10003; Checked today</span>' : '') + (j.early ? '<span class="tag early">Early career</span>' : '') + '<span class="tag">' + esc(j.sector) + '</span><span class="tag">' + esc(j.function) + '</span>' + (j.remote ? '<span class="tag">Remote</span>' : '') + (j.africa ? '<span class="tag">Africa</span>' : '') + '</div></div>';
+        '<span class="meta"><span class="job-co">' + esc(j.company) + '</span> · ' + esc(j.location) + (j.posted ? ' · posted ' + esc(ago(j.posted)) : '') + (j.salary ? ' · <span class="job-pay">' + esc(j.salary) + '</span>' : '') + '</span>' +
+        '<div class="tags">' + (fresh ? '<span class="tag checked">&#10003; Checked today</span>' : '') + (j.early ? '<span class="tag early">Early career</span>' : '') + '<span class="tag">' + esc(j.sector) + '</span><span class="tag">' + esc(j.function) + '</span>' + (j.remote ? '<span class="tag">Remote</span>' : '') + (j.africa ? '<span class="tag">Africa</span>' : '') + (j.clearance ? '<span class="tag">Security clearance</span>' : '') + '</div></div>';
     }).join('') + (list.length > jobsState.shown ? '<div class="more"><button type="button" id="jobs-more">Show more roles</button></div>' : '');
     var m = $('jobs-more'); if (m) m.onclick = function () { jobsState.shown += PAGE; renderJobs(); };
   }
@@ -919,6 +928,8 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
   $('jobs-early').addEventListener('change', function () { jobsState.early = this.checked; jobsState.shown = PAGE; renderJobs(); });
   $('jobs-remote').addEventListener('change', function () { jobsState.remote = this.checked; jobsState.shown = PAGE; renderJobs(); });
   $('jobs-africa').addEventListener('change', function () { jobsState.africa = this.checked; jobsState.shown = PAGE; renderJobs(); });
+  $('jobs-salary').addEventListener('change', function () { jobsState.salary = this.checked; jobsState.shown = PAGE; renderJobs(); });
+  $('jobs-clearance').addEventListener('change', function () { jobsState.clearance = this.value; jobsState.shown = PAGE; renderJobs(); });
   $('jobs-saved').addEventListener('change', function () { jobsState.saved = this.checked; jobsState.shown = PAGE; renderJobs(); });
   $('jobs-list').addEventListener('click', function (e) {
     var b = e.target.closest('.star'); if (!b) return;
