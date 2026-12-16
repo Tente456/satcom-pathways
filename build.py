@@ -166,9 +166,17 @@ def build_news(cfg):
 
 # ---------------------------------------------------------------- jobs
 
+OTHER_CODES = {"FR": "France", "GB": "United Kingdom", "UK": "United Kingdom", "US": "United States", "NL": "Netherlands",
+               "IT": "Italy", "DE": "Germany", "ES": "Spain", "LU": "Luxembourg", "BE": "Belgium", "CH": "Switzerland",
+               "AE": "United Arab Emirates", "SG": "Singapore", "CA": "Canada", "AU": "Australia", "IN": "India",
+               "BR": "Brazil", "MX": "Mexico", "PT": "Portugal", "PL": "Poland", "IE": "Ireland"}
+
+
 def norm_job(board, title, url, location, posted, team=""):
     title = clean_text(title)
     location = clean_text(location) or "Not stated"
+    if re.fullmatch(r"[A-Z]{2}", location):  # some career sites give only an ISO country code
+        location = AFRICA.get(location) or OTHER_CODES.get(location) or location
     text = f"{title} {team}"
     function = next((name for name, rx in FUNCTIONS if re.search(rx, text, re.I)), None)
     if function is None or (function == "Corporate" and re.search(r"\bIT\b", title)):
@@ -178,7 +186,29 @@ def norm_job(board, title, url, location, posted, team=""):
         "location": location, "posted": posted, "function": function,
         "early": bool(EARLY_CAREER.search(title)),
         "remote": bool(re.search(r"\bremote\b", f"{location} {title}", re.I)),
+        "africa": is_africa(location) or is_africa(title),  # based in Africa or covering it
     }
+
+
+AFRICA_CITIES = ["Africa", "Lagos", "Abuja", "Port Harcourt", "Nairobi", "Mombasa", "Johannesburg", "Sandton", "Pretoria",
+                 "Centurion", "Midrand", "Cape Town", "Durban", "Accra", "Kinshasa", "Lubumbashi", "Dar es Salaam",
+                 "Addis Ababa", "Kigali", "Kampala", "Casablanca", "Rabat", "Cairo", "Alexandria, Egypt", "Tunis",
+                 "Algiers", "Dakar", "Abidjan", "Luanda", "Lusaka", "Harare", "Maputo", "Gaborone", "Windhoek",
+                 "Douala", "Yaoundé", "Libreville", "Brazzaville", "Bamako", "Ouagadougou", "Niamey", "Lomé",
+                 "Cotonou", "Freetown", "Monrovia", "Conakry", "Djibouti", "Port Louis", "Antananarivo", "Lilongwe",
+                 "Blantyre", "Juba", "Khartoum", "Mogadishu", "Asmara", "Nouakchott", "Banjul", "Bujumbura"]
+_AFRICA_RX = None
+
+
+def is_africa(location):
+    """True when a job location names an African country or major African city."""
+    global _AFRICA_RX
+    if _AFRICA_RX is None:
+        names = set(AFRICA.values()) | {"DRC", "Democratic Republic of the Congo", "Cote d'Ivoire", "Ivory Coast",
+                                        "Gambia", "Eswatini", "Swaziland", "Cape Verde"} | set(AFRICA_CITIES)
+        _AFRICA_RX = re.compile(r"\b(" + "|".join(sorted((re.escape(n) for n in names), key=len, reverse=True)) + r")\b", re.I)
+    loc = re.sub(r"papua new guinea", "", location or "", flags=re.I)
+    return bool(_AFRICA_RX.search(loc))
 
 
 def iso_from_ms(ms):
@@ -344,7 +374,30 @@ def fetch_amazon(board):
     return out
 
 
-FETCHERS = {"workday": fetch_workday, "jibe": fetch_jibe, "sfcsb": fetch_sfcsb,
+def fetch_jobvite(board):
+    """Jobvite career site (jobs.jobvite.com/<id>/jobs). The list page gives title and location only."""
+    h = get_text(f"https://jobs.jobvite.com/{board['id']}/jobs")
+    rows = re.findall(r'<td class="jv-job-list-name">\s*<a href="([^"]+)">([^<]+)</a>\s*</td>\s*'
+                      r'<td class="jv-job-list-location">(.*?)</td>', h, re.S)
+    return [norm_job(board, html.unescape(t), "https://jobs.jobvite.com" + href, clean_text(loc), "") for href, t, loc in rows]
+
+
+def fetch_personio(board):
+    """Personio public XML feed (<company>.jobs.personio.de/xml)."""
+    x = get_text(f"https://{board['host']}/xml?language=en")
+    out = []
+    for p in re.findall(r"<position>(.*?)</position>", x, re.S):
+        def tag(t):
+            m = re.search(rf"<{t}>(.*?)</{t}>", p, re.S)
+            return html.unescape(m.group(1).strip()) if m else ""
+        offices = [tag("office")] + re.findall(r"<office>(.*?)</office>", tag("additionalOffices"))
+        loc = "; ".join(dict.fromkeys(o.strip() for o in offices if o.strip()))
+        out.append(norm_job(board, tag("name"), f"https://{board['host']}/job/{tag('id')}?language=en", loc,
+                            iso_norm(tag("createdAt")), tag("department")))
+    return out
+
+
+FETCHERS = {"jobvite": fetch_jobvite, "personio": fetch_personio, "workday": fetch_workday, "jibe": fetch_jibe, "sfcsb": fetch_sfcsb,
             "icims": fetch_icims, "comeet": fetch_comeet, "amazon": fetch_amazon}
 
 
@@ -392,7 +445,10 @@ def build_jobs(cfg):
                 seen.add(k)
                 uniq.append(j)
         cap = board.get("cap") or cfg.get("jobs_cap_by_sector", {}).get(board["sector"]) or cfg["jobs_cap_per_company"]
-        kept = uniq[:cap]
+        # Roles based in Africa are always kept, whatever the company cap.
+        africa = [j for j in uniq if j["africa"]]
+        kept = africa + [j for j in uniq if not j["africa"]][:max(cap - len(africa), 0)]
+        kept.sort(key=lambda x: x["posted"], reverse=True)
         log(f"  jobs {board['company']}: {len(kept)} kept of {len(jobs)}")
         out.extend(kept)
     out.sort(key=lambda x: x["posted"], reverse=True)

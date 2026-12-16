@@ -562,6 +562,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
       <select id="jobs-company" aria-label="Filter by company"></select>
       <label class="check"><input type="checkbox" id="jobs-early"> Early career</label>
       <label class="check"><input type="checkbox" id="jobs-remote"> Remote</label>
+      <label class="check"><input type="checkbox" id="jobs-africa"> Africa roles <span id="africa-n"></span></label>
       <label class="check"><input type="checkbox" id="jobs-saved"> Saved <span id="saved-n"></span></label>
     </div>
     <div class="count" id="jobs-count"></div>
@@ -864,7 +865,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
   $('early-count').textContent = early.length;
 
   /* jobs */
-  var jobsState = {q: '', sector: '', fn: '', company: '', early: false, remote: false, saved: false, shown: PAGE};
+  var jobsState = {q: '', sector: '', fn: '', company: '', early: false, remote: false, africa: false, saved: false, shown: PAGE};
   /* saved jobs live in this browser only (no account) */
   var SAVE_KEY = 'sp-saved-jobs', saved = {};
   try { saved = JSON.parse(localStorage.getItem(SAVE_KEY) || '{}') || {}; } catch (e) { saved = {}; }
@@ -872,7 +873,14 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
   function savedCount() { return D.jobs.filter(function (j) { return saved[j.url]; }).length; }
   var STAR = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg>';
   fillSelect($('jobs-sector'), 'All sectors', uniq(D.jobs.map(function (j) { return j.sector; })).sort());
-  fillSelect($('jobs-function'), 'All role types', uniq(D.jobs.map(function (j) { return j.function; })).sort());
+  (function () {
+    var n = {}; D.jobs.forEach(function (j) { n[j.function] = (n[j.function] || 0) + 1; });
+    $('jobs-function').innerHTML = '<option value="">All role types</option>' + Object.keys(n).sort().map(function (f) {
+      return '<option value="' + esc(f) + '">' + esc(f) + ' (' + n[f] + ')</option>';
+    }).join('');
+  })();
+  var africaN = D.jobs.filter(function (j) { return j.africa; }).length;
+  $('africa-n').textContent = '(' + africaN + ')';
   fillSelect($('jobs-company'), 'All companies', companies);
   function renderJobs() {
     var q = jobsState.q.toLowerCase();
@@ -882,6 +890,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
       if (jobsState.company && j.company !== jobsState.company) return false;
       if (jobsState.early && !j.early) return false;
       if (jobsState.remote && !j.remote) return false;
+      if (jobsState.africa && !j.africa) return false;
       if (jobsState.saved && !saved[j.url]) return false;
       return !q || (j.title + ' ' + j.location + ' ' + j.company).toLowerCase().indexOf(q) !== -1;
     });
@@ -893,7 +902,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
       return '<div class="row job"><button type="button" class="star" data-u="' + esc(j.url) + '" aria-pressed="' + on + '" aria-label="' + (on ? 'Remove from saved' : 'Save this role') + '" title="' + (on ? 'Saved' : 'Save') + '">' + STAR + '</button>' +
         '<a class="t" href="' + esc(j.url) + '" target="_blank" rel="noopener">' + esc(j.title) + '</a>' +
         '<span class="meta"><span class="job-co">' + esc(j.company) + '</span> · ' + esc(j.location) + (j.posted ? ' · posted ' + esc(ago(j.posted)) : '') + '</span>' +
-        '<div class="tags">' + (j.early ? '<span class="tag early">Early career</span>' : '') + '<span class="tag">' + esc(j.sector) + '</span><span class="tag">' + esc(j.function) + '</span>' + (j.remote ? '<span class="tag">Remote</span>' : '') + '</div></div>';
+        '<div class="tags">' + (j.early ? '<span class="tag early">Early career</span>' : '') + '<span class="tag">' + esc(j.sector) + '</span><span class="tag">' + esc(j.function) + '</span>' + (j.remote ? '<span class="tag">Remote</span>' : '') + (j.africa ? '<span class="tag">Africa</span>' : '') + '</div></div>';
     }).join('') + (list.length > jobsState.shown ? '<div class="more"><button type="button" id="jobs-more">Show more roles</button></div>' : '');
     var m = $('jobs-more'); if (m) m.onclick = function () { jobsState.shown += PAGE; renderJobs(); };
   }
@@ -903,6 +912,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
   });
   $('jobs-early').addEventListener('change', function () { jobsState.early = this.checked; jobsState.shown = PAGE; renderJobs(); });
   $('jobs-remote').addEventListener('change', function () { jobsState.remote = this.checked; jobsState.shown = PAGE; renderJobs(); });
+  $('jobs-africa').addEventListener('change', function () { jobsState.africa = this.checked; jobsState.shown = PAGE; renderJobs(); });
   $('jobs-saved').addEventListener('change', function () { jobsState.saved = this.checked; jobsState.shown = PAGE; renderJobs(); });
   $('jobs-list').addEventListener('click', function (e) {
     var b = e.target.closest('.star'); if (!b) return;

@@ -505,6 +505,19 @@
       "ats": "greenhouse",
       "id": "ursamajor",
       "sector": "Launch & spacecraft"
+    },
+    {
+      "company": "Kymeta",
+      "ats": "jobvite",
+      "id": "kymetacorp",
+      "sector": "Ground segment"
+    },
+    {
+      "company": "Rivada Space Networks",
+      "ats": "personio",
+      "id": "rivada",
+      "host": "rivada-space-networks-gmbh.jobs.personio.de",
+      "sector": "Satcom & connectivity"
     }
   ],
   "more_job_boards": [
