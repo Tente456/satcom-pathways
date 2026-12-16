@@ -1,5 +1,89 @@
 [
  {
+  "title": "#SpaceWatchGL Space, Unromanced – The Man in the Moon is Still a Man",
+  "url": "https://spacewatch.global/2026/12/spacewatchgl-space-unromanced-the-man-in-the-moon-is-still-a-man/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-16T09:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "MDA Space Completes Acquisition of CLS, Expanding Geospatial Intelligence Capabilities",
+  "url": "https://spacewatch.global/2026/12/mda-space-completes-acquisition-of-cls-expanding-geospatial-intelligence-capabilities/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-16T07:00+00:00",
+  "categories": [
+   "Earth observation",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Gravitics and Axiom Space Expand Cargo Services Agreement to $270 Million",
+  "url": "https://spacewatch.global/2026/12/gravitics-and-axiom-space-expand-cargo-services-agreement-to-270-million/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-16T07:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
+  "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
+  "source": "European Spaceflight",
+  "date": "2026-12-16T06:00+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Geespace and Bansat get spectrum to launch satellite IoT in Colombia",
+  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21292-geespace-and-bansat-get-spectrum-to-launch-satellite-iot-in-colombia.html",
+  "source": "Developing Telecoms",
+  "date": "2026-12-16T04:50+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch"
+  ]
+ },
+ {
+  "title": "iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites",
+  "url": "https://payloadspace.com/isee-raises-e11m-seed-to-build-radar-led-bodyguard-satellites/",
+  "source": "Payload",
+  "date": "2026-12-16T03:48+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "ESA Makes “Historic Decision” For Future Spaceflight",
+  "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-16T00:57+00:00",
+  "categories": []
+ },
+ {
+  "title": "Building at the Extremes: Manufacturing for a New Era of Spaceflight",
+  "url": "https://payloadspace.com/building-at-the-extremes-manufacturing-for-a-new-era-of-spaceflight/",
+  "source": "Payload",
+  "date": "2026-12-15T22:18+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "MacDonald signals Canadian interest in ESA human spaceflight",
+  "url": "https://spaceq.ca/alex-macdonald-esa-human-spaceflight-rome/",
+  "source": "SpaceQ",
+  "date": "2026-12-15T19:52+00:00",
+  "categories": []
+ },
+ {
+  "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
+  "url": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-15T19:40+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
   "title": "FCC approves Rocket Lab-Iridium deal",
   "url": "https://www.lightreading.com/regulatory-politics/fcc-approves-rocket-lab-iridium-deal",
   "source": "Light Reading",
@@ -98,11 +182,40 @@
   "categories": []
  },
  {
+  "title": "Starlink Surpasses Fibre in Zimbabwe as Subscriptions Reach a Record 106,691",
+  "url": "https://spaceinafrica.com/2026/12/15/starlink-surpasses-fibre-in-zimbabwe-as-subscriptions-reach-a-record-106691/",
+  "source": "Space in Africa",
+  "date": "2026-12-15T11:49+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Africa"
+  ]
+ },
+ {
+  "title": "Airtel Africa and Starlink expand connectivity services in Seychelles",
+  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21282-airtel-africa-and-starlink-expand-connectivity-services-in-seychelles.html",
+  "source": "Developing Telecoms",
+  "date": "2026-12-15T10:18+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Africa"
+  ]
+ },
+ {
   "title": "#SpaceWatchGL Opinion: Who Decides What We Preserve Beyond Earth?",
   "url": "https://spacewatch.global/2026/12/spacewatchgl-opinion-who-decides-what-we-preserve-beyond-earth/",
   "source": "SpaceWatch.Global",
   "date": "2026-12-15T09:00+00:00",
   "categories": []
+ },
+ {
+  "title": "Spotlight: How Angola Is Building One of Africa’s Most Productive Space Programmes",
+  "url": "https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/",
+  "source": "Space in Africa",
+  "date": "2026-12-15T07:42+00:00",
+  "categories": [
+   "Africa"
+  ]
  },
  {
   "title": "TTTECH Explores Technologies for an Interconnected Satellite Internet",
@@ -184,6 +297,13 @@
   ]
  },
  {
+  "title": "Kazakhstan Joins the Artemis Accords",
+  "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-14T23:41+00:00",
+  "categories": []
+ },
+ {
   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
   "source": "NASASpaceflight",
@@ -194,21 +314,21 @@
   ]
  },
  {
+  "title": "2026 Under the Microscope: How Africa Wrote, Funded and Revised Its Space Rules",
+  "url": "https://spaceinafrica.com/2026/12/14/2026-under-the-microscope-how-africa-wrote-funded-and-rewrote-its-space-rules/",
+  "source": "Space in Africa",
+  "date": "2026-12-14T22:10+00:00",
+  "categories": [
+   "Policy & regulation",
+   "Africa"
+  ]
+ },
+ {
   "title": "Sovereignty Through Control: A Practical Path for Allied Space Communications",
   "url": "https://www.satellitetoday.com/opinion/2026/12/14/sovereignty-through-control-a-practical-path-for-allied-space-communications/",
   "source": "Via Satellite",
   "date": "2026-12-14T22:07+00:00",
   "categories": []
- },
- {
-  "title": "Airtel Africa and Starlink expand connectivity services in Seychelles",
-  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21282-airtel-africa-and-starlink-expand-connectivity-services-in-seychelles.html",
-  "source": "Developing Telecoms",
-  "date": "2026-12-14T21:11+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Africa"
-  ]
  },
  {
   "title": "Space firm Katalyst to demo on-orbit fuel depot for Space Force",
@@ -3443,130 +3563,5 @@
    "Launch",
    "Policy & regulation"
   ]
- },
- {
-  "title": "Blue Origin planning Feb 2027 launch",
-  "url": "https://www.advanced-television.com/2026/11/26/blue-origin-planning-feb-2027-launch/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-26T00:29+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "At NATO Edge, Alliance Leaders Say Speed of Tech Adoption is the New Measure of Power",
-  "url": "https://www.satellitetoday.com/government-military/2026/11/25/at-nato-edge-alliance-leaders-say-speed-of-tech-adoption-is-the-new-measure-of-power/",
-  "source": "Via Satellite",
-  "date": "2026-11-25T21:39+00:00",
-  "categories": []
- },
- {
-  "title": "Northwood Space Demonstrates Full-Duplex Contacts With Government Satellite For Space Force",
-  "url": "https://www.satellitetoday.com/technology/2026/11/25/northwood-space-demonstrates-full-duplex-contacts-with-government-satellite-for-space-force/",
-  "source": "Via Satellite",
-  "date": "2026-11-25T21:19+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Defence & security"
-  ]
- },
- {
-  "title": "EnduroSat Buys 2 Dedicated Launches from Blue Origin",
-  "url": "https://www.satellitetoday.com/launch/2026/11/25/endurosat-buys-2-dedicated-launches-from-blue-origin/",
-  "source": "Via Satellite",
-  "date": "2026-11-25T21:15+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "FCC Approves SpaceX’s 1-Million Satellite Orbital Data Center Constellation",
-  "url": "https://www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation/",
-  "source": "Via Satellite",
-  "date": "2026-11-25T20:39+00:00",
-  "categories": [
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "Landing Zones Canada and Meisei test stratospheric balloon system in Yukon",
-  "url": "https://spaceq.ca/landing-zones-canada-meisei-yukon-balloon-test/",
-  "source": "SpaceQ",
-  "date": "2026-11-25T20:01+00:00",
-  "categories": []
- },
- {
-  "title": "SpaceX OK'd to deploy up to 1M AI satellites, complete constellation by 2040",
-  "url": "https://www.lightreading.com/satellite/spacex-ok-d-to-deploy-up-to-1m-ai-satellites-complete-constellation-by-2040",
-  "source": "Light Reading",
-  "date": "2026-11-25T18:58+00:00",
-  "categories": [
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "MaiaSpace Ships Maia Mechanical Models to Launch Site",
-  "url": "https://europeanspaceflight.com/maiaspace-ships-maia-mechanical-models-to-launch-site/",
-  "source": "European Spaceflight",
-  "date": "2026-11-25T18:51+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "FCC greenlights SpaceX plan to deploy up to 1M AI satellites",
-  "url": "https://www.lightreading.com/satellite/fcc-greenlights-spacex-plan-to-deploy-up-to-1m-ai-satellites",
-  "source": "Light Reading",
-  "date": "2026-11-25T16:58+00:00",
-  "categories": [
-   "Policy & regulation",
-   "Sustainability & debris"
-  ]
- },
- {
-  "title": "BlackSky Acquires Data Science Firm EpochGeo",
-  "url": "https://payloadspace.com/blacksky-acquires-data-science-firm-epochgeo/",
-  "source": "Payload",
-  "date": "2026-11-25T13:30+00:00",
-  "categories": [
-   "Earth observation",
-   "Business & funding"
-  ]
- },
- {
-  "title": "Cerberus to Acquire Airbus US Space & Defense",
-  "url": "https://payloadspace.com/cerberus-to-acquire-airbus-us-space-defense/",
-  "source": "Payload",
-  "date": "2026-11-25T13:16+00:00",
-  "categories": [
-   "Defence & security",
-   "Business & funding"
-  ]
- },
- {
-  "title": "University of Saskatchewan gets $2.6 million to build Osiris-3 for a CSA ozone CubeSat",
-  "url": "https://spaceq.ca/osiris-3-usask-csa-cubesat-mission-1/",
-  "source": "SpaceQ",
-  "date": "2026-11-25T12:07+00:00",
-  "categories": [
-   "Business & funding"
-  ]
- },
- {
-  "title": "#SpaceWatchGL Opinion: Europe Cannot Rearm Its Way Out of Communications Dependency",
-  "url": "https://spacewatch.global/2026/11/spacewatchgl-opinion-europe-cannot-rearm-its-way-out-of-communications-dependency/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-25T09:00+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "Saudi Arabia Selects Lunar Outpost to Support Local Development of Lunar Rover Technologies",
-  "url": "https://spacewatch.global/2026/11/saudi-arabia-selects-lunar-outpost-to-support-local-development-of-lunar-rover-technologies/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-25T07:00+00:00",
-  "categories": []
  }
 ]
