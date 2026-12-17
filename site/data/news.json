@@ -1,5 +1,124 @@
 [
  {
+  "title": "ESA IMM 2026 Rome – Walther Pelzer: “Europe Enters the Astronautic Space Age”",
+  "url": "https://spacewatch.global/2026/12/esa-imm-2026-rome-walther-pelzer-europe-enters-the-astronautic-space-age/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-17T15:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "ESA IMM 2026 Rome – Matthias Maurer: “One Door Closed, Three Have Opened”",
+  "url": "https://spacewatch.global/2026/12/esa-imm-2026-rome-matthias-maurer-one-door-closed-three-have-opened/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-17T14:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "Russia’s refusal to register military satellites raises concerns over space law",
+  "url": "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-17T13:57+00:00",
+  "categories": [
+   "Policy & regulation",
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Lore Space Raises $10M Pre-Seed for 2028 Mars Mission",
+  "url": "https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission/",
+  "source": "Payload",
+  "date": "2026-12-17T13:55+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "FCC Watchdog Urges Congressional Oversight of ODC Approvals",
+  "url": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/",
+  "source": "Payload",
+  "date": "2026-12-17T12:43+00:00",
+  "categories": [
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "AI Compute Access Fund ties $700 million to computing in Canada",
+  "url": "https://spaceq.ca/ai-compute-access-fund-1-billion/",
+  "source": "SpaceQ",
+  "date": "2026-12-17T12:26+00:00",
+  "categories": [
+   "Earth observation"
+  ]
+ },
+ {
+  "title": "ESA IMM 2026 Rome – Dorothee Bär: “Can We Afford Not To?”",
+  "url": "https://spacewatch.global/2026/12/esa-imm-2026-rome-dorothee-bar-can-we-afford-not-to/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-17T11:00+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "ESA IMM 2026 Rome – Josef Aschbacher: “Today Is the Kickoff of an Apollo Moment”",
+  "url": "https://spacewatch.global/2026/12/esa-imm-2026-rome-josef-aschbacher-today-is-the-kickoff-of-an-apollo-moment/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-17T10:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "ESA IMM 2026 Rome – Marco Sieber: “A Strong Partner, Not a Customer”",
+  "url": "https://spacewatch.global/2026/12/esa-imm-2026-rome-marco-sieber-a-strong-partner-not-a-customer/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-17T09:30+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "#SpaceWatchGL Analysis: Where Were You When Rome Wrote European Space History?",
+  "url": "https://spacewatch.global/2026/12/spacewatchgl-analysis-where-were-you-when-rome-wrote-european-space-history/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-17T09:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "India telecom 2026: winners and losers",
+  "url": "https://www.lightreading.com/wireless/india-telecom-2026-winners-and-losers",
+  "source": "Light Reading",
+  "date": "2026-12-17T07:30+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "ICEYE-Led Consortium Demonstrates Space-Based ISR Capability for Finland’s F-35 Program",
+  "url": "https://spacewatch.global/2026/12/iceye-led-consortium-demonstrates-space-based-isr-capability-for-finlands-f-35-program/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-17T07:00+00:00",
+  "categories": [
+   "Earth observation"
+  ]
+ },
+ {
+  "title": "Pale Blue Prepares PBH-100 Hall Thruster In-Orbit Demonstration Unit for Delivery",
+  "url": "https://spacewatch.global/2026/12/pale-blue-prepares-pbh-100-hall-thruster-in-orbit-demonstration-unit-for-delivery/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-17T07:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "European Defence Fund Allocates €50 Million to Responsive Space in 2027 Work Program",
+  "url": "https://spacewatch.global/2026/12/european-defence-fund-allocates-e50-million-to-responsive-space-in-2027-work-program/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-17T07:00+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
   "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
   "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
   "source": "European Spaceflight",
@@ -12,12 +131,32 @@
   ]
  },
  {
+  "title": "Eutelsat: “OneWeb will rival Starshield”",
+  "url": "https://www.advanced-television.com/2026/12/17/eutelsat-oneweb-will-rival-starshield/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-17T01:33+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Defence & security"
+  ]
+ },
+ {
   "title": "Carney fined $100 for not disclosing Telesat CEO friendship",
   "url": "https://spaceq.ca/carney-fined-telesat-ceo-friendship/",
   "source": "SpaceQ",
   "date": "2026-12-17T00:35+00:00",
   "categories": [
    "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "Spain’s Arquimea building new LEO satellites",
+  "url": "https://www.advanced-television.com/2026/12/17/spains-arquimea-building-new-leo-satellites/",
+  "source": "Advanced Television: Satellite",
+  "date": "2026-12-17T00:07+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch"
   ]
  },
  {
@@ -47,7 +186,7 @@
   ]
  },
  {
-  "title": "Rocket Lab Set to Close Iridium Acquisition With FCC Approval",
+  "title": "Rocket Lab Closes Iridium Acquisition With FCC Approval",
   "url": "https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/",
   "source": "Via Satellite",
   "date": "2026-12-16T21:06+00:00",
@@ -579,21 +718,21 @@
   "categories": []
  },
  {
-  "title": "UN Lunar Conference – 100+ Payloads, No Coordination: Dr. Tanja Masson-Zwaan on Lunar Governance",
-  "url": "https://spacewatch.global/2026/12/un-lunar-conference-100-payloads-no-coordination-dr-tanja-masson-zwaan-on-lunar-governance/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-14T13:00+00:00",
-  "categories": [
-   "Policy & regulation"
-  ]
- },
- {
   "title": "The Divide: Blair Levin on SpaceX's BEAD strategy",
   "url": "https://www.lightreading.com/broadband/the-divide-blair-levin-on-spacex-s-bead-strategy",
   "source": "Light Reading",
   "date": "2026-12-14T13:00+00:00",
   "categories": [
    "Satcom & connectivity",
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "UN Lunar Conference – 100+ Payloads, No Coordination: Dr. Tanja Masson-Zwaan on Lunar Governance",
+  "url": "https://spacewatch.global/2026/12/un-lunar-conference-100-payloads-no-coordination-dr-tanja-masson-zwaan-on-lunar-governance/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-14T13:00+00:00",
+  "categories": [
    "Policy & regulation"
   ]
  },
@@ -3436,142 +3575,5 @@
   "categories": [
    "Policy & regulation"
   ]
- },
- {
-  "title": "SES expects 700+ installs of its in-flight antennas",
-  "url": "https://www.advanced-television.com/2026/11/29/ses-expects-700-installs-of-its-in-flight-antennas/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-11-29T10:37+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-  "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-  "source": "NASASpaceflight",
-  "date": "2026-11-28T21:44+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Weekly ISS update: Kutryk welcomes third child from orbit",
-  "url": "https://spaceq.ca/weekly-iss-update-kutryk-welcomes-third-child/",
-  "source": "SpaceQ",
-  "date": "2026-11-28T17:39+00:00",
-  "categories": []
- },
- {
-  "title": "HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System",
-  "url": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/",
-  "source": "European Spaceflight",
-  "date": "2026-11-28T06:00+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "MDA Space closes Blue Canyon deal as space index rises 7.3 per cent",
-  "url": "https://spaceq.ca/the-weekly-close-november-27-2026/",
-  "source": "SpaceQ",
-  "date": "2026-11-28T00:18+00:00",
-  "categories": []
- },
- {
-  "title": "Canadian Space Launch Act heads to committee with a list of fixes",
-  "url": "https://spaceq.ca/canadian-space-launch-act-committee-witnesses/",
-  "source": "SpaceQ",
-  "date": "2026-11-27T23:44+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "MDA Space closes Blue Canyon Technologies acquisition, creating MDA Space USA",
-  "url": "https://spaceq.ca/mda-space-closes-blue-canyon-technologies-acquisition/",
-  "source": "SpaceQ",
-  "date": "2026-11-27T20:58+00:00",
-  "categories": [
-   "Business & funding"
-  ]
- },
- {
-  "title": "Hera First Pictures – Markus Mooslechner on Letting Anyone Chat Directly with a Spacecraft",
-  "url": "https://spacewatch.global/2026/11/hera-first-pictures-markus-mooslechner-on-letting-anyone-chat-directly-with-a-spacecraft/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-27T19:00+00:00",
-  "categories": []
- },
- {
-  "title": "FCC clears SpaceX Starmind data centre satellites to fly",
-  "url": "https://spaceq.ca/spacex-starmind-fcc-million-orbital-data-centres/",
-  "source": "SpaceQ",
-  "date": "2026-11-27T18:28+00:00",
-  "categories": [
-   "Policy & regulation"
-  ]
- },
- {
-  "title": "Hera First Pictures – Marco Esposito of cosine on the Camera That Found the Boulders",
-  "url": "https://spacewatch.global/2026/11/hera-first-pictures-marco-esposito-of-cosine-on-the-camera-that-found-the-boulders/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-27T18:00+00:00",
-  "categories": [
-   "Earth observation",
-   "Defence & security"
-  ]
- },
- {
-  "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-  "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-  "source": "SpaceNews",
-  "date": "2026-11-27T15:35+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-  "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-  "source": "NASASpaceflight",
-  "date": "2026-11-27T14:52+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Hundreds of ArianeGroup Workers Strike in Bremen",
-  "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
-  "source": "European Spaceflight",
-  "date": "2026-11-27T14:32+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Ten Years On, AGEOS Takes On a New Role as a UN-SPIDER Regional Support Office",
-  "url": "https://spaceinafrica.com/2026/11/27/ten-years-on-ageos-takes-on-a-new-role-as-a-un-spider-regional-support-office/",
-  "source": "Space in Africa",
-  "date": "2026-11-27T12:19+00:00",
-  "categories": [
-   "Africa"
-  ]
- },
- {
-  "title": "#SpaceWatchGL Feature: The Rocks Nobody Ordered",
-  "url": "https://spacewatch.global/2026/11/spacewatchgl-feature-the-rocks-nobody-ordered/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-27T10:00+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "Q&A With Aerospacelab CEO Benoît Deper",
-  "url": "https://payloadspace.com/qa-with-aerospacelab-ceo-benoit-deper/",
-  "source": "Payload",
-  "date": "2026-11-27T07:30+00:00",
-  "categories": []
  }
 ]
