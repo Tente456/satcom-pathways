@@ -1,5 +1,69 @@
 [
  {
+  "title": "NASA Shares Details of its Moon Base Buildout Plan",
+  "url": "https://payloadspace.com/nasa-shares-details-of-its-moon-base-buildout-plan/",
+  "source": "Payload",
+  "date": "2026-12-18T01:29+00:00",
+  "categories": []
+ },
+ {
+  "title": "Spire Global Expects Significant Revenue Growth in 2027",
+  "url": "https://www.satellitetoday.com/finance/2026/12/17/spire-global-expects-significant-revenue-growth-in-2027/",
+  "source": "Via Satellite",
+  "date": "2026-12-17T22:32+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+  "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+  "source": "NASASpaceflight",
+  "date": "2026-12-17T22:29+00:00",
+  "categories": [
+   "Launch",
+   "Earth observation"
+  ]
+ },
+ {
+  "title": "York CEO Explains How Satellite-Tasked Autonomy Demo Previews Unmanned Systems Strategy",
+  "url": "https://www.satellitetoday.com/technology/2026/12/17/york-ceo-explains-how-satellite-tasked-autonomy-demo-previews-unmanned-systems-strategy/",
+  "source": "Via Satellite",
+  "date": "2026-12-17T22:11+00:00",
+  "categories": []
+ },
+ {
+  "title": "FCC Approves New Framework for Spectrum Sharing, Reviews Foreign Market Reciprocity",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/",
+  "source": "Via Satellite",
+  "date": "2026-12-17T21:36+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "Airbus to Build 2 GEO Missile Warning Satellites for Germany",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/17/airbus-to-build-2-geo-missile-warning-satellites-for-germany/",
+  "source": "Via Satellite",
+  "date": "2026-12-17T21:26+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Cerberus Rebrands Former Airbus U.S. Satellite Manufacturing Business as Republic Space",
+  "url": "https://www.satellitetoday.com/finance/2026/12/17/cerberus-rebrands-former-airbus-u-s-satellite-manufacturing-business-as-republic-space/",
+  "source": "Via Satellite",
+  "date": "2026-12-17T21:08+00:00",
+  "categories": [
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
   "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
   "source": "NASASpaceflight",
@@ -1087,7 +1151,7 @@
   ]
  },
  {
-  "title": "Today at 2pm ET: How can space-based intelligence better inform decisions on the ground?",
+  "title": "On demand: How can space-based intelligence better inform decisions on the ground?",
   "url": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights/",
   "source": "Breaking Defense: Space",
   "date": "2026-12-11T19:11+00:00",
@@ -3506,70 +3570,6 @@
   "date": "2026-11-30T13:59+00:00",
   "categories": [
    "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-  "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-  "source": "NASASpaceflight",
-  "date": "2026-11-30T13:04+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
-  "url": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
-  "source": "Payload",
-  "date": "2026-11-30T12:22+00:00",
-  "categories": [
-   "Business & funding"
-  ]
- },
- {
-  "title": "Kepler Series D raises $615 million, may be Canada’s first space unicorn",
-  "url": "https://spaceq.ca/kepler-series-d-615-million/",
-  "source": "SpaceQ",
-  "date": "2026-11-30T12:00+00:00",
-  "categories": [
-   "Business & funding"
-  ]
- },
- {
-  "title": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
-  "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
-  "source": "European Spaceflight",
-  "date": "2026-11-30T11:54+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Only 15.1% of Africa’s USD 25.91 Billion Space Economy Is Linked to African-Owned Organisations, Space in Africa Report Shows",
-  "url": "https://spaceinafrica.com/2026/11/30/only-15-1-of-africas-usd-25-91-billion-space-economy-is-linked-to-african-owned-organisations-space-in-africa-report-shows/",
-  "source": "Space in Africa",
-  "date": "2026-11-30T09:30+00:00",
-  "categories": [
-   "Africa"
-  ]
- },
- {
-  "title": "#SpaceWatchGL Opinion: What Space Agencies Can Teach Universities About Engineering",
-  "url": "https://spacewatch.global/2026/11/spacewatchgl-opinion-what-space-agencies-can-teach-universities-about-engineering/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-11-30T09:00+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Rakuten Mobile to lean on Samsung in next 5G splurge",
-  "url": "https://www.lightreading.com/5g/rakuten-mobile-to-lean-on-samsung-in-next-5g-splurge",
-  "source": "Light Reading",
-  "date": "2026-11-30T08:30+00:00",
-  "categories": [
-   "Launch"
   ]
  }
 ]

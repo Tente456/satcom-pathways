@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T20:38+00:00",
+ "fetched": "2026-12-18T05:37+00:00",
  "source": "https://www.peeringdb.com",
  "ixs": [
   {
@@ -61,7 +61,7 @@
    "name": "IXPN Lagos",
    "city": "Lagos",
    "country": "NG",
-   "networks": 126,
+   "networks": 127,
    "lat": 6.427,
    "lon": 3.418
   },
