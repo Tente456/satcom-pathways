@@ -4270,8 +4270,8 @@
   "salary": ""
  },
  {
-  "title": "Optical Engineer, Amazon Leo",
-  "url": "https://www.amazon.jobs/en/jobs/10629894/optical-engineer-amazon-leo",
+  "title": "Production Test Engineer, Amazon Leo, Propulsion - Production Test",
+  "url": "https://www.amazon.jobs/en/jobs/10630071/production-test-engineer-amazon-leo-propulsion-production-test",
   "company": "Amazon Leo",
   "sector": "Satcom & connectivity",
   "location": "Redmond, Washington, USA",
@@ -7826,20 +7826,6 @@
   "salary": ""
  },
  {
-  "title": "Senior Manager, Operations, Maintenance & ILS, IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-Senior-Manager%2C-Operations%2C-Maintenance-&-ILS%2C-IRIS2-L-6815/1461188633/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU, L-6815",
-  "posted": "2026-11-26T00:00+00:00",
-  "function": "Operations & supply chain",
-  "early": false,
-  "remote": false,
-  "africa": false,
-  "clearance": false,
-  "salary": ""
- },
- {
   "title": "Manager, Accounting Operations",
   "url": "https://careers.ses.com/job/Betzdorf-Manager%2C-Accounting-Operations-L-6815/1461188733/",
   "company": "SES",
@@ -7847,6 +7833,20 @@
   "location": "Betzdorf, LU, L-6815",
   "posted": "2026-11-26T00:00+00:00",
   "function": "Corporate",
+  "early": false,
+  "remote": false,
+  "africa": false,
+  "clearance": false,
+  "salary": ""
+ },
+ {
+  "title": "Senior Manager, Operations, Maintenance & ILS, IRIS2",
+  "url": "https://careers.ses.com/job/Betzdorf-Senior-Manager%2C-Operations%2C-Maintenance-&-ILS%2C-IRIS2-L-6815/1461188633/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Betzdorf, LU, L-6815",
+  "posted": "2026-11-26T00:00+00:00",
+  "function": "Operations & supply chain",
   "early": false,
   "remote": false,
   "africa": false,
@@ -7952,20 +7952,6 @@
   "salary": ""
  },
  {
-  "title": "Aircraft Maintenance Technician, Airframe & Powerplant 1",
-  "url": "https://careers.ses.com/job/Chicago-Aircraft-Maintenance-Technician%2C-Airframe-&-Powerplant-1-ND-60606/1451832433/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Chicago, US, 60606",
-  "posted": "2026-11-25T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false,
-  "africa": false,
-  "clearance": false,
-  "salary": ""
- },
- {
   "title": "Senior Controller",
   "url": "https://careers.ses.com/job/Bucharest-Senior-Controller-RO-020339/1451663033/",
   "company": "SES",
@@ -7973,6 +7959,20 @@
   "location": "Bucharest, RO, RO-020339",
   "posted": "2026-11-25T00:00+00:00",
   "function": "Corporate",
+  "early": false,
+  "remote": false,
+  "africa": false,
+  "clearance": false,
+  "salary": ""
+ },
+ {
+  "title": "Aircraft Maintenance Technician, Airframe & Powerplant 1",
+  "url": "https://careers.ses.com/job/Chicago-Aircraft-Maintenance-Technician%2C-Airframe-&-Powerplant-1-ND-60606/1451832433/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Chicago, US, 60606",
+  "posted": "2026-11-25T00:00+00:00",
+  "function": "Engineering & technical",
   "early": false,
   "remote": false,
   "africa": false,
