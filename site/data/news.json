@@ -1,6 +1,36 @@
 [
  {
-  "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+  "title": "What’s Happening in Space Policy December 20-31, 2026",
+  "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-20T16:29+00:00",
+  "categories": [
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "Eutelsat Brings Faster Mobile Backhaul to Remote Namibia Through Q-KON and MTC",
+  "url": "https://spaceinafrica.com/2026/12/20/eutelsat-brings-faster-mobile-backhaul-to-remote-namibia-through-q-kon-and-mtc/",
+  "source": "Space in Africa",
+  "date": "2026-12-20T13:43+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Africa"
+  ]
+ },
+ {
+  "title": "Airtel Africa Extends Starlink Direct-to-Cell Services to Seychelles",
+  "url": "https://spaceinafrica.com/2026/12/20/airtel-africa-extends-starlink-direct-to-cell-services-to-seychelles/",
+  "source": "Space in Africa",
+  "date": "2026-12-20T09:10+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch",
+   "Africa"
+  ]
+ },
+ {
+  "title": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
   "source": "NASASpaceflight",
   "date": "2026-12-20T04:17+00:00",
@@ -3545,29 +3575,5 @@
    "Launch",
    "Business & funding"
   ]
- },
- {
-  "title": "Azercosmos Signs MoU with Baltic University Vilnius Tech",
-  "url": "https://www.satellitetoday.com/people/2026/12/01/azercosmos-signs-mou-with-baltic-university-vilnius-tech/",
-  "source": "Via Satellite",
-  "date": "2026-12-01T22:37+00:00",
-  "categories": []
- },
- {
-  "title": "NRO Adds BlackSky Gen-3 Assured Access to EOCL Contract",
-  "url": "https://www.satellitetoday.com/government-military/2026/12/01/nro-adds-blacksky-gen-3-assured-access-to-eocl-contract/",
-  "source": "Via Satellite",
-  "date": "2026-12-01T22:32+00:00",
-  "categories": [
-   "Defence & security",
-   "Business & funding"
-  ]
- },
- {
-  "title": "Nvidia Debuts Computing Platform for Space, Working With SpaceX",
-  "url": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/",
-  "source": "Via Satellite",
-  "date": "2026-12-01T22:06+00:00",
-  "categories": []
  }
 ]
