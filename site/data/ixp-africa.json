@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T23:11+00:00",
+ "fetched": "2026-12-20T05:18+00:00",
  "source": "https://www.peeringdb.com",
  "ixs": [
   {
@@ -106,7 +106,7 @@
    "name": "Lusaka Internet Exchange Point",
    "city": "Lusaka",
    "country": "ZM",
-   "networks": 12,
+   "networks": 13,
    "lat": -15.39,
    "lon": 28.32
   },
