@@ -1,5 +1,67 @@
 [
  {
+  "title": "NorthStar issues cash warning as Canadian defence orders stop",
+  "url": "https://spaceq.ca/northstar-canadian-defence-orders-stop/",
+  "source": "SpaceQ",
+  "date": "2026-12-21T23:42+00:00",
+  "categories": [
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
+  "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-21T22:43+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "SpaceX Catches Super Heavy Booster and Sends Starship to Orbit",
+  "url": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
+  "source": "Via Satellite",
+  "date": "2026-12-21T22:11+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Telco JV Signs First Satellite D2D Partnership With AST SpaceMoble",
+  "url": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/",
+  "source": "Via Satellite",
+  "date": "2026-12-21T20:48+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "qBeam Details SDA-Compliant Space-to-Ground Optical Modem",
+  "url": "https://www.satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem/",
+  "source": "Via Satellite",
+  "date": "2026-12-21T20:43+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
+  "title": "HEO Hires Former NASA Exec Charity Weeden to Lead US Business",
+  "url": "https://www.satellitetoday.com/people/2026/12/21/heo-hires-former-nasa-exec-charity-weeden-to-lead-us-business/",
+  "source": "Via Satellite",
+  "date": "2026-12-21T20:39+00:00",
+  "categories": []
+ },
+ {
+  "title": "AT&T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner",
+  "url": "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner",
+  "source": "Light Reading",
+  "date": "2026-12-21T20:29+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
   "title": "On stage in 2026: what Canada’s space industry wanted",
   "url": "https://spaceq.ca/canadas-space-industry-2026-on-stage/",
   "source": "SpaceQ",
@@ -168,7 +230,7 @@
   ]
  },
  {
-  "title": "Starship Flight 16 moving into attempt 2 following Ground Side Issue",
+  "title": "Starship Flight 16 launches and completes first V3 Booster catch",
   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
   "source": "NASASpaceflight",
   "date": "2026-12-20T04:17+00:00",
@@ -296,7 +358,7 @@
  },
  {
   "title": "MDA Space Signs Mulit-Year Chorus Contract With Customer in India",
-  "url": "https://www.satellitetoday.com/earth-observation/2026/12/18/mda-space-signs-mulit-year-chorus-contract-with-customer-in-india/",
+  "url": "https://www.satellitetoday.com/imagery-and-sensing/2026/12/18/mda-space-signs-mulit-year-chorus-contract-with-customer-in-india/",
   "source": "Via Satellite",
   "date": "2026-12-18T19:44+00:00",
   "categories": [
@@ -3518,66 +3580,6 @@
   "url": "https://www.satellitetoday.com/technology/2026/12/02/10-tech-trends-that-will-impact-the-space-and-satellite-industry-in-2027/",
   "source": "Via Satellite",
   "date": "2026-12-02T16:55+00:00",
-  "categories": []
- },
- {
-  "title": "Deciphering the D2D Market After the Spectrum Gold Rush of 2026",
-  "url": "https://www.satellitetoday.com/connectivity/2026/12/02/deciphering-the-d2d-market-after-the-spectrum-gold-rush-of-2026/",
-  "source": "Via Satellite",
-  "date": "2026-12-02T16:54+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "What Goes Up: Re-entry Issues in Low Earth Orbit",
-  "url": "https://www.satellitetoday.com/opinion/2026/12/02/what-goes-up-re-entry-issues-in-low-earth-orbit/",
-  "source": "Via Satellite",
-  "date": "2026-12-02T16:53+00:00",
-  "categories": [
-   "Sustainability & debris"
-  ]
- },
- {
-  "title": "From Nature to Orbit: Why Bio-Inspired Engineering Could Shape the Next Generation of Spacecraft",
-  "url": "https://www.satellitetoday.com/opinion/2026/12/02/from-nature-to-orbit-why-bio-inspired-engineering-could-shape-the-next-generation-of-spacecraft/",
-  "source": "Via Satellite",
-  "date": "2026-12-02T16:53+00:00",
-  "categories": []
- },
- {
-  "title": "Drones, D2D, and the Tech That’s Shaping 2027",
-  "url": "https://www.satellitetoday.com/magazine/2026/12/02/drones-d2d-and-the-tech-thats-shaping-2027/",
-  "source": "Via Satellite",
-  "date": "2026-12-02T16:52+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
-  "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
-  "source": "European Spaceflight",
-  "date": "2026-12-02T15:39+00:00",
-  "categories": [
-   "Launch",
-   "Defence & security"
-  ]
- },
- {
-  "title": "SFL Missions passes 100 satellites with three October launches",
-  "url": "https://spaceq.ca/sfl-missions-100-satellites/",
-  "source": "SpaceQ",
-  "date": "2026-12-02T14:32+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Basalt Space: Why we’re here.",
-  "url": "https://spacenews.com/basalt-space-why-were-here/",
-  "source": "SpaceNews",
-  "date": "2026-12-02T14:00+00:00",
   "categories": []
  }
 ]
