@@ -1,5 +1,64 @@
 [
  {
+  "title": "Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week",
+  "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-22T23:20+00:00",
+  "categories": []
+ },
+ {
+  "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+  "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+  "source": "NASASpaceflight",
+  "date": "2026-12-22T22:59+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Starship Demonstrates Full Reusability on Flight 16",
+  "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-22T21:09+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Seraphim Adds Nvidia to Seraphim New Space Index",
+  "url": "https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/",
+  "source": "Via Satellite",
+  "date": "2026-12-22T20:09+00:00",
+  "categories": []
+ },
+ {
+  "title": "Voyager to Deliver NASA Mission to Moon Base Under $160M Award",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/22/voyager-to-deliver-nasa-mission-to-moon-base-under-160m-award/",
+  "source": "Via Satellite",
+  "date": "2026-12-22T20:06+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Canadian Space Agency in 2026: a year of resets",
+  "url": "https://spaceq.ca/canadian-space-agency-2026-year-of-resets/",
+  "source": "SpaceQ",
+  "date": "2026-12-22T20:05+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+  "url": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
+  "source": "Payload",
+  "date": "2026-12-22T19:58+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
   "title": "The changing landscape of military space",
   "url": "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space/",
   "source": "Breaking Defense: Space",
@@ -45,6 +104,16 @@
   "date": "2026-12-22T13:45+00:00",
   "categories": [
    "Launch"
+  ]
+ },
+ {
+  "title": "Starlink’s Kenya Subscribers Grow 45% Year on Year, but Market Share Remains Below 1%",
+  "url": "https://spaceinafrica.com/2026/12/22/starlinks-kenya-subscribers-grow-45-year-on-year-but-market-share-remains-below-1/",
+  "source": "Space in Africa",
+  "date": "2026-12-22T12:57+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Africa"
   ]
  },
  {
@@ -118,6 +187,16 @@
   "categories": []
  },
  {
+  "title": "FCC opens early payout path for $835M in Dish Wireless settlements",
+  "url": "https://www.lightreading.com/regulatory-politics/fcc-opens-early-payout-path-for-835m-in-dish-wireless-settlements",
+  "source": "Light Reading",
+  "date": "2026-12-22T05:00+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Policy & regulation"
+  ]
+ },
+ {
   "title": "Starlink at “near gigabit downloads” in 2027",
   "url": "https://www.advanced-television.com/2026/12/22/starlink-at-near-gigabit-downloads-in-2027/",
   "source": "Advanced Television: Satellite",
@@ -164,7 +243,7 @@
   ]
  },
  {
-  "title": "SpaceX Catches Super Heavy Booster and Sends Starship to Orbit",
+  "title": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch",
   "url": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
   "source": "Via Satellite",
   "date": "2026-12-21T22:11+00:00",
@@ -375,7 +454,7 @@
   ]
  },
  {
-  "title": "Starship Flight 16 launches and completes first V3 Booster catch",
+  "title": "Starship Flight 16 conducts first double catch mission",
   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
   "source": "NASASpaceflight",
   "date": "2026-12-20T04:17+00:00",
@@ -3501,80 +3580,6 @@
   "categories": [
    "Satcom & connectivity",
    "Defence & security"
-  ]
- },
- {
-  "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-  "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-  "source": "SpaceNews",
-  "date": "2026-12-03T18:19+00:00",
-  "categories": []
- },
- {
-  "title": "The threats to space and the space industry in 2027",
-  "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-  "source": "SpaceNews",
-  "date": "2026-12-03T16:44+00:00",
-  "categories": []
- },
- {
-  "title": "Kutryk tells Winnipeg students a Moon base will need to grow food",
-  "url": "https://spaceq.ca/joshua-kutryk-iss-call-winnipeg-students/",
-  "source": "SpaceQ",
-  "date": "2026-12-03T16:18+00:00",
-  "categories": []
- },
- {
-  "title": "SpaceX's Grain spectrum buy under fire from AT&T and Ukrainian groups",
-  "url": "https://www.lightreading.com/regulatory-politics/spacex-grain-spectrum-buy-under-fire-from-att-and-ukrainian-groups",
-  "source": "Light Reading",
-  "date": "2026-12-03T15:33+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Policy & regulation",
-   "Business & funding"
-  ]
- },
- {
-  "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
-  "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
-  "source": "European Spaceflight",
-  "date": "2026-12-03T14:01+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Exclusive: Aalyria Breaks Its Own Laser Comms Record",
-  "url": "https://payloadspace.com/exclusive-aalyria-breaks-its-own-laser-comms-record/",
-  "source": "Payload",
-  "date": "2026-12-03T14:00+00:00",
-  "categories": []
- },
- {
-  "title": "Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse",
-  "url": "https://payloadspace.com/exclusive-eclipse-vxbs-ai-platform/",
-  "source": "Payload",
-  "date": "2026-12-03T14:00+00:00",
-  "categories": []
- },
- {
-  "title": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal",
-  "url": "https://payloadspace.com/signals-trends-and-details-in-the-senates-fy27-space-force-budget-proposal/",
-  "source": "Payload",
-  "date": "2026-12-03T12:09+00:00",
-  "categories": [
-   "Policy & regulation",
-   "Defence & security"
-  ]
- },
- {
-  "title": "#SpaceWatchGL Opinion: What happens when space gets boring?",
-  "url": "https://spacewatch.global/2026/12/spacewatchgl-opinion-what-happens-when-space-gets-boring/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-03T09:00+00:00",
-  "categories": [
-   "Business & funding"
   ]
  }
 ]
