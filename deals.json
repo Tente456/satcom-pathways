@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Telesat starts work on Lightspeed landing stations in Africa",
+    "type": "Infrastructure",
+    "segment": "Ground segment",
+    "countries": [
+      "Pan-African"
+    ],
+    "parties": [
+      "Telesat"
+    ],
+    "value_usd": null,
+    "value_text": "Not disclosed",
+    "summary": "Yanniv Betito, Telesat's senior vice president for Europe, the Middle East and Africa, told Connecting Africa at Africa Tech Festival 2026 that work has begun on African landing stations for the Lightspeed LEO network. No sites or countries were named. Telesat expects launches to begin in 2027 and global service in early 2028, with coverage reaching higher latitudes and Europe before equatorial regions, including parts of Africa.",
+    "source_name": "New Space Economy",
+    "source_url": "https://newspaceeconomy.ca/2026/12/18/telesat-lightspeed-africa-landing-stations-enterprise-broadband/"
+  },
+  {
     "date": "2026-12-10",
     "title": "African Space Agency and RASCOM sign MoU on satellite communications",
     "type": "Partnership",
