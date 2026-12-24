@@ -1,5 +1,62 @@
 [
  {
+  "title": "Humanity now has its first Fully Recoverable Rocket",
+  "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+  "source": "NASASpaceflight",
+  "date": "2026-12-23T22:36+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Erin Carper Appointed as First Space Force Portfolio Acquisition Executive for SATCOM and PNT",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/23/erin-carper-appointed-as-first-space-force-portfolio-acquisition-executive-for-satcom-and-pnt/",
+  "source": "Via Satellite",
+  "date": "2026-12-23T21:41+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Rocket Lab Launches LOXSAT Mission for NASA",
+  "url": "https://www.satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa/",
+  "source": "Via Satellite",
+  "date": "2026-12-23T21:35+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "MDA Space adopts a takeover defence, says no bid is pending",
+  "url": "https://spaceq.ca/mda-space-shareholder-rights-plan/",
+  "source": "SpaceQ",
+  "date": "2026-12-23T21:32+00:00",
+  "categories": [
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "SpaceX Confirms It Slowed Ukraine’s Starlink Access",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
+  "source": "Via Satellite",
+  "date": "2026-12-23T21:23+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
+  "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-23T20:42+00:00",
+  "categories": [
+   "Business & funding"
+  ]
+ },
+ {
   "title": "Defence space spending commitments reach $2.66 billion in 2026",
   "url": "https://spaceq.ca/defence-space-spending-2026/",
   "source": "SpaceQ",
@@ -3523,57 +3580,5 @@
   "source": "Payload",
   "date": "2026-12-04T14:00+00:00",
   "categories": []
- },
- {
-  "title": "Honeywell Carleton University partnership targets HAPS and 6G research",
-  "url": "https://spaceq.ca/honeywell-carleton-university-partnership-haps/",
-  "source": "SpaceQ",
-  "date": "2026-12-04T12:23+00:00",
-  "categories": []
- },
- {
-  "title": "Eurobites: Ericsson and Orange go AI-native on 5G RAN in Spain",
-  "url": "https://www.lightreading.com/5g/eurobites-ericsson-and-orange-go-ai-native-on-5g-ran-in-spain",
-  "source": "Light Reading",
-  "date": "2026-12-04T12:04+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "#SpaceWatchGL Analysis: The €260 Million Decision Facing Europe in Rome",
-  "url": "https://spacewatch.global/2026/12/spacewatchgl-analysis-the-e260-million-decision-facing-europe-in-rome/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-04T10:00+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
- },
- {
-  "title": "Azercosmos Rolls Out Upgraded Azconnexus Platform for the African Market",
-  "url": "https://spaceinafrica.com/2026/12/04/azercosmos-rolls-out-upgraded-azconnexus-platform-for-the-african-market/",
-  "source": "Space in Africa",
-  "date": "2026-12-04T08:22+00:00",
-  "categories": [
-   "Africa"
-  ]
- },
- {
-  "title": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
-  "url": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
-  "source": "Payload",
-  "date": "2026-12-04T08:00+00:00",
-  "categories": []
- },
- {
-  "title": "Space in Africa Relaunches Data Hub to Centralize Intelligence on African Space Industry",
-  "url": "https://spacewatch.global/2026/12/space-in-africa-relaunches-data-hub-to-centralize-intelligence-on-african-space-industry/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-04T07:00+00:00",
-  "categories": [
-   "Business & funding",
-   "Africa"
-  ]
  }
 ]
