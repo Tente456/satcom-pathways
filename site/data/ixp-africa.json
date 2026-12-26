@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T21:22+00:00",
+ "fetched": "2026-12-26T06:14+00:00",
  "source": "https://www.peeringdb.com",
  "ixs": [
   {
@@ -313,7 +313,7 @@
    "name": "AMS-IX Lagos",
    "city": "Lagos",
    "country": "NG",
-   "networks": 54,
+   "networks": 55,
    "lat": 6.45,
    "lon": 3.588
   },
