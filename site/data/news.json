@@ -1,11 +1,55 @@
 [
  {
+  "title": "Avio’s Vega C launches all-Italian radar constellation",
+  "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+  "source": "NASASpaceflight",
+  "date": "2026-12-28T16:38+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "SpaceX’s year, and what it meant for Canada",
+  "url": "https://spaceq.ca/spacex-canada-2026-year-in-review/",
+  "source": "SpaceQ",
+  "date": "2026-12-28T15:33+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Avio Completes Third and Final Vega C Mission of 2026",
+  "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+  "source": "European Spaceflight",
+  "date": "2026-12-28T15:02+00:00",
+  "categories": [
+   "Launch",
+   "Earth observation"
+  ]
+ },
+ {
+  "title": "Top 5 of 2026: Nuclear",
+  "url": "https://payloadspace.com/top-5-of-2026-nuclear/",
+  "source": "Payload",
+  "date": "2026-12-28T13:30+00:00",
+  "categories": []
+ },
+ {
   "title": "In Defence of Canada briefing: NorthStar warns as DND stops space-tracking orders",
   "url": "https://spaceq.ca/in-defence-of-canada-northstar-warns-dnd-stops-space-tracking-orders/",
   "source": "SpaceQ",
   "date": "2026-12-28T12:22+00:00",
   "categories": [
    "Defence & security"
+  ]
+ },
+ {
+  "title": "From Pitch to Paying Customer: Are Africa’s Space Startup Programmes Building Sustainable Businesses?",
+  "url": "https://spaceinafrica.com/2026/12/28/from-pitch-to-paying-customer-are-africas-space-startup-programmes-building-sustainable-businesses/",
+  "source": "Space in Africa",
+  "date": "2026-12-28T12:14+00:00",
+  "categories": [
+   "Africa"
   ]
  },
  {
@@ -3523,49 +3567,6 @@
   "categories": [
    "Satcom & connectivity",
    "Policy & regulation"
-  ]
- },
- {
-  "title": "China Tests Satellite-Based Missile Interceptor in Unprecedented Space Weapons Demonstration",
-  "url": "https://spacewatch.global/2026/12/china-tests-satellite-based-missile-interceptor-in-unprecedented-space-weapons-demonstration/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-07T07:00+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "CSpO Initiative Principals Meeting Emphasizes Cooperation Amid Degrading Orbital Environments",
-  "url": "https://spacewatch.global/2026/12/cspo-initiative-principals-meeting-emphasizes-cooperation-amid-degrading-orbital-environments/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-07T07:00+00:00",
-  "categories": []
- },
- {
-  "title": "ICEYE Expands SAR Constellations With Three New Satellites, Including One for MDA CHORUS",
-  "url": "https://spacewatch.global/2026/12/iceye-expands-sar-constellations-with-three-new-satellites-including-one-for-mda-chorus/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-07T07:00+00:00",
-  "categories": [
-   "Earth observation"
-  ]
- },
- {
-  "title": "UAE: Space42, Amazon Leo partner on LEO broadband",
-  "url": "https://www.advanced-television.com/2026/12/07/uae-space42-amazon-leo-partner-on-leo-broadband/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-12-07T01:44+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "SpaceX to build Starlink kit in Vietnam?",
-  "url": "https://www.advanced-television.com/2026/12/07/spacex-to-build-starlink-kit-in-vietnam/",
-  "source": "Advanced Television: Satellite",
-  "date": "2026-12-07T01:31+00:00",
-  "categories": [
-   "Satcom & connectivity"
   ]
  }
 ]
