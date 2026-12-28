@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T06:57+00:00",
+ "fetched": "2026-12-28T12:28+00:00",
  "source": "https://www.peeringdb.com",
  "ixs": [
   {
@@ -34,7 +34,7 @@
    "name": "TIX Tanzania - Dar es Salaam",
    "city": "Dar es Salaam",
    "country": "TZ",
-   "networks": 32,
+   "networks": 33,
    "lat": -6.813,
    "lon": 39.289
   },
