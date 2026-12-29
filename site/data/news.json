@@ -1,5 +1,57 @@
 [
  {
+  "title": "SpaceX drops request to delay Telesat’s FCC approval",
+  "url": "https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed/",
+  "source": "SpaceQ",
+  "date": "2026-12-29T12:11+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "#SpaceWatchGL Opinion: Commercial Spaceflight – Buying Spaceflight, Retaining Responsibility",
+  "url": "https://spacewatch.global/2026/12/spacewatchgl-opinion-commercial-spaceflight-buying-spaceflight-retaining-responsibility/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-29T09:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
+  "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+  "source": "European Spaceflight",
+  "date": "2026-12-29T07:57+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Satellite Imagery Shows Damage to Havana Naval Facilities After U.S. Airstrikes",
+  "url": "https://spacewatch.global/2026/12/satellite-imagery-shows-damage-to-havana-naval-facilities-after-u-s-airstrikes/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-29T07:00+00:00",
+  "categories": [
+   "Earth observation"
+  ]
+ },
+ {
+  "title": "Six Radar Satellites Join Italy’s IRIDE Earth Observation Program",
+  "url": "https://spacewatch.global/2026/12/six-radar-satellites-join-italys-iride-earth-observation-program/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-29T07:00+00:00",
+  "categories": [
+   "Launch",
+   "Earth observation"
+  ]
+ },
+ {
+  "title": "NeuralSat Contracts EnduroSat for First Orbital Relay and Computing Satellite",
+  "url": "https://spacewatch.global/2026/12/neuralsat-contracts-endurosat-for-first-orbital-relay-and-computing-satellite/",
+  "source": "SpaceWatch.Global",
+  "date": "2026-12-29T07:00+00:00",
+  "categories": []
+ },
+ {
   "title": "Avio’s Vega C launches all-Italian radar constellation",
   "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
   "source": "NASASpaceflight",
@@ -3513,60 +3565,6 @@
   "date": "2026-12-07T13:55+00:00",
   "categories": [
    "Africa"
-  ]
- },
- {
-  "title": "Space42 and Amazon Leo unite to supply LEO broadband in the UAE",
-  "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21242-space42-and-amazon-leo-unite-to-supply-leo-broadband-in-the-uae.html",
-  "source": "Developing Telecoms",
-  "date": "2026-12-07T13:14+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Access to Space: The New Litmus Test for Sovereignty",
-  "url": "https://spaceq.ca/access-to-space-sovereignty-canada-europe/",
-  "source": "SpaceQ",
-  "date": "2026-12-07T13:07+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test",
-  "url": "https://payloadspace.com/us-admiral-cites-brazenness-of-chinese-space-weapon-test/",
-  "source": "Payload",
-  "date": "2026-12-07T13:00+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo",
-  "url": "https://payloadspace.com/zeno-power-secures-multi-year-nuclear-fuel-supply-from-oklo/",
-  "source": "Payload",
-  "date": "2026-12-07T12:30+00:00",
-  "categories": []
- },
- {
-  "title": "In Defence of Canada briefing: Kepler’s $615 million and China’s orbital weapon test",
-  "url": "https://spaceq.ca/in-defence-of-canada-kepler-615-million-china-orbital-weapon-test/",
-  "source": "SpaceQ",
-  "date": "2026-12-07T12:05+00:00",
-  "categories": [
-   "Defence & security",
-   "Business & funding"
-  ]
- },
- {
-  "title": "#SpaceWatchGL Opinion – A Million Satellites, Licensed. The Hard Part, Deferred.",
-  "url": "https://spacewatch.global/2026/12/spacewatchgl-opinion-a-million-satellites-licensed-the-hard-part-deferred/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-07T10:00+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Policy & regulation"
   ]
  }
 ]
