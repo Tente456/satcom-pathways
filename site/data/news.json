@@ -1,5 +1,41 @@
 [
  {
+  "title": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
+  "url": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+  "source": "Breaking Defense: Space",
+  "date": "2026-12-30T20:19+00:00",
+  "categories": []
+ },
+ {
+  "title": "Senegal Validates Plans for NINKI-NANKA Earth Observation Satellite Constellation",
+  "url": "https://spaceinafrica.com/2026/12/30/senegal-validates-plans-for-ninki-nanka-earth-observation-satellite-constellation/",
+  "source": "Space in Africa",
+  "date": "2026-12-30T19:23+00:00",
+  "categories": [
+   "Earth observation",
+   "Africa"
+  ]
+ },
+ {
+  "title": "Rocket Lab Ends 2026 With New Record of 26 Electron Launches",
+  "url": "https://www.satellitetoday.com/launch/2026/12/30/rocket-lab-ends-2026-with-new-record-of-26-electron-launches/",
+  "source": "Via Satellite",
+  "date": "2026-12-30T17:02+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Canada’s space industry in 2026, in 12 charts",
+  "url": "https://spaceq.ca/canadian-space-industry-2026-in-12-charts/",
+  "source": "SpaceQ",
+  "date": "2026-12-30T16:54+00:00",
+  "categories": [
+   "Defence & security",
+   "Business & funding"
+  ]
+ },
+ {
   "title": "Top 5 of 2026: Commercial Deep Space",
   "url": "https://payloadspace.com/top-5-of-2026-commercial-deep-space/",
   "source": "Payload",
@@ -9,12 +45,32 @@
   ]
  },
  {
+  "title": "Africa’s D2D Connectivity Ambitions Are Accelerating",
+  "url": "https://www.telecomreviewafrica.com/articles/features/29676-africas-d2d-connectivity-ambitions-are-accelerating/",
+  "source": "Telecom Review Africa",
+  "date": "2026-12-30T13:28+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Africa"
+  ]
+ },
+ {
   "title": "SpaceX Lunarlink would dwarf NASA and ESA’s Moon networks",
   "url": "https://spaceq.ca/spacex-lunarlink-fcc-moon-satellites-itu/",
   "source": "SpaceQ",
   "date": "2026-12-30T12:06+00:00",
   "categories": [
    "Policy & regulation"
+  ]
+ },
+ {
+  "title": "Starlink Overtakes Spectranet as Nigeria’s Largest ISP",
+  "url": "https://spaceinafrica.com/2026/12/30/starlink-overtakes-spectranet-as-nigerias-largest-isp/",
+  "source": "Space in Africa",
+  "date": "2026-12-30T11:38+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Africa"
   ]
  },
  {
@@ -3521,54 +3577,5 @@
   "source": "Breaking Defense: Space",
   "date": "2026-12-08T13:25+00:00",
   "categories": []
- },
- {
-  "title": "Astrion Launches a Platform to Help Troops Make Quicker Decisions",
-  "url": "https://payloadspace.com/astrion-launches-a-platform-to-help-troops-make-quicker-decisions/",
-  "source": "Payload",
-  "date": "2026-12-08T12:57+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Canadensys cryovac facility now testing lunar hardware",
-  "url": "https://spaceq.ca/canadensys-cryovac-facility-lunar-hardware/",
-  "source": "SpaceQ",
-  "date": "2026-12-08T12:06+00:00",
-  "categories": []
- },
- {
-  "title": "#SpaceWatchGL Analysis: War-readiness by 2029? Germany’s offensive space ambitions and the European architecture question",
-  "url": "https://spacewatch.global/2026/12/spacewatch-analysis-war-readiness-by-2029-germanys-offensive-space-ambitions-and-the-european-architecture-question/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-08T09:00+00:00",
-  "categories": [
-   "Defence & security"
-  ]
- },
- {
-  "title": "ESA-Supported OrbFIX Demonstrates Galileo High Accuracy Service in Orbit",
-  "url": "https://spacewatch.global/2026/12/esa-supported-orbfix-demonstrates-galileo-high-accuracy-service-in-orbit/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-08T07:00+00:00",
-  "categories": []
- },
- {
-  "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-  "url": "https://spacewatch.global/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-08T07:00+00:00",
-  "categories": []
- },
- {
-  "title": "Eutelsat Launches First 32 Satellites in OneWeb Renewal Programme",
-  "url": "https://spacewatch.global/2026/12/eutelsat-launches-first-32-satellites-in-oneweb-renewal-program/",
-  "source": "SpaceWatch.Global",
-  "date": "2026-12-08T07:00+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Launch"
-  ]
  }
 ]
