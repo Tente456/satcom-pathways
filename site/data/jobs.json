@@ -56,6 +56,20 @@
   "salary": ""
  },
  {
+  "title": "Senior Specialist, Revenue Assurance",
+  "url": "https://careers.ses.com/job/Chennai%2C-Tamil-Nadu-Senior-Specialist%2C-Revenue-Assurance-600-089/1469975233/",
+  "company": "SES",
+  "sector": "Satcom & connectivity",
+  "location": "Chennai, Tamil Nadu, IN, 600 089",
+  "posted": "2026-12-31T00:00+00:00",
+  "function": "Other",
+  "early": false,
+  "remote": false,
+  "africa": false,
+  "clearance": false,
+  "salary": ""
+ },
+ {
   "title": "Group Consolidation Supervisor",
   "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Group-Consolidation-Supervisor-92130/807006402/",
   "company": "Eutelsat OneWeb",
@@ -131,6 +145,34 @@
   "company": "Eutelsat OneWeb",
   "sector": "Satcom & connectivity",
   "location": "France",
+  "posted": "2026-12-31T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false,
+  "africa": false,
+  "clearance": false,
+  "salary": ""
+ },
+ {
+  "title": "Principal Technical Program Manager, Amazon Leo Bus Software and Flight",
+  "url": "https://www.amazon.jobs/en/jobs/10640194/principal-technical-program-manager-amazon-leo-bus-software-and-flight",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, Washington, USA",
+  "posted": "2026-12-31T00:00+00:00",
+  "function": "Program & project management",
+  "early": false,
+  "remote": false,
+  "africa": false,
+  "clearance": false,
+  "salary": ""
+ },
+ {
+  "title": "Sr. Solutions Architect, Amazon Leo",
+  "url": "https://www.amazon.jobs/en/jobs/10640169/sr-solutions-architect-amazon-leo",
+  "company": "Amazon Leo",
+  "sector": "Satcom & connectivity",
+  "location": "GBR",
   "posted": "2026-12-31T00:00+00:00",
   "function": "Engineering & technical",
   "early": false,
@@ -1415,10 +1457,10 @@
  },
  {
   "title": "Facilities Specialist, Workplace Operations (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8987835002?gh_jid=8987835002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8987818002?gh_jid=8987818002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Woodinville, WA",
+  "location": "Redmond, WA",
   "posted": "2026-12-28T19:38+00:00",
   "function": "Corporate",
   "early": false,
@@ -1429,10 +1471,10 @@
  },
  {
   "title": "Facilities Specialist, Workplace Operations (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8987818002?gh_jid=8987818002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8987835002?gh_jid=8987835002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
+  "location": "Woodinville, WA",
   "posted": "2026-12-28T19:38+00:00",
   "function": "Corporate",
   "early": false,
@@ -2605,20 +2647,6 @@
  },
  {
   "title": "Sr. Software Security Engineer, Infrastructure (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8997853002?gh_jid=8997853002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Redmond, WA",
-  "posted": "2026-12-23T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false,
-  "africa": false,
-  "clearance": false,
-  "salary": "$190,000.00 – $270,000.00"
- },
- {
-  "title": "Sr. Software Security Engineer, Infrastructure (Starlink)",
   "url": "https://boards.greenhouse.io/spacex/jobs/8997873002?gh_jid=8997873002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
@@ -2630,6 +2658,20 @@
   "africa": false,
   "clearance": false,
   "salary": "$185,000.00 – $265,000.00"
+ },
+ {
+  "title": "Sr. Software Security Engineer, Infrastructure (Starlink)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8997853002?gh_jid=8997853002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Redmond, WA",
+  "posted": "2026-12-23T00:00+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false,
+  "africa": false,
+  "clearance": false,
+  "salary": "$190,000.00 – $270,000.00"
  },
  {
   "title": "(Senior) Engineer, Payload Test, meoSphere",
@@ -2941,20 +2983,6 @@
  },
  {
   "title": "Sr. Software Security Engineer, Identity and Access (Starlink)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8997800002?gh_jid=8997800002",
-  "company": "SpaceX (Starlink roles)",
-  "sector": "Satcom & connectivity",
-  "location": "Hawthorne, CA",
-  "posted": "2026-12-22T23:57+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false,
-  "africa": false,
-  "clearance": false,
-  "salary": "$185,000.00 – $265,000.00"
- },
- {
-  "title": "Sr. Software Security Engineer, Identity and Access (Starlink)",
   "url": "https://boards.greenhouse.io/spacex/jobs/8997777002?gh_jid=8997777002",
   "company": "SpaceX (Starlink roles)",
   "sector": "Satcom & connectivity",
@@ -2966,6 +2994,20 @@
   "africa": false,
   "clearance": false,
   "salary": "$200,000.00 – $280,000.00"
+ },
+ {
+  "title": "Sr. Software Security Engineer, Identity and Access (Starlink)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8997800002?gh_jid=8997800002",
+  "company": "SpaceX (Starlink roles)",
+  "sector": "Satcom & connectivity",
+  "location": "Hawthorne, CA",
+  "posted": "2026-12-22T23:57+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false,
+  "africa": false,
+  "clearance": false,
+  "salary": "$185,000.00 – $265,000.00"
  },
  {
   "title": "Avionics Mechanical Design Engineer II",
@@ -5642,34 +5684,6 @@
   "salary": ""
  },
  {
-  "title": "GNC Flight Operations Engineer, Flight Dynamics, Propulsion and GNC Operations",
-  "url": "https://www.amazon.jobs/en/jobs/10631710/gnc-flight-operations-engineer-flight-dynamics-propulsion-and-gnc-operations",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "London, England, GBR",
-  "posted": "2026-12-17T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false,
-  "africa": false,
-  "clearance": false,
-  "salary": ""
- },
- {
-  "title": "Construction Project Manager, Kuiper Ground Infrastructure Design and Construction - SPACE",
-  "url": "https://www.amazon.jobs/en/jobs/10632107/construction-project-manager-kuiper-ground-infrastructure-design-and-construction-space",
-  "company": "Amazon Leo",
-  "sector": "Satcom & connectivity",
-  "location": "AUS",
-  "posted": "2026-12-17T00:00+00:00",
-  "function": "Program & project management",
-  "early": false,
-  "remote": false,
-  "africa": false,
-  "clearance": false,
-  "salary": ""
- },
- {
   "title": "Contract Technician, Harness and EGSE",
   "url": "https://job-boards.greenhouse.io/albedo/jobs/4557282009",
   "company": "Albedo",
@@ -7224,20 +7238,6 @@
   "salary": ""
  },
  {
-  "title": "Senior Architect, Cyber Security IRIS2",
-  "url": "https://careers.ses.com/job/Betzdorf-Senior-Architect%2C-Cyber-Security-IRIS2/1436542033/",
-  "company": "SES",
-  "sector": "Satcom & connectivity",
-  "location": "Betzdorf, LU",
-  "posted": "2026-12-10T00:00+00:00",
-  "function": "Engineering & technical",
-  "early": false,
-  "remote": false,
-  "africa": false,
-  "clearance": false,
-  "salary": ""
- },
- {
   "title": "Director of System Architecture and Engineering",
   "url": "https://careers.eutelsat.com/job/London-Director-of-System-Architecture-and-Engineering-E18RU/1377322957/",
   "company": "Eutelsat OneWeb",
@@ -8005,20 +8005,6 @@
   "remote": false,
   "africa": false,
   "clearance": false,
-  "salary": ""
- },
- {
-  "title": "Sr. Human Resources Business Partner",
-  "url": "https://ast-science.com/company/careers/?gh_jid=4759791005",
-  "company": "AST SpaceMobile",
-  "sector": "Satcom & connectivity",
-  "location": "US - Remote",
-  "posted": "2026-12-02T19:13+00:00",
-  "function": "Corporate",
-  "early": false,
-  "remote": true,
-  "africa": false,
-  "clearance": true,
   "salary": ""
  },
  {
@@ -11592,6 +11578,20 @@
   "salary": ""
  },
  {
+  "title": "Principal Systems Engineer",
+  "url": "https://ast-science.com/company/careers/?gh_jid=4745517005",
+  "company": "AST SpaceMobile",
+  "sector": "Satcom & connectivity",
+  "location": "Titusville, Florida, United States",
+  "posted": "2026-10-20T16:04+00:00",
+  "function": "Engineering & technical",
+  "early": false,
+  "remote": false,
+  "africa": false,
+  "clearance": false,
+  "salary": ""
+ },
+ {
   "title": "Staff HDL Hardware Engineer",
   "url": "https://boards.greenhouse.io/blacksky/jobs/8872088002?gh_jid=8872088002",
   "company": "BlackSky",
@@ -15127,6 +15127,20 @@
   "location": "San Dimas, CA, USA",
   "posted": "",
   "function": "Corporate",
+  "early": false,
+  "remote": false,
+  "africa": false,
+  "clearance": false,
+  "salary": ""
+ },
+ {
+  "title": "COORDINADOR DE ADQUISICIÓN DE SITIOS",
+  "url": "https://www.comeet.com/jobs/gilat/39.005/coordinador-de-adquisicin-de-sitios/E9.77B",
+  "company": "Gilat",
+  "sector": "Ground segment",
+  "location": "San Isidro, Peru",
+  "posted": "",
+  "function": "Other",
   "early": false,
   "remote": false,
   "africa": false,
