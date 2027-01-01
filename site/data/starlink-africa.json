@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T01:28+00:00",
+ "fetched": "2027-01-01T12:57+00:00",
  "source": "https://starlink.com/public-files/availability.json",
  "statuses": {
   "DZ": {
@@ -8,7 +8,7 @@
   },
   "AO": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "BJ": {
    "status": "available",
@@ -20,7 +20,7 @@
   },
   "BF": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "BI": {
    "status": "launched",
@@ -32,7 +32,7 @@
   },
   "CM": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "CF": {
    "status": "launched",
@@ -44,11 +44,11 @@
   },
   "KM": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "CG": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "CD": {
    "status": "launched",
@@ -84,11 +84,11 @@
   },
   "GA": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "GM": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "GH": {
    "status": "launched",
@@ -96,7 +96,7 @@
   },
   "GN": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "GW": {
    "status": "launched",
@@ -128,15 +128,15 @@
   },
   "ML": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "MR": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "MU": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "MA": {
    "status": "unknown",
@@ -148,7 +148,7 @@
   },
   "NA": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "NE": {
    "status": "launched",
@@ -196,15 +196,15 @@
   },
   "TZ": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "TG": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "TN": {
    "status": "coming_soon",
-   "expected": "Starting in 2026"
+   "expected": "Starting in 2027"
   },
   "UG": {
    "status": "launched",

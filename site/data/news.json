@@ -1,5 +1,31 @@
 [
  {
+  "title": "#SpaceWatchGL Opinion: How Europe Finds Its Place in a Shared World",
+  "url": "https://spacewatch.global/2027/01/spacewatchgl-opinion-how-europe-finds-its-place-in-a-shared-world/",
+  "source": "SpaceWatch.Global",
+  "date": "2027-01-01T09:00+00:00",
+  "categories": []
+ },
+ {
+  "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+  "url": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/",
+  "source": "European Spaceflight",
+  "date": "2027-01-01T06:00+00:00",
+  "categories": [
+   "Satcom & connectivity",
+   "Launch",
+   "Policy & regulation",
+   "Business & funding"
+  ]
+ },
+ {
+  "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+  "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+  "source": "NASASpaceflight",
+  "date": "2026-12-31T22:26+00:00",
+  "categories": []
+ },
+ {
   "title": "Trump Signs 2026 NASA Authorization Into Law",
   "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/",
   "source": "SpacePolicyOnline",
@@ -3548,31 +3574,5 @@
   "categories": [
    "Defence & security"
   ]
- },
- {
-  "title": "Honeywell Aerospace Adds OneWeb LEO to Defense Connectivity Portfolio",
-  "url": "https://www.satellitetoday.com/government-military/2026/12/08/honeywell-aerospace-adds-oneweb-leo-to-defense-connectivity-portfolio/",
-  "source": "Via Satellite",
-  "date": "2026-12-08T22:45+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Defence & security"
-  ]
- },
- {
-  "title": "Elveo Mobile and SES Demonstrate Multi-Orbit Relay Capabilities for D2D Partnership",
-  "url": "https://www.satellitetoday.com/connectivity/2026/12/08/elveo-mobile-and-ses-demonstrate-multi-orbit-relay-capabilities-for-d2d-partnership/",
-  "source": "Via Satellite",
-  "date": "2026-12-08T22:44+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "NATO DIANA Picks 6 Technologies for In-Orbit Demonstration Mission",
-  "url": "https://www.satellitetoday.com/government-military/2026/12/08/nato-diana-picks-6-technologies-for-in-orbit-demonstration-mission/",
-  "source": "Via Satellite",
-  "date": "2026-12-08T22:43+00:00",
-  "categories": []
  }
 ]
