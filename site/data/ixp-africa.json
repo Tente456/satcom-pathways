@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T16:31+00:00",
+ "fetched": "2027-01-01T01:28+00:00",
  "source": "https://www.peeringdb.com",
  "ixs": [
   {
@@ -556,7 +556,7 @@
    "name": "ixFabric - Johannesburg",
    "city": "Johannesburg",
    "country": "ZA",
-   "networks": 18,
+   "networks": 19,
    "lat": -26.2,
    "lon": 28.05
   },

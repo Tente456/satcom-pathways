@@ -1,5 +1,66 @@
 [
  {
+  "title": "Trump Signs 2026 NASA Authorization Into Law",
+  "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/",
+  "source": "SpacePolicyOnline",
+  "date": "2026-12-31T20:21+00:00",
+  "categories": []
+ },
+ {
+  "title": "NordSpace Taiga has a launch window, no earlier than Jan. 9",
+  "url": "https://spaceq.ca/nordspace-taiga-launch-january-2027/",
+  "source": "SpaceQ",
+  "date": "2026-12-31T20:09+00:00",
+  "categories": [
+   "Launch"
+  ]
+ },
+ {
+  "title": "Trump’s National Space Security Strategy Aims to Lead the World in Space Domain",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/31/trumps-national-space-security-strategy-aims-to-lead-the-world-in-space-domain/",
+  "source": "Via Satellite",
+  "date": "2026-12-31T19:15+00:00",
+  "categories": []
+ },
+ {
+  "title": "FCC Approves Starcloud’s Data Center in Space Constellation of 88,000 Satellites",
+  "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+  "source": "Via Satellite",
+  "date": "2026-12-31T19:09+00:00",
+  "categories": [
+   "Launch",
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "SpaceX Files for 605-Satellite Lunarlink Constellation Around the Moon",
+  "url": "https://www.satellitetoday.com/connectivity/2026/12/31/spacex-files-for-605-satellite-lunarlink-constellation-around-the-moon/",
+  "source": "Via Satellite",
+  "date": "2026-12-31T17:56+00:00",
+  "categories": [
+   "Launch",
+   "Policy & regulation"
+  ]
+ },
+ {
+  "title": "Japan’s All Nippon Airways to Adopt SES and Starlink IFC",
+  "url": "https://www.satellitetoday.com/mobility/2026/12/31/japans-all-nippon-airways-to-adopt-ses-and-starlink-ifc/",
+  "source": "Via Satellite",
+  "date": "2026-12-31T17:02+00:00",
+  "categories": [
+   "Satcom & connectivity"
+  ]
+ },
+ {
+  "title": "U.S. National Space Security Strategy presses allies to invest and align",
+  "url": "https://spaceq.ca/us-national-space-security-strategy-moon-allies/",
+  "source": "SpaceQ",
+  "date": "2026-12-31T17:01+00:00",
+  "categories": [
+   "Defence & security"
+  ]
+ },
+ {
   "title": "The Capital Paradox: Southern Africa Finances Half Its NewSpace Domestically. Eastern Africa Finances just 3%",
   "url": "https://spaceinafrica.com/2026/12/31/the-capital-paradox-southern-africa-finances-half-its-newspace-domestically-eastern-africa-finances-just-3/",
   "source": "Space in Africa",
@@ -3513,67 +3574,5 @@
   "source": "Via Satellite",
   "date": "2026-12-08T22:43+00:00",
   "categories": []
- },
- {
-  "title": "Viasat Wins Contract to Support Australian Military Ground Station",
-  "url": "https://www.satellitetoday.com/government-military/2026/12/08/viasat-wins-contract-to-support-australian-military-ground-station/",
-  "source": "Via Satellite",
-  "date": "2026-12-08T22:43+00:00",
-  "categories": [
-   "Satcom & connectivity",
-   "Defence & security",
-   "Business & funding"
-  ]
- },
- {
-  "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-  "url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-  "source": "NASASpaceflight",
-  "date": "2026-12-08T22:30+00:00",
-  "categories": []
- },
- {
-  "title": "MDA Space Canadarm3 Tech Repurposed For Moon Base",
-  "url": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/",
-  "source": "Payload",
-  "date": "2026-12-08T20:49+00:00",
-  "categories": [
-   "Satcom & connectivity"
-  ]
- },
- {
-  "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-  "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-  "source": "NASASpaceflight",
-  "date": "2026-12-08T19:55+00:00",
-  "categories": [
-   "Launch"
-  ]
- },
- {
-  "title": "Canadarm3’s $1 billion contract shifts to the lunar surface",
-  "url": "https://spaceq.ca/canadarm3-lunar-surface-robotic-arms/",
-  "source": "SpaceQ",
-  "date": "2026-12-08T19:36+00:00",
-  "categories": [
-   "Business & funding"
-  ]
- },
- {
-  "title": "NATO’s DIANA to begin first on-orbit space technology demos in 2027",
-  "url": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
-  "source": "Breaking Defense: Space",
-  "date": "2026-12-08T19:30+00:00",
-  "categories": []
- },
- {
-  "title": "Golden Dome Caucus Will Lose ⅓ of Members Next Month",
-  "url": "https://payloadspace.com/golden-dome-caucus-will-lose-%e2%85%93-of-members-next-month/",
-  "source": "Payload",
-  "date": "2026-12-08T18:30+00:00",
-  "categories": [
-   "Policy & regulation",
-   "Defence & security"
-  ]
  }
 ]
