@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "start": "2027-03-09",
+  "end": "2027-03-10",
+  "name": "2027 SSPI Night of Excellence",
+  "organiser": "SSPI",
+  "where": "District of Columbia",
+  "region": "Other",
+  "topic": "Satcom",
+  "summary": "11:00 PM to 3:00 AM local time.",
+  "url": "https://sspi.glueup.com/event/203483/",
+  "confirmed": true,
+  "source": "organiser calendar"
+ }
+]
