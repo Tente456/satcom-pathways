@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T22:20+00:00",
+ "fetched": "2027-01-02T06:47+00:00",
  "source": "https://www.peeringdb.com",
  "ixs": [
   {
@@ -727,7 +727,7 @@
    "name": "HubSIX",
    "city": "Dakar",
    "country": "SN",
-   "networks": 6,
+   "networks": 7,
    "lat": 14.676,
    "lon": -17.446
   },
